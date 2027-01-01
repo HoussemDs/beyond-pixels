@@ -1,0 +1,25 @@
+C_chosen,acc_aligned,acc_all,acc_conflicting,arm,draw,flip_own_vs_paired,gap_aligned_minus_conflicting,head,image_set,model,n,n_aligned,n_conflicting,scenario,seed,subset,val_group_n
+,0.5,0.5,0.5,base,0,0.0,0.0,orig,own,far_bias/smoke/seed0,48,24,24,far_bias,0,full,[]
+,0.5,0.5,0.5,base,0,0.0,0.0,orig,paired,far_bias/smoke/seed0,48,24,24,far_bias,0,full,[]
+"[1.0, 0.3, 0.3, 1.0, 0.3]",0.5,0.4583333333333333,0.4166666666666667,base,0,0.4583333333333333,0.08333333333333331,dfr,own,far_bias/smoke/seed0,48,24,24,far_bias,0,full,"[12, 12, 12, 12]"
+"[1.0, 0.3, 0.3, 1.0, 0.3]",0.3333333333333333,0.375,0.4166666666666667,base,0,0.4583333333333333,-0.08333333333333337,dfr,paired,far_bias/smoke/seed0,48,24,24,far_bias,0,full,"[12, 12, 12, 12]"
+"[0.3, 0.3, 1.0, 0.3, 0.3]",0.5833333333333334,0.5208333333333334,0.4583333333333333,base,0,0.5208333333333334,0.12500000000000006,refit_unbalanced,own,far_bias/smoke/seed0,48,24,24,far_bias,0,full,"[12, 12, 12, 12]"
+"[0.3, 0.3, 1.0, 0.3, 0.3]",0.4166666666666667,0.4583333333333333,0.5,base,0,0.5208333333333334,-0.08333333333333331,refit_unbalanced,paired,far_bias/smoke/seed0,48,24,24,far_bias,0,full,"[12, 12, 12, 12]"
+,0.5,0.5,0.5,base,0,0.0,0.0,orig,own,near_bias/smoke/seed0,48,24,24,near_bias,0,full,[]
+,0.5,0.5,0.5,base,0,0.0,0.0,orig,paired,near_bias/smoke/seed0,48,24,24,near_bias,0,full,[]
+"[1.0, 0.3, 0.3, 0.3, 1.0]",0.5833333333333334,0.5208333333333334,0.4583333333333333,base,0,0.4791666666666667,0.12500000000000006,dfr,own,near_bias/smoke/seed0,48,24,24,near_bias,0,full,"[12, 12, 12, 12]"
+"[1.0, 0.3, 0.3, 0.3, 1.0]",0.5416666666666666,0.5,0.4583333333333333,base,0,0.4791666666666667,0.08333333333333331,dfr,paired,near_bias/smoke/seed0,48,24,24,near_bias,0,full,"[12, 12, 12, 12]"
+"[1.0, 1.0, 1.0, 1.0, 0.3]",0.5833333333333334,0.5208333333333334,0.4583333333333333,base,0,0.4583333333333333,0.12500000000000006,refit_unbalanced,own,near_bias/smoke/seed0,48,24,24,near_bias,0,full,"[12, 12, 12, 12]"
+"[1.0, 1.0, 1.0, 1.0, 0.3]",0.4583333333333333,0.3958333333333333,0.3333333333333333,base,0,0.4583333333333333,0.125,refit_unbalanced,paired,near_bias/smoke/seed0,48,24,24,near_bias,0,full,"[12, 12, 12, 12]"
+,0.5,0.5,0.5,base,0,0.0,0.0,orig,own,far_bias/smoke/seed1,48,24,24,far_bias,1,full,[]
+,0.5,0.5,0.5,base,0,0.0,0.0,orig,paired,far_bias/smoke/seed1,48,24,24,far_bias,1,full,[]
+"[0.7, 1.0, 1.0, 1.0, 1.0]",0.5416666666666666,0.4166666666666667,0.2916666666666667,base,0,0.4791666666666667,0.24999999999999994,dfr,own,far_bias/smoke/seed1,48,24,24,far_bias,1,full,"[12, 12, 12, 12]"
+"[0.7, 1.0, 1.0, 1.0, 1.0]",0.5833333333333334,0.5625,0.5416666666666666,base,0,0.4791666666666667,0.04166666666666674,dfr,paired,far_bias/smoke/seed1,48,24,24,far_bias,1,full,"[12, 12, 12, 12]"
+"[1.0, 1.0, 1.0, 1.0, 0.3]",0.4583333333333333,0.5,0.5416666666666666,base,0,0.5625,-0.08333333333333331,refit_unbalanced,own,far_bias/smoke/seed1,48,24,24,far_bias,1,full,"[12, 12, 12, 12]"
+"[1.0, 1.0, 1.0, 1.0, 0.3]",0.5416666666666666,0.5625,0.5833333333333334,base,0,0.5625,-0.04166666666666674,refit_unbalanced,paired,far_bias/smoke/seed1,48,24,24,far_bias,1,full,"[12, 12, 12, 12]"
+,0.5,0.5,0.5,base,0,0.0,0.0,orig,own,near_bias/smoke/seed1,48,24,24,near_bias,1,full,[]
+,0.5,0.5,0.5,base,0,0.0,0.0,orig,paired,near_bias/smoke/seed1,48,24,24,near_bias,1,full,[]
+"[1.0, 1.0, 1.0, 0.3, 1.0]",0.625,0.6041666666666666,0.5833333333333334,base,0,0.4375,0.04166666666666663,dfr,own,near_bias/smoke/seed1,48,24,24,near_bias,1,full,"[12, 12, 12, 12]"
+"[1.0, 1.0, 1.0, 0.3, 1.0]",0.3333333333333333,0.4166666666666667,0.5,base,0,0.4375,-0.16666666666666669,dfr,paired,near_bias/smoke/seed1,48,24,24,near_bias,1,full,"[12, 12, 12, 12]"
+"[1.0, 1.0, 0.3, 0.3, 0.3]",0.625,0.5416666666666666,0.4583333333333333,base,0,0.4583333333333333,0.16666666666666669,refit_unbalanced,own,near_bias/smoke/seed1,48,24,24,near_bias,1,full,"[12, 12, 12, 12]"
+"[1.0, 1.0, 0.3, 0.3, 0.3]",0.4583333333333333,0.5,0.5416666666666666,base,0,0.4583333333333333,-0.08333333333333331,refit_unbalanced,paired,near_bias/smoke/seed1,48,24,24,near_bias,1,full,"[12, 12, 12, 12]"
