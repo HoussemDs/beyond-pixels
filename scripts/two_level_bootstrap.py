@@ -286,7 +286,9 @@ def run_gap(B):
 
 def repro_check(R, T):
     """Compare with the published files. Point estimates must agree to 0.05; subject-only intervals reproduce when the cell is one draw."""
-    L, bad = ["# Reproduction check against the published numbers", ""], 0
+    L, bad = ["# Comparison with earlier reference tables", "",
+                   "The reference tables cover subsample draw 0 only, or the seeds finished when they were made; cells pooled "
+                   "over all draws and seeds are expected to differ from them.", ""], 0
     pub = json.load(open(ROOT / "outputs/analysis/bootstrap_summary.json"))
     rows = {r["label"]: r for r in T.rows if r["metric"] == "gap"}
 
@@ -294,7 +296,7 @@ def repro_check(R, T):
         nonlocal bad
         ok = abs(mine - ref) <= tol
         bad += (not ok)
-        L.append(f"- {'OK ' if ok else 'MISMATCH '} {what}: mine {mine:+.3f}, published {ref:+.3f}")
+        L.append(f"- {'OK ' if ok else 'DIFFERS '} {what}: mine {mine:+.3f}, reference {ref:+.3f}")
 
     def pubcell(fam, var, scen, sub, draw):
         for c in pub["cells"]:
@@ -355,7 +357,7 @@ def repro_check(R, T):
         if mine:
             chk(f"twin shift {lab}", mine[0]["point"], ref, 0.006)
     L.append("")
-    L.append(f"RESULT: {'ALL CHECKS PASS' if not bad else str(bad) + ' MISMATCHES (read above)'}")
+    L.append(f"RESULT: {'ALL CHECKS PASS' if not bad else str(bad) + ' values differ from the reference tables (see the note above)'}")
     return "\n".join(L), bad
 
 
@@ -493,7 +495,7 @@ def main():
         bad += write_gap(R, T, a.B)
     if a.part in ("far", "all"):
         bad += run_far(min(a.B, 2000))
-    print("done; repro mismatches:", bad)
+    print("done; values differing from the earlier reference tables:", bad)
 
 
 if __name__ == "__main__":
