@@ -54,7 +54,7 @@ def x2_assoc_scatter():
             data.append(df)
         xs = np.concatenate([df["native|signedmass_0.25"].to_numpy(float) for df in data]) * 1e4
         ys = np.concatenate([df["Rsd"].to_numpy(float) for df in data])
-        xl = (np.percentile(xs, 0.5) - 0.02 * np.ptp(xs), np.percentile(xs, 99.5) + 0.04 * np.ptp(xs))
+        xl = (xs.min() - 0.03 * np.ptp(xs), xs.max() + 0.04 * np.ptp(xs))
         yl = (ys.min() - 0.1, ys.max() + 0.1)
         for c, (df, title, col) in enumerate(zip(data, ["trained with the bias", "trained without the bias\n(matched control)"], [BLUE, GREY])):
             a = ax[r, c]
@@ -72,7 +72,7 @@ def x2_assoc_scatter():
             if c == 0:
                 a.set_ylabel(f"{lab.replace('phi', 'φ')}\n\nreliance R (SD of twin margins)")
             if r == 0:
-                a.legend(frameon=False, loc="lower right", fontsize=7)
+                a.legend(loc="lower right", fontsize=7, framealpha=1, edgecolor="none", borderpad=0.2).set_zorder(5)
             panel(a, "abcd"[2 * r + c])
     fig.tight_layout(rect=(0, 0.03, 1, 1))
     fig.supxlabel("signed attribution mass in the bias support (×10$^{-4}$)", fontsize=8, y=0.01)
