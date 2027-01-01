@@ -1,0 +1,35 @@
+[
+ {
+  "SCENARIO": "far_bias",
+  "SUBSET_TAG": "full",
+  "DRAW": 0,
+  "TRAIN_SEED": 1,
+  "LATENTS_TRAIN": "far_bias_train.pt",
+  "TEST_LATENTS": "far_bias_test.pt",
+  "PAIRED_TEST_LATENTS": "no_bias_test.pt",
+  "VAL_LATENTS": "far_bias_val.pt",
+  "PAIRED_VAL_LATENTS": "no_bias_val.pt"
+ },
+ {
+  "SCENARIO": "near_bias",
+  "SUBSET_TAG": "r0.80",
+  "DRAW": 0,
+  "TRAIN_SEED": 1,
+  "LATENTS_TRAIN": "near_bias_r0.80_d1_train.pt",
+  "TEST_LATENTS": "near_bias_test.pt",
+  "PAIRED_TEST_LATENTS": "no_bias_test.pt",
+  "VAL_LATENTS": "near_bias_val.pt",
+  "PAIRED_VAL_LATENTS": "no_bias_val.pt"
+ },
+ {
+  "SCENARIO": "near_bias",
+  "SUBSET_TAG": "r0.80",
+  "DRAW": 1,
+  "TRAIN_SEED": 1,
+  "LATENTS_TRAIN": "near_bias_r0.80_d1_train.pt",
+  "TEST_LATENTS": "near_bias_test.pt",
+  "PAIRED_TEST_LATENTS": "no_bias_test.pt",
+  "VAL_LATENTS": "near_bias_val.pt",
+  "PAIRED_VAL_LATENTS": "no_bias_val.pt"
+ }
+]

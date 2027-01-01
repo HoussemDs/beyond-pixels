@@ -1,0 +1,48 @@
+[
+ {
+  "SCENARIO": "near_bias",
+  "SUBSET_TAG": "r0.95",
+  "DRAW": 0,
+  "TRAIN_SEED": 2,
+  "LATENTS_TRAIN": "near_bias_r0.95_train.pt",
+  "TEST_LATENTS": "near_bias_test.pt",
+  "PAIRED_TEST_LATENTS": "no_bias_test.pt",
+  "VAL_LATENTS": "near_bias_val.pt",
+  "PAIRED_VAL_LATENTS": "no_bias_val.pt"
+ },
+ {
+  "SCENARIO": "near_bias",
+  "SUBSET_TAG": "r0.95",
+  "DRAW": 0,
+  "TRAIN_SEED": 3,
+  "LATENTS_TRAIN": "near_bias_r0.95_train.pt",
+  "TEST_LATENTS": "near_bias_test.pt",
+  "PAIRED_TEST_LATENTS": "no_bias_test.pt",
+  "VAL_LATENTS": "near_bias_val.pt",
+  "PAIRED_VAL_LATENTS": "no_bias_val.pt"
+ },
+ {
+  "SCENARIO": "no_bias",
+  "SUBSET_TAG": "n740",
+  "DRAW": 0,
+  "TRAIN_SEED": 0,
+  "LATENTS_TRAIN": "no_bias_r0.95_d0_train.pt",
+  "TEST_LATENTS": "no_bias_test.pt",
+  "PAIRED_TEST_LATENTS": "no_bias_test.pt",
+  "VAL_LATENTS": "no_bias_val.pt",
+  "PAIRED_VAL_LATENTS": "no_bias_val.pt",
+  "BALANCE": true
+ },
+ {
+  "SCENARIO": "no_bias",
+  "SUBSET_TAG": "n740",
+  "DRAW": 0,
+  "TRAIN_SEED": 1,
+  "LATENTS_TRAIN": "no_bias_r0.95_d0_train.pt",
+  "TEST_LATENTS": "no_bias_test.pt",
+  "PAIRED_TEST_LATENTS": "no_bias_test.pt",
+  "VAL_LATENTS": "no_bias_val.pt",
+  "PAIRED_VAL_LATENTS": "no_bias_val.pt",
+  "BALANCE": true
+ }
+]

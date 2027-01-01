@@ -1,0 +1,1 @@
+[{"kind":"diffusion","tag":"smoke_diff_r095_s0","ckpt":"diff_r095_d0_s0.pt"},{"kind":"cnn","tag":"smoke_cnn_r095_s0","weights":"cnn_r095_d0_s0.pt","dropout":0.0}]

@@ -4,7 +4,7 @@ This is the working record of how every number was produced, in date order: late
 
 The project's working name was Beyond Pixels, so Kaggle datasets, kernels and tracking names keep the `beyond-pixels` prefix.
 
-About this copy: the two Kaggle accounts appear as `account-a` (EDU) and `account-b` (PRO). File hashes and commit ids below refer to the original files and the original history, from before this relabelling. Anything under `data/` (latents, checkpoints, job files), the saved maps, most per-subject prediction files and the Kaggle datasets are not in the repository and are available on request.
+About this copy: the two Kaggle accounts appear as `account-a` (EDU) and `account-b` (PRO). File hashes and commit ids below refer to the original files and the original history, from before this relabelling. Anything else under `data/` (latents, checkpoints, job files), the saved maps and the Kaggle datasets are not in the repository and are available on request. The per-subject test predictions of every usable run are included: `python scripts/verify_results.py` recomputes each gap from them.
 
 ## 1. Data and weights
 

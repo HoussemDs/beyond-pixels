@@ -71,7 +71,13 @@ pip install numpy scipy pandas scikit-learn matplotlib torch nibabel monai==1.6.
 for t in tests/test_*.py; do python "$t" || break; done    # known-answer tests, CPU
 ```
 
-The results behind the paper tables are in `outputs/`, starting from `outputs/manifest.csv`, the table of training and evaluation runs.
+## Check the numbers without a GPU
+
+```bash
+python scripts/verify_results.py
+```
+
+It recomputes the accuracy gap of every usable run from the saved per-subject test predictions and compares it with `outputs/manifest.csv`, the table of training and evaluation runs: 197 runs, no mismatch, in seconds.
 
 ## Reproducing the study
 
@@ -81,7 +87,7 @@ The results behind the paper tables are in `outputs/`, starting from `outputs/ma
 
 The full record, with kernels, seeds, data hashes and library versions, is in [`docs/REPRODUCE.md`](docs/REPRODUCE.md). The analysis rules and their dated amendments are in [`docs/analysis-plan.md`](docs/analysis-plan.md), and the departures from the plan in [`docs/DEVIATIONS.md`](docs/DEVIATIONS.md). The runs used Python 3.13.16, PyTorch 2.11.0 and MONAI 1.6.1 (`requirements-kaggle.txt`); `requirements.txt` is the older set planned at the start. Runs are not bit-reproducible.
 
-Checkpoints, latents, saved attribution maps and most per-subject predictions are too large for git. They are available on request, and some analysis scripts need them.
+The per-subject predictions are in the repository. Checkpoints, latents and saved attribution maps are too large for git; they are available on request, and the explanation analyses need the maps.
 
 ## Layout
 

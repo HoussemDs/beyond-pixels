@@ -1,0 +1,1 @@
+[{"kind":"cnn","tag":"cnn_ctrl_full_s0","weights":"cnn_ctrl_full_s0.pt","dropout":0.0},{"kind":"cnn","tag":"cnn_ctrl_n740_s0","weights":"cnn_ctrl_n740_s0.pt","dropout":0.0}]

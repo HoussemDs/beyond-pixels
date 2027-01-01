@@ -14,3 +14,6 @@ docs/latex/*.tex
 docs/latex/paper_fig/
 docs/latex/refs_short.bib
 !/data/masks/brain_grid_test.npz
+!/data/latents_subsets/
+!/data/launch/
+!/data/xai_run/
