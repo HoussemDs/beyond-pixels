@@ -40,6 +40,7 @@ Accuracy gap in points (bias-aligned minus bias-conflicting test subjects). φ i
 What limits the headline, reported with the same weight:
 
 - The diffusion classifier is **not shortcut-free**: +24.8 points at φ = 0.95.
+- **The diffusion classifier may see a weaker shortcut.** Its VAE keeps only about two thirds of the bias amplitude (0.66, 95% interval 0.65 to 0.76, 25 test subjects). A CNN trained on the same compressed latents still relies on the bias heavily (+83.8 points at φ = 0.95, against +25.6 for diffusion on the same training subset), so compression does not stop a model learning the shortcut. Whether it lowers the diffusion classifier's own reliance is untested.
 - At φ = 0.43, close to the strength of the original study, the verdict depends on how the CNN checkpoint is chosen. It is undecided under the rule declared in advance, and the CNN relies more under two other rules (+10.1 and +12.4).
 - At the far location the CNN relies **less** than diffusion.
 - Post hoc, with bias-group labels given to both families: refitting the readouts on equal numbers of features nearly removes both gaps. Group-balanced training at φ = 0.95 leaves +1.5 for diffusion and +55.1 for the CNN (+14.0 at the CNN's best validation-loss epoch).
@@ -99,7 +100,7 @@ Checkpoints, latents, saved attribution maps and most per-subject predictions ar
 - One type of bias, a local deformation, at two locations.
 - Few seeds, with uneven counts between cells.
 - Several analyses were added after earlier results had been seen. Each is labelled post hoc in the papers.
-- The VAE keeps about two thirds of the bias amplitude, so latent-space statements describe the latent pipeline.
+- The VAE keeps about two thirds of the bias amplitude, so the comparison with the raw-volume CNN is not on equal input, and latent-space statements describe the latent pipeline.
 - Models and data split differ from the original SimBA diffusion study, so this is not a replication.
 
 Both papers are manuscripts and have not been peer reviewed.
