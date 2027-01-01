@@ -47,7 +47,8 @@ def variant_of(family, protocol, selection):
     if family == "cnn":
         return protocol or "v1"
     base = "selected" if "S1 primary" in (selection or "") else "final"
-    return f"{base}-{protocol}" if protocol and protocol.startswith("aug") else base  # diffusion augmentation arm (S8)
+    # any other training protocol (augmentation arm S8, group-balanced runs) is its own arm, never pooled with the plain runs
+    return f"{base}-{protocol}" if protocol and protocol != "v1" else base
 
 
 def from_manifest(path, root):

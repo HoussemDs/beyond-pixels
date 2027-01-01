@@ -399,6 +399,10 @@ def run_far(B):
     covs = {"E only": "E_total", "E_in only": "E_in", "E_in + E_out": "E_in+E_out", "E_in + E_out + label + anatomy + disease effect": "E_in+E_out+label+S+D"}
     bundles = {b["tag"]: b for b in X.load_bundles(False, controls=True, pats=["xai2-s*", "xai-g1", "xai-far"])}
     M = C.MODELS
+    missing = sorted({t for g in M.values() for t in g} - set(bundles))
+    if missing:
+        print(f"far part skipped: it needs the saved attribution maps, which are not in the repository (missing {', '.join(missing)})")
+        return 0
     tabs = {t: C.table(bundles[t]) for g in M.values() for t in g}
     common = sorted(set.intersection(*[set(d.index) for d in tabs.values()]))
     tabs = {t: d.loc[common] for t, d in tabs.items()}
