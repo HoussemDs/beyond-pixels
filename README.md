@@ -37,10 +37,11 @@ Accuracy gap in points (bias-aligned minus bias-conflicting test subjects). φ i
 
 ![Gap and twin shift against training bias strength, and at the two bias locations](docs/paper_fig/png/f2_dose_twin.png)
 
+**The VAE weakens the shortcut, but does not remove it.** In a reconstruction check the diffusion classifier's VAE keeps only about two thirds of the bias amplitude (0.66, 95% interval 0.65 to 0.76). A CNN trained on the same compressed latents still relies on the bias about as much as the CNN on full scans (+83.8 against +89.1 points at φ = 0.95), while diffusion on that input stays far lower (+25.6). Whether the weakening lowers the diffusion classifier's own reliance is untested.
+
 What limits the headline, reported with the same weight:
 
 - The diffusion classifier is **not shortcut-free**: +24.8 points at φ = 0.95.
-- **The diffusion classifier may see a weaker shortcut.** Its VAE keeps only about two thirds of the bias amplitude (0.66, 95% interval 0.65 to 0.76, 25 test subjects). A CNN trained on the same compressed latents still relies on the bias heavily (+83.8 points at φ = 0.95, against +25.6 for diffusion on the same training subset), so compression does not stop a model learning the shortcut. Whether it lowers the diffusion classifier's own reliance is untested.
 - At φ = 0.43, close to the strength of the original study, the verdict depends on how the CNN checkpoint is chosen. It is undecided under the rule declared in advance, and the CNN relies more under two other rules (+10.1 and +12.4).
 - At the far location the CNN relies **less** than diffusion.
 - Post hoc, with bias-group labels given to both families: refitting the readouts on equal numbers of features nearly removes both gaps. Group-balanced training at φ = 0.95 leaves +1.5 for diffusion and +55.1 for the CNN (+14.0 at the CNN's best validation-loss epoch).
