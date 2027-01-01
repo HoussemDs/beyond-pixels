@@ -67,11 +67,11 @@ for f in sorted((ROOT / "outputs/kaggle").glob("*/chain-r095-d12/outputs/curve_*
     c = pd.read_csv(f); diff_curves.append(dict(name=f.stem.replace("curve_", ""), step=c["step"].tolist(), gap=(100 * c["gap"]).tolist(),
                                               conf=(100 * c["acc_conflicting"]).tolist(), vm=(100 * c["val_matched_acc"]).tolist(), dl=c["val_denoise_loss_true_label"].tolist()))
 data = json.dumps(dict(col=COL, traces=traces, margins=margins, shifts=shifts, strip=strip, diff=diff_curves))
-html = """<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Beyond Pixels runs</title>
+html = """<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Shortcut Twins runs</title>
 <script src="plotlylib.js"></script>
 <style>:root{--bg:#fff;--fg:#1a1a1a;--mut:#666}@media(prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e8e8e8;--mut:#9aa}}
 body{background:var(--bg);color:var(--fg);font:14px system-ui;margin:16px;max-width:1100px}h1{font-size:20px}h2{font-size:16px;margin:30px 0 2px}p{color:var(--mut);margin:2px 0 6px}.c{height:380px}.c2{height:300px}</style>
-<h1>Beyond Pixels: how the runs behave (preliminary)</h1><p>near_bias r0.95 (strong shortcut). Solid = biased cell, dashed = matched no_bias control. Colour = model.</p>
+<h1>Shortcut Twins: how the runs behave (preliminary)</h1><p>near_bias r0.95 (strong shortcut). Solid = biased cell, dashed = matched no_bias control. Colour = model.</p>
 <h2>1. CNN training traces</h2><p>Per epoch, every seed. Marker = epoch picked by the matched-validation rule (never by test). Trace = how training evolves, not a result.</p>
 <div id=t1 class=c2></div><div id=t2 class=c2></div><div id=t3 class=c2></div>
 <h2>2. Diffusion training checkpoints (draws 1 and 2 and their controls)</h2><p>Gap and conflicting accuracy of the EMA checkpoints saved during training, and the held-out denoising loss.</p><div id=d1 class=c2></div><div id=d2 class=c2></div>

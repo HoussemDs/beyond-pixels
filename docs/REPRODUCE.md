@@ -2,6 +2,8 @@
 
 This is the working record of how every number was produced, in date order: later sections add to or supersede earlier ones. Runs are listed in `outputs/manifest.csv` (built by `scripts/build_manifest.py`); the analyses read only rows with `usable = yes`. The analysis rules are in `docs/analysis-plan.md`.
 
+The project's working name was Beyond Pixels, so Kaggle datasets, kernels and tracking names keep the `beyond-pixels` prefix.
+
 About this copy: the two Kaggle accounts appear as `account-a` (EDU) and `account-b` (PRO). File hashes and commit ids below refer to the original files and the original history, from before this relabelling. Anything under `data/` (latents, checkpoints, job files), the saved maps, most per-subject prediction files and the Kaggle datasets are not in the repository and are available on request.
 
 ## 1. Data and weights

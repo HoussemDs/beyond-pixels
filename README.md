@@ -1,6 +1,6 @@
-# Beyond Pixels
+# Shortcut Twins
 
-**Do diffusion classifiers avoid shortcuts, and can explanation maps show it?**
+**Does a brain MRI classifier use the shortcut, and does its explanation map show it?**
 Twin-based evidence on synthetic 3D brain MRI.
 
 A shortcut is a feature that goes with the label in the training data but does not cause it. This project asks whether a latent diffusion classifier leans on such a shortcut less than a 3D CNN, and whether explanation maps can tell when a model does.
@@ -63,7 +63,7 @@ These explanation results are descriptive: the metrics were chosen after a first
 ## Quick start
 
 ```bash
-git clone https://github.com/HoussemDs/beyond-pixels && cd beyond-pixels
+git clone https://github.com/HoussemDs/shortcut-twins && cd shortcut-twins
 python3 -m venv .venv && source .venv/bin/activate
 pip install numpy scipy pandas scikit-learn matplotlib torch nibabel monai==1.6.1
 for t in tests/test_*.py; do python "$t" || break; done    # known-answer tests, CPU
