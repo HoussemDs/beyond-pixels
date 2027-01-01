@@ -1,0 +1,942 @@
+
+## cell
+- cnn balanced far_bias full [gap]: -1.16 [-7.71, +5.73] (n=4)
+- cnn balanced far_bias full [acc]: +84.82 [+81.66, +87.78] (n=4)
+- cnn balanced far_bias full [twin]: +0.02 [-0.01, +0.07] (n=4)
+- cnn balanced near_bias full [gap]: -1.69 [-8.11, +5.19] (n=4)
+- cnn balanced near_bias full [acc]: +84.62 [+81.51, +87.58] (n=4)
+- cnn balanced near_bias full [twin]: -0.01 [-0.01, +0.00] (n=4)
+- cnn balanced near_bias r0.80 [gap]: +2.09 [-5.49, +10.53] (n=8)
+- cnn balanced near_bias r0.80 [acc]: +84.30 [+81.21, +87.11] (n=8)
+- cnn balanced near_bias r0.80 [twin]: +0.06 [+0.01, +0.13] (n=8)
+- cnn balanced near_bias r0.95 [gap]: +55.11 [+41.55, +67.08] (n=8)
+- cnn balanced near_bias r0.95 [acc]: +82.25 [+78.54, +85.84] (n=8)
+- cnn balanced near_bias r0.95 [twin]: +1.42 [+1.17, +1.65] (n=8)
+- cnn balanced no_bias full [gap]: -0.72 [-7.55, +6.53] (n=2)
+- cnn balanced no_bias full [acc]: +84.77 [+81.36, +88.18] (n=2)
+- cnn balanced no_bias n740 [gap]: -1.09 [-7.89, +5.92] (n=4)
+- cnn balanced no_bias n740 [acc]: +83.77 [+80.61, +86.72] (n=4)
+- cnn balanced_last far_bias full [gap]: -0.47 [-6.98, +6.40] (n=4)
+- cnn balanced_last far_bias full [acc]: +84.77 [+81.66, +87.73] (n=4)
+- cnn balanced_last far_bias full [twin]: +0.00 [-0.01, +0.02] (n=4)
+- cnn balanced_last near_bias full [gap]: -0.58 [-7.02, +6.19] (n=4)
+- cnn balanced_last near_bias full [acc]: +84.32 [+81.26, +87.27] (n=4)
+- cnn balanced_last near_bias full [twin]: -0.00 [-0.01, +0.01] (n=4)
+- cnn balanced_last near_bias r0.80 [gap]: +2.68 [-4.28, +9.88] (n=8)
+- cnn balanced_last near_bias r0.80 [acc]: +83.57 [+80.43, +86.61] (n=8)
+- cnn balanced_last near_bias r0.80 [twin]: +0.08 [+0.03, +0.15] (n=8)
+- cnn balanced_last near_bias r0.95 [gap]: +55.11 [+41.46, +67.63] (n=8)
+- cnn balanced_last near_bias r0.95 [acc]: +82.25 [+78.62, +85.67] (n=8)
+- cnn balanced_last near_bias r0.95 [twin]: +1.42 [+1.18, +1.65] (n=8)
+- cnn balanced_last no_bias full [gap]: -0.86 [-7.77, +6.22] (n=2)
+- cnn balanced_last no_bias full [acc]: +84.67 [+81.36, +87.78] (n=2)
+- cnn balanced_last no_bias n740 [gap]: -1.11 [-7.72, +5.64] (n=4)
+- cnn balanced_last no_bias n740 [acc]: +84.12 [+80.81, +87.17] (n=4)
+- cnn balanced_valloss far_bias full [gap]: -1.00 [-7.73, +6.06] (n=4)
+- cnn balanced_valloss far_bias full [acc]: +84.57 [+81.41, +87.58] (n=4)
+- cnn balanced_valloss far_bias full [twin]: +0.00 [-0.02, +0.02] (n=4)
+- cnn balanced_valloss near_bias full [gap]: -1.18 [-7.61, +5.58] (n=4)
+- cnn balanced_valloss near_bias full [acc]: +84.62 [+81.46, +87.68] (n=4)
+- cnn balanced_valloss near_bias full [twin]: -0.01 [-0.02, +0.00] (n=4)
+- cnn balanced_valloss near_bias r0.80 [gap]: -0.27 [-6.68, +6.44] (n=8)
+- cnn balanced_valloss near_bias r0.80 [acc]: +84.30 [+81.26, +87.17] (n=8)
+- cnn balanced_valloss near_bias r0.80 [twin]: +0.02 [+0.01, +0.04] (n=8)
+- cnn balanced_valloss near_bias r0.95 [gap]: +14.03 [+4.44, +23.76] (n=8)
+- cnn balanced_valloss near_bias r0.95 [acc]: +84.90 [+81.98, +87.68] (n=8)
+- cnn balanced_valloss near_bias r0.95 [twin]: +0.50 [+0.32, +0.64] (n=8)
+- cnn balanced_valloss no_bias full [gap]: -0.81 [-7.79, +6.42] (n=2)
+- cnn balanced_valloss no_bias full [acc]: +83.97 [+80.76, +87.17] (n=2)
+- cnn balanced_valloss no_bias n740 [gap]: -0.86 [-7.55, +6.29] (n=4)
+- cnn balanced_valloss no_bias n740 [acc]: +84.12 [+80.96, +87.12] (n=4)
+- cnn balancedaug near_bias r0.95 [gap]: +3.19 [-4.35, +11.74] (n=4)
+- cnn balancedaug near_bias r0.95 [acc]: +73.10 [+57.21, +85.42] (n=4)
+- cnn balancedaug near_bias r0.95 [twin]: +0.10 [+0.04, +0.17] (n=4)
+- cnn balancedaug no_bias n740 [gap]: +0.32 [-6.11, +7.16] (n=4)
+- cnn balancedaug no_bias n740 [acc]: +71.74 [+57.21, +84.57] (n=4)
+- cnn balancedaug_last near_bias r0.95 [gap]: +0.24 [-6.14, +6.86] (n=4)
+- cnn balancedaug_last near_bias r0.95 [acc]: +67.64 [+49.70, +85.27] (n=4)
+- cnn balancedaug_last near_bias r0.95 [twin]: +0.10 [+0.05, +0.16] (n=4)
+- cnn balancedaug_last no_bias n740 [gap]: -0.57 [-7.06, +6.14] (n=4)
+- cnn balancedaug_last no_bias n740 [acc]: +67.23 [+49.50, +84.57] (n=4)
+- cnn balancedaug_valloss near_bias r0.95 [gap]: +3.49 [-4.25, +12.30] (n=4)
+- cnn balancedaug_valloss near_bias r0.95 [acc]: +72.95 [+57.41, +85.37] (n=4)
+- cnn balancedaug_valloss near_bias r0.95 [twin]: +0.08 [+0.01, +0.16] (n=4)
+- cnn balancedaug_valloss no_bias n740 [gap]: +0.32 [-6.21, +7.46] (n=4)
+- cnn balancedaug_valloss no_bias n740 [acc]: +71.74 [+56.91, +84.67] (n=4)
+- cnn balancedaugfull near_bias r0.95 [gap]: -1.11 [-9.70, +7.31] (n=2)
+- cnn balancedaugfull near_bias r0.95 [acc]: +58.02 [+51.70, +64.33] (n=2)
+- cnn balancedaugfull near_bias r0.95 [twin]: -0.07 [-0.09, -0.04] (n=2)
+- cnn balancedaugfull no_bias n740 [gap]: -2.04 [-9.58, +5.88] (n=2)
+- cnn balancedaugfull no_bias n740 [acc]: +68.74 [+51.90, +85.17] (n=2)
+- cnn balancedaugfull_last near_bias r0.95 [gap]: -1.20 [-9.85, +7.49] (n=2)
+- cnn balancedaugfull_last near_bias r0.95 [acc]: +58.32 [+52.30, +64.13] (n=2)
+- cnn balancedaugfull_last near_bias r0.95 [twin]: -0.07 [-0.12, -0.04] (n=2)
+- cnn balancedaugfull_last no_bias n740 [gap]: -0.48 [-8.07, +7.64] (n=2)
+- cnn balancedaugfull_last no_bias n740 [acc]: +66.93 [+46.89, +85.97] (n=2)
+- cnn balancedaugfull_valloss near_bias r0.95 [gap]: -1.11 [-9.65, +7.55] (n=2)
+- cnn balancedaugfull_valloss near_bias r0.95 [acc]: +58.02 [+51.70, +64.33] (n=2)
+- cnn balancedaugfull_valloss near_bias r0.95 [twin]: -0.07 [-0.10, -0.04] (n=2)
+- cnn balancedaugfull_valloss no_bias n740 [gap]: -1.53 [-8.70, +6.10] (n=2)
+- cnn balancedaugfull_valloss no_bias n740 [acc]: +69.84 [+51.70, +87.17] (n=2)
+- cnn plain far_bias full [gap]: +15.62 [+6.49, +25.03] (n=6)
+- cnn plain far_bias full [acc]: +86.24 [+83.40, +89.01] (n=6)
+- cnn plain far_bias full [twin]: +0.67 [+0.50, +0.87] (n=6)
+- cnn plain near_bias full [gap]: +12.14 [+2.98, +21.21] (n=6)
+- cnn plain near_bias full [acc]: +86.04 [+83.03, +88.94] (n=6)
+- cnn plain near_bias full [twin]: +0.41 [+0.27, +0.53] (n=6)
+- cnn plain near_bias r0.80 [gap]: +52.64 [+44.00, +61.36] (n=8)
+- cnn plain near_bias r0.80 [acc]: +83.45 [+80.06, +86.56] (n=8)
+- cnn plain near_bias r0.80 [twin]: +1.68 [+1.53, +1.88] (n=8)
+- cnn plain near_bias r0.95 [gap]: +89.16 [+80.62, +95.87] (n=8)
+- cnn plain near_bias r0.95 [acc]: +75.58 [+71.66, +79.63] (n=8)
+- cnn plain near_bias r0.95 [twin]: +3.06 [+2.57, +3.55] (n=8)
+- cnn plain no_bias full [gap]: -1.06 [-7.66, +5.75] (n=6)
+- cnn plain no_bias full [acc]: +85.14 [+81.93, +88.11] (n=6)
+- cnn plain no_bias n740 [gap]: -1.66 [-8.31, +5.25] (n=4)
+- cnn plain no_bias n740 [acc]: +84.82 [+81.61, +87.83] (n=4)
+- cnn plain_last far_bias full [gap]: +20.55 [+13.38, +28.35] (n=6)
+- cnn plain_last far_bias full [acc]: +86.64 [+83.63, +89.41] (n=6)
+- cnn plain_last far_bias full [twin]: +0.69 [+0.65, +0.73] (n=6)
+- cnn plain_last near_bias full [gap]: +20.03 [+12.48, +27.98] (n=6)
+- cnn plain_last near_bias full [acc]: +86.14 [+83.10, +89.01] (n=6)
+- cnn plain_last near_bias full [twin]: +0.62 [+0.57, +0.67] (n=6)
+- cnn plain_last near_bias r0.80 [gap]: +42.43 [+32.40, +52.60] (n=8)
+- cnn plain_last near_bias r0.80 [acc]: +85.34 [+82.23, +88.23] (n=8)
+- cnn plain_last near_bias r0.80 [twin]: +1.44 [+1.20, +1.60] (n=8)
+- cnn plain_last near_bias r0.95 [gap]: +82.21 [+75.76, +88.28] (n=8)
+- cnn plain_last near_bias r0.95 [acc]: +77.20 [+73.48, +80.76] (n=8)
+- cnn plain_last near_bias r0.95 [twin]: +2.50 [+2.30, +2.69] (n=8)
+- cnn plain_last no_bias full [gap]: -1.04 [-7.33, +5.53] (n=6)
+- cnn plain_last no_bias full [acc]: +84.17 [+81.06, +87.14] (n=6)
+- cnn plain_last no_bias n740 [gap]: -2.19 [-8.64, +4.43] (n=4)
+- cnn plain_last no_bias n740 [acc]: +84.62 [+81.46, +87.58] (n=4)
+- cnn plain_valloss far_bias full [gap]: +19.60 [+11.36, +28.13] (n=6)
+- cnn plain_valloss far_bias full [acc]: +87.17 [+84.20, +90.01] (n=6)
+- cnn plain_valloss far_bias full [twin]: +0.70 [+0.62, +0.78] (n=6)
+- cnn plain_valloss near_bias full [gap]: +17.75 [+7.45, +28.30] (n=6)
+- cnn plain_valloss near_bias full [acc]: +86.44 [+83.57, +89.18] (n=6)
+- cnn plain_valloss near_bias full [twin]: +0.56 [+0.36, +0.73] (n=6)
+- cnn plain_valloss near_bias r0.80 [gap]: +42.93 [+31.74, +55.29] (n=8)
+- cnn plain_valloss near_bias r0.80 [acc]: +85.15 [+81.83, +88.11] (n=8)
+- cnn plain_valloss near_bias r0.80 [twin]: +1.43 [+1.17, +1.66] (n=8)
+- cnn plain_valloss near_bias r0.95 [gap]: +71.61 [+53.01, +86.17] (n=8)
+- cnn plain_valloss near_bias r0.95 [acc]: +77.89 [+73.96, +81.98] (n=8)
+- cnn plain_valloss near_bias r0.95 [twin]: +2.19 [+1.65, +2.65] (n=8)
+- cnn plain_valloss no_bias full [gap]: -1.14 [-7.59, +5.74] (n=6)
+- cnn plain_valloss no_bias full [acc]: +85.20 [+82.03, +88.18] (n=6)
+- cnn plain_valloss no_bias n740 [gap]: -2.19 [-8.70, +4.48] (n=4)
+- cnn plain_valloss no_bias n740 [acc]: +84.62 [+81.46, +87.53] (n=4)
+- cnn refit far_bias full [gap]: -1.84 [-8.43, +4.99] (n=6)
+- cnn refit far_bias full [acc]: +84.57 [+81.33, +87.64] (n=6)
+- cnn refit far_bias full [twin]: -0.04 [-0.08, +0.01] (n=6)
+- cnn refit near_bias full [gap]: +0.67 [-6.19, +7.59] (n=6)
+- cnn refit near_bias full [acc]: +85.17 [+82.03, +88.11] (n=6)
+- cnn refit near_bias full [twin]: +0.14 [+0.09, +0.19] (n=6)
+- cnn refit near_bias r0.80 [gap]: +5.13 [-1.99, +12.36] (n=8)
+- cnn refit near_bias r0.80 [acc]: +86.21 [+83.23, +89.04] (n=8)
+- cnn refit near_bias r0.80 [twin]: +0.10 [+0.03, +0.18] (n=8)
+- cnn refit near_bias r0.95 [gap]: +7.12 [-0.12, +14.76] (n=8)
+- cnn refit near_bias r0.95 [acc]: +85.39 [+82.50, +88.14] (n=8)
+- cnn refit near_bias r0.95 [twin]: +0.03 [-0.09, +0.16] (n=8)
+- cnn refit no_bias full [gap]: -1.49 [-8.03, +5.18] (n=6)
+- cnn refit no_bias full [acc]: +85.07 [+81.93, +88.01] (n=6)
+- cnn refit no_bias n740 [gap]: -1.43 [-8.04, +5.25] (n=4)
+- cnn refit no_bias n740 [acc]: +85.17 [+81.91, +88.18] (n=4)
+- cnn refit_unbalanced far_bias full [gap]: +17.99 [+9.90, +26.27] (n=6)
+- cnn refit_unbalanced far_bias full [acc]: +87.11 [+84.13, +89.91] (n=6)
+- cnn refit_unbalanced far_bias full [twin]: +0.73 [+0.68, +0.77] (n=6)
+- cnn refit_unbalanced near_bias full [gap]: +14.01 [+4.87, +23.39] (n=6)
+- cnn refit_unbalanced near_bias full [acc]: +86.17 [+83.13, +89.01] (n=6)
+- cnn refit_unbalanced near_bias full [twin]: +0.45 [+0.31, +0.56] (n=6)
+- cnn refit_unbalanced near_bias r0.80 [gap]: +24.14 [+16.55, +32.40] (n=8)
+- cnn refit_unbalanced near_bias r0.80 [acc]: +86.92 [+84.00, +89.73] (n=8)
+- cnn refit_unbalanced near_bias r0.80 [twin]: +0.75 [+0.63, +0.90] (n=8)
+- cnn refit_unbalanced near_bias r0.95 [gap]: +28.67 [+20.23, +37.18] (n=8)
+- cnn refit_unbalanced near_bias r0.95 [acc]: +86.36 [+83.33, +89.08] (n=8)
+- cnn refit_unbalanced near_bias r0.95 [twin]: +0.72 [+0.59, +0.84] (n=8)
+- cnn refit_unbalanced no_bias full [gap]: -1.56 [-8.19, +5.17] (n=6)
+- cnn refit_unbalanced no_bias full [acc]: +85.14 [+82.06, +88.11] (n=6)
+- cnn refit_unbalanced no_bias n740 [gap]: -2.35 [-8.89, +4.51] (n=4)
+- cnn refit_unbalanced no_bias n740 [acc]: +84.87 [+81.66, +87.88] (n=4)
+- diffusion balanced far_bias full [gap]: -1.69 [-8.69, +5.36] (n=2)
+- diffusion balanced far_bias full [acc]: +84.07 [+80.76, +87.17] (n=2)
+- diffusion balanced far_bias full [twin]: -0.02 [-0.04, -0.00] (n=2)
+- diffusion balanced near_bias full [gap]: +1.48 [-5.88, +9.14] (n=2)
+- diffusion balanced near_bias full [acc]: +84.17 [+80.76, +87.37] (n=2)
+- diffusion balanced near_bias full [twin]: +0.07 [+0.05, +0.09] (n=2)
+- diffusion balanced near_bias r0.80 [gap]: +1.53 [-5.37, +8.58] (n=6)
+- diffusion balanced near_bias r0.80 [acc]: +85.12 [+81.90, +88.11] (n=6)
+- diffusion balanced near_bias r0.80 [twin]: +0.09 [+0.07, +0.10] (n=6)
+- diffusion balanced near_bias r0.95 [gap]: +1.47 [-6.04, +9.01] (n=8)
+- diffusion balanced near_bias r0.95 [acc]: +83.30 [+79.76, +86.47] (n=8)
+- diffusion balanced near_bias r0.95 [twin]: +0.11 [+0.05, +0.16] (n=8)
+- diffusion balanced no_bias full [gap]: -2.05 [-8.80, +4.88] (n=2)
+- diffusion balanced no_bias full [acc]: +84.17 [+80.76, +87.37] (n=2)
+- diffusion balanced no_bias full [twin]: +0.00 [+0.00, +0.00] (n=2)
+- diffusion balanced no_bias n740 [gap]: -1.43 [-8.40, +5.76] (n=4)
+- diffusion balanced no_bias n740 [acc]: +84.07 [+80.71, +87.22] (n=4)
+- diffusion balanced no_bias n740 [twin]: +0.00 [+0.00, +0.00] (n=4)
+- diffusion plain far_bias full [gap]: +24.06 [+16.26, +32.36] (n=6)
+- diffusion plain far_bias full [acc]: +87.11 [+84.03, +89.95] (n=6)
+- diffusion plain far_bias full [twin]: +0.89 [+0.85, +0.93] (n=6)
+- diffusion plain near_bias full [gap]: +7.64 [+0.41, +15.01] (n=6)
+- diffusion plain near_bias full [acc]: +86.07 [+83.00, +88.98] (n=6)
+- diffusion plain near_bias full [twin]: +0.25 [+0.22, +0.27] (n=6)
+- diffusion plain near_bias r0.80 [gap]: +19.94 [+11.88, +28.44] (n=4)
+- diffusion plain near_bias r0.80 [acc]: +86.44 [+83.37, +89.38] (n=4)
+- diffusion plain near_bias r0.80 [twin]: +0.51 [+0.47, +0.56] (n=4)
+- diffusion plain near_bias r0.95 [gap]: +24.76 [+16.79, +33.15] (n=3)
+- diffusion plain near_bias r0.95 [acc]: +87.37 [+84.30, +90.38] (n=3)
+- diffusion plain near_bias r0.95 [twin]: +0.75 [+0.70, +0.80] (n=3)
+- diffusion plain no_bias full [gap]: -2.25 [-8.80, +4.37] (n=6)
+- diffusion plain no_bias full [acc]: +85.00 [+81.80, +88.08] (n=6)
+- diffusion plain no_bias n740 [gap]: -2.93 [-9.54, +3.73] (n=3)
+- diffusion plain no_bias n740 [acc]: +84.64 [+81.36, +87.78] (n=3)
+- diffusion plain no_bias n800 [gap]: -1.46 [-8.31, +5.24] (n=1)
+- diffusion plain no_bias n800 [acc]: +84.97 [+81.76, +88.18] (n=1)
+- diffusion plain_all far_bias full [gap]: +24.06 [+16.21, +32.39] (n=6)
+- diffusion plain_all far_bias full [acc]: +87.11 [+84.07, +89.95] (n=6)
+- diffusion plain_all far_bias full [twin]: +0.89 [+0.85, +0.93] (n=6)
+- diffusion plain_all near_bias full [gap]: +7.64 [+0.53, +14.94] (n=6)
+- diffusion plain_all near_bias full [acc]: +86.07 [+83.03, +88.98] (n=6)
+- diffusion plain_all near_bias full [twin]: +0.25 [+0.22, +0.27] (n=6)
+- diffusion plain_all near_bias r0.80 [gap]: +19.94 [+11.92, +28.36] (n=4)
+- diffusion plain_all near_bias r0.80 [acc]: +86.44 [+83.37, +89.38] (n=4)
+- diffusion plain_all near_bias r0.80 [twin]: +0.51 [+0.47, +0.56] (n=4)
+- diffusion plain_all near_bias r0.95 [gap]: +24.60 [+16.64, +32.85] (n=6)
+- diffusion plain_all near_bias r0.95 [acc]: +87.44 [+84.37, +90.36] (n=6)
+- diffusion plain_all no_bias full [gap]: -2.25 [-8.87, +4.41] (n=6)
+- diffusion plain_all no_bias full [acc]: +85.00 [+81.80, +88.04] (n=6)
+- diffusion plain_all no_bias full [twin]: -0.00 [-0.00, +0.00] (n=6)
+- diffusion plain_all no_bias n740 [gap]: -2.93 [-9.53, +3.75] (n=3)
+- diffusion plain_all no_bias n740 [acc]: +84.64 [+81.43, +87.71] (n=3)
+- diffusion plain_all no_bias n740 [twin]: +0.00 [+0.00, +0.00] (n=3)
+- diffusion refit1a far_bias full [gap]: +7.46 [+0.36, +14.77] (n=6)
+- diffusion refit1a far_bias full [acc]: +86.67 [+83.63, +89.55] (n=6)
+- diffusion refit1a far_bias full [twin]: +0.36 [+0.34, +0.40] (n=6)
+- diffusion refit1a near_bias full [gap]: +7.49 [+0.47, +14.93] (n=6)
+- diffusion refit1a near_bias full [acc]: +85.47 [+82.40, +88.44] (n=6)
+- diffusion refit1a near_bias full [twin]: +0.20 [+0.16, +0.24] (n=6)
+- diffusion refit1a near_bias r0.80 [gap]: +3.03 [-4.16, +10.46] (n=4)
+- diffusion refit1a near_bias r0.80 [acc]: +84.80 [+81.70, +87.78] (n=4)
+- diffusion refit1a near_bias r0.80 [twin]: +0.06 [+0.03, +0.08] (n=4)
+- diffusion refit1a near_bias r0.95 [gap]: +0.17 [-6.79, +7.12] (n=3)
+- diffusion refit1a near_bias r0.95 [acc]: +84.44 [+81.23, +87.58] (n=3)
+- diffusion refit1a near_bias r0.95 [twin]: +0.01 [-0.01, +0.03] (n=3)
+- diffusion refit1a no_bias full [gap]: -1.98 [-8.62, +4.80] (n=6)
+- diffusion refit1a no_bias full [acc]: +84.84 [+81.63, +87.88] (n=6)
+- diffusion refit1a no_bias n740 [gap]: -1.67 [-8.49, +5.19] (n=3)
+- diffusion refit1a no_bias n740 [acc]: +84.57 [+81.23, +87.71] (n=3)
+- diffusion refit1a no_bias n800 [gap]: -2.74 [-9.47, +4.02] (n=1)
+- diffusion refit1a no_bias n800 [acc]: +84.77 [+81.36, +87.98] (n=1)
+- diffusion refit1a_unbalanced far_bias full [gap]: +19.83 [+12.17, +27.83] (n=6)
+- diffusion refit1a_unbalanced far_bias full [acc]: +86.97 [+84.00, +89.85] (n=6)
+- diffusion refit1a_unbalanced far_bias full [twin]: +0.72 [+0.70, +0.75] (n=6)
+- diffusion refit1a_unbalanced near_bias full [gap]: +8.86 [+1.58, +16.39] (n=6)
+- diffusion refit1a_unbalanced near_bias full [acc]: +86.11 [+83.03, +89.04] (n=6)
+- diffusion refit1a_unbalanced near_bias full [twin]: +0.25 [+0.23, +0.28] (n=6)
+- diffusion refit1a_unbalanced near_bias r0.80 [gap]: +16.83 [+8.63, +25.39] (n=4)
+- diffusion refit1a_unbalanced near_bias r0.80 [acc]: +86.51 [+83.43, +89.38] (n=4)
+- diffusion refit1a_unbalanced near_bias r0.80 [twin]: +0.43 [+0.37, +0.48] (n=4)
+- diffusion refit1a_unbalanced near_bias r0.95 [gap]: +20.08 [+11.99, +28.44] (n=3)
+- diffusion refit1a_unbalanced near_bias r0.95 [acc]: +86.17 [+83.03, +89.11] (n=3)
+- diffusion refit1a_unbalanced near_bias r0.95 [twin]: +0.53 [+0.49, +0.58] (n=3)
+- diffusion refit1a_unbalanced no_bias full [gap]: -3.14 [-9.63, +3.51] (n=6)
+- diffusion refit1a_unbalanced no_bias full [acc]: +84.97 [+81.73, +88.08] (n=6)
+- diffusion refit1a_unbalanced no_bias n740 [gap]: -2.74 [-9.33, +4.07] (n=3)
+- diffusion refit1a_unbalanced no_bias n740 [acc]: +84.77 [+81.50, +87.84] (n=3)
+- diffusion refit1a_unbalanced no_bias n800 [gap]: -1.18 [-8.05, +5.79] (n=1)
+- diffusion refit1a_unbalanced no_bias n800 [acc]: +85.17 [+81.96, +88.18] (n=1)
+- diffusion refit1b far_bias full [gap]: -2.15 [-8.71, +4.55] (n=6)
+- diffusion refit1b far_bias full [acc]: +84.84 [+81.63, +87.84] (n=6)
+- diffusion refit1b far_bias full [twin]: -0.02 [-0.05, +0.02] (n=6)
+- diffusion refit1b near_bias full [gap]: -3.40 [-9.99, +3.28] (n=6)
+- diffusion refit1b near_bias full [acc]: +84.54 [+81.30, +87.64] (n=6)
+- diffusion refit1b near_bias full [twin]: -0.06 [-0.07, -0.05] (n=6)
+- diffusion refit1b near_bias r0.80 [gap]: -4.24 [-10.79, +2.48] (n=4)
+- diffusion refit1b near_bias r0.80 [acc]: +84.54 [+81.30, +87.64] (n=4)
+- diffusion refit1b near_bias r0.80 [twin]: -0.06 [-0.09, -0.04] (n=4)
+- diffusion refit1b near_bias r0.95 [gap]: -4.50 [-10.98, +2.18] (n=4)
+- diffusion refit1b near_bias r0.95 [acc]: +84.47 [+81.16, +87.64] (n=4)
+- diffusion refit1b near_bias r0.95 [twin]: -0.08 [-0.09, -0.05] (n=4)
+- diffusion refit1b no_bias full [gap]: -1.40 [-8.06, +5.44] (n=5)
+- diffusion refit1b no_bias full [acc]: +85.01 [+81.72, +88.02] (n=5)
+- diffusion refit1b no_bias n740 [gap]: -1.67 [-8.68, +5.55] (n=3)
+- diffusion refit1b no_bias n740 [acc]: +85.30 [+82.10, +88.38] (n=3)
+- diffusion refit1b no_bias n800 [gap]: -1.18 [-7.99, +5.84] (n=1)
+- diffusion refit1b no_bias n800 [acc]: +85.17 [+81.96, +88.18] (n=1)
+- diffusion refit1b_unbalanced far_bias full [gap]: -1.29 [-8.05, +5.57] (n=6)
+- diffusion refit1b_unbalanced far_bias full [acc]: +85.34 [+82.10, +88.38] (n=6)
+- diffusion refit1b_unbalanced far_bias full [twin]: +0.03 [+0.00, +0.05] (n=6)
+- diffusion refit1b_unbalanced near_bias full [gap]: +15.42 [+7.94, +23.54] (n=6)
+- diffusion refit1b_unbalanced near_bias full [acc]: +85.97 [+83.07, +88.71] (n=6)
+- diffusion refit1b_unbalanced near_bias full [twin]: +0.42 [+0.37, +0.46] (n=6)
+- diffusion refit1b_unbalanced near_bias r0.80 [gap]: +16.86 [+9.10, +25.17] (n=4)
+- diffusion refit1b_unbalanced near_bias r0.80 [acc]: +86.04 [+83.10, +88.91] (n=4)
+- diffusion refit1b_unbalanced near_bias r0.80 [twin]: +0.43 [+0.38, +0.49] (n=4)
+- diffusion refit1b_unbalanced near_bias r0.95 [gap]: +19.78 [+11.72, +28.24] (n=4)
+- diffusion refit1b_unbalanced near_bias r0.95 [acc]: +86.21 [+83.17, +89.04] (n=4)
+- diffusion refit1b_unbalanced near_bias r0.95 [twin]: +0.49 [+0.44, +0.53] (n=4)
+- diffusion refit1b_unbalanced no_bias full [gap]: -1.86 [-8.38, +4.83] (n=5)
+- diffusion refit1b_unbalanced no_bias full [acc]: +84.53 [+81.32, +87.54] (n=5)
+- diffusion refit1b_unbalanced no_bias n740 [gap]: -2.62 [-9.19, +4.22] (n=3)
+- diffusion refit1b_unbalanced no_bias n740 [acc]: +85.10 [+81.90, +88.18] (n=3)
+- diffusion refit1b_unbalanced no_bias n800 [gap]: -2.74 [-9.38, +4.12] (n=1)
+- diffusion refit1b_unbalanced no_bias n800 [acc]: +84.77 [+81.56, +87.98] (n=1)
+
+## cnn_minus_diffusion
+- far_bias full: CNN plain - diffusion plain [gap]: -8.44 [-15.52, -1.32]
+- far_bias full: CNN plain - diffusion plain [twin]: -0.22 [-0.39, -0.02]
+- far_bias full: CNN plain - diffusion plain [acc]: -0.87 [-2.51, +0.80]
+- near_bias full: CNN plain - diffusion plain [gap]: +4.50 [-2.30, +11.30]
+- near_bias full: CNN plain - diffusion plain [twin]: +0.16 [+0.03, +0.28]
+- near_bias full: CNN plain - diffusion plain [acc]: -0.03 [-1.60, +1.64]
+- near_bias r0.80: CNN plain - diffusion plain [gap]: +32.70 [+24.59, +41.54]
+- near_bias r0.80: CNN plain - diffusion plain [twin]: +1.17 [+1.01, +1.37]
+- near_bias r0.80: CNN plain - diffusion plain [acc]: -2.99 [-5.95, -0.18]
+- near_bias r0.95: CNN plain - diffusion plain [gap]: +64.40 [+54.03, +74.93]
+- near_bias r0.95: CNN plain - diffusion plain [twin]: +2.31 [+1.81, +2.80]
+- near_bias r0.95: CNN plain - diffusion plain [acc]: -11.79 [-15.76, -7.77]
+- no_bias full: CNN plain - diffusion plain [gap]: +1.19 [-1.05, +3.73]
+- no_bias full: CNN plain - diffusion plain [acc]: +0.13 [-1.00, +1.17]
+- no_bias n740: CNN plain - diffusion plain [gap]: +1.26 [-1.56, +4.42]
+- no_bias n740: CNN plain - diffusion plain [acc]: +0.18 [-1.10, +1.52]
+- far_bias full: CNN refit - diffusion refit1a [gap]: -9.29 [-13.40, -5.56]
+- far_bias full: CNN refit - diffusion refit1a [twin]: -0.41 [-0.46, -0.35]
+- far_bias full: CNN refit - diffusion refit1a [acc]: -2.10 [-3.97, -0.43]
+- near_bias full: CNN refit - diffusion refit1a [gap]: -6.81 [-10.87, -3.34]
+- near_bias full: CNN refit - diffusion refit1a [twin]: -0.06 [-0.12, +0.01]
+- near_bias full: CNN refit - diffusion refit1a [acc]: -0.30 [-1.70, +1.07]
+- near_bias r0.80: CNN refit - diffusion refit1a [gap]: +2.10 [-2.31, +6.28]
+- near_bias r0.80: CNN refit - diffusion refit1a [twin]: +0.05 [-0.03, +0.13]
+- near_bias r0.80: CNN refit - diffusion refit1a [acc]: +1.40 [-0.13, +2.99]
+- near_bias r0.95: CNN refit - diffusion refit1a [gap]: +6.95 [+1.51, +12.79]
+- near_bias r0.95: CNN refit - diffusion refit1a [twin]: +0.02 [-0.10, +0.15]
+- near_bias r0.95: CNN refit - diffusion refit1a [acc]: +0.95 [-1.00, +2.91]
+- no_bias full: CNN refit - diffusion refit1a [gap]: +0.49 [-1.45, +2.56]
+- no_bias full: CNN refit - diffusion refit1a [acc]: +0.23 [-0.50, +1.00]
+- no_bias n740: CNN refit - diffusion refit1a [gap]: +0.24 [-2.24, +2.56]
+- no_bias n740: CNN refit - diffusion refit1a [acc]: +0.60 [-0.42, +1.67]
+- far_bias full: CNN refit - diffusion refit1b [gap]: +0.31 [-2.53, +3.03]
+- far_bias full: CNN refit - diffusion refit1b [twin]: -0.02 [-0.08, +0.04]
+- far_bias full: CNN refit - diffusion refit1b [acc]: -0.27 [-1.47, +0.84]
+- near_bias full: CNN refit - diffusion refit1b [gap]: +4.07 [+1.03, +7.40]
+- near_bias full: CNN refit - diffusion refit1b [twin]: +0.20 [+0.15, +0.25]
+- near_bias full: CNN refit - diffusion refit1b [acc]: +0.63 [-0.54, +1.90]
+- near_bias r0.80: CNN refit - diffusion refit1b [gap]: +9.37 [+5.07, +13.86]
+- near_bias r0.80: CNN refit - diffusion refit1b [twin]: +0.17 [+0.09, +0.25]
+- near_bias r0.80: CNN refit - diffusion refit1b [acc]: +1.67 [-0.20, +3.57]
+- near_bias r0.95: CNN refit - diffusion refit1b [gap]: +11.62 [+6.12, +17.51]
+- near_bias r0.95: CNN refit - diffusion refit1b [twin]: +0.11 [-0.02, +0.23]
+- near_bias r0.95: CNN refit - diffusion refit1b [acc]: +0.92 [-1.05, +2.96]
+- no_bias full: CNN refit - diffusion refit1b [gap]: -0.09 [-2.53, +2.19]
+- no_bias full: CNN refit - diffusion refit1b [acc]: +0.06 [-0.90, +1.07]
+- no_bias n740: CNN refit - diffusion refit1b [gap]: +0.24 [-3.40, +3.85]
+- no_bias n740: CNN refit - diffusion refit1b [acc]: -0.13 [-1.54, +1.19]
+- far_bias full: CNN refit_unbalanced - diffusion refit1a_unbalanced [gap]: -1.84 [-6.22, +2.20]
+- far_bias full: CNN refit_unbalanced - diffusion refit1a_unbalanced [twin]: +0.00 [-0.05, +0.06]
+- far_bias full: CNN refit_unbalanced - diffusion refit1a_unbalanced [acc]: +0.13 [-1.04, +1.30]
+- near_bias full: CNN refit_unbalanced - diffusion refit1a_unbalanced [gap]: +5.15 [-1.19, +11.60]
+- near_bias full: CNN refit_unbalanced - diffusion refit1a_unbalanced [twin]: +0.20 [+0.05, +0.31]
+- near_bias full: CNN refit_unbalanced - diffusion refit1a_unbalanced [acc]: +0.07 [-1.17, +1.37]
+- near_bias r0.80: CNN refit_unbalanced - diffusion refit1a_unbalanced [gap]: +7.31 [+2.21, +13.12]
+- near_bias r0.80: CNN refit_unbalanced - diffusion refit1a_unbalanced [twin]: +0.33 [+0.20, +0.49]
+- near_bias r0.80: CNN refit_unbalanced - diffusion refit1a_unbalanced [acc]: +0.42 [-1.17, +2.05]
+- near_bias r0.95: CNN refit_unbalanced - diffusion refit1a_unbalanced [gap]: +8.59 [+2.40, +14.98]
+- near_bias r0.95: CNN refit_unbalanced - diffusion refit1a_unbalanced [twin]: +0.18 [+0.06, +0.30]
+- near_bias r0.95: CNN refit_unbalanced - diffusion refit1a_unbalanced [acc]: +0.18 [-1.67, +2.04]
+- no_bias full: CNN refit_unbalanced - diffusion refit1a_unbalanced [gap]: +1.58 [-0.61, +4.11]
+- no_bias full: CNN refit_unbalanced - diffusion refit1a_unbalanced [acc]: +0.17 [-0.87, +1.20]
+- no_bias n740: CNN refit_unbalanced - diffusion refit1a_unbalanced [gap]: +0.39 [-2.38, +3.26]
+- no_bias n740: CNN refit_unbalanced - diffusion refit1a_unbalanced [acc]: +0.10 [-1.24, +1.35]
+- far_bias full: CNN refit_unbalanced - diffusion refit1b_unbalanced [gap]: +19.28 [+13.27, +25.82]
+- far_bias full: CNN refit_unbalanced - diffusion refit1b_unbalanced [twin]: +0.70 [+0.65, +0.75]
+- far_bias full: CNN refit_unbalanced - diffusion refit1b_unbalanced [acc]: +1.77 [-0.60, +4.24]
+- near_bias full: CNN refit_unbalanced - diffusion refit1b_unbalanced [gap]: -1.41 [-8.31, +5.01]
+- near_bias full: CNN refit_unbalanced - diffusion refit1b_unbalanced [twin]: +0.03 [-0.11, +0.15]
+- near_bias full: CNN refit_unbalanced - diffusion refit1b_unbalanced [acc]: +0.20 [-1.10, +1.50]
+- near_bias r0.80: CNN refit_unbalanced - diffusion refit1b_unbalanced [gap]: +7.28 [+2.81, +12.05]
+- near_bias r0.80: CNN refit_unbalanced - diffusion refit1b_unbalanced [twin]: +0.32 [+0.20, +0.48]
+- near_bias r0.80: CNN refit_unbalanced - diffusion refit1b_unbalanced [acc]: +0.89 [-0.67, +2.47]
+- near_bias r0.95: CNN refit_unbalanced - diffusion refit1b_unbalanced [gap]: +8.88 [+2.54, +15.29]
+- near_bias r0.95: CNN refit_unbalanced - diffusion refit1b_unbalanced [twin]: +0.23 [+0.10, +0.36]
+- near_bias r0.95: CNN refit_unbalanced - diffusion refit1b_unbalanced [acc]: +0.15 [-1.59, +1.87]
+- no_bias full: CNN refit_unbalanced - diffusion refit1b_unbalanced [gap]: +0.30 [-1.95, +2.59]
+- no_bias full: CNN refit_unbalanced - diffusion refit1b_unbalanced [acc]: +0.61 [-0.57, +1.86]
+- no_bias n740: CNN refit_unbalanced - diffusion refit1b_unbalanced [gap]: +0.27 [-2.17, +2.81]
+- no_bias n740: CNN refit_unbalanced - diffusion refit1b_unbalanced [acc]: -0.23 [-1.57, +1.15]
+- far_bias full: CNN balanced - diffusion balanced [gap]: +0.53 [-3.91, +4.63]
+- far_bias full: CNN balanced - diffusion balanced [twin]: +0.04 [-0.00, +0.09]
+- far_bias full: CNN balanced - diffusion balanced [acc]: +0.75 [-1.00, +2.45]
+- near_bias full: CNN balanced - diffusion balanced [gap]: -3.17 [-7.56, +1.01]
+- near_bias full: CNN balanced - diffusion balanced [twin]: -0.08 [-0.10, -0.06]
+- near_bias full: CNN balanced - diffusion balanced [acc]: +0.45 [-1.40, +2.20]
+- near_bias r0.80: CNN balanced - diffusion balanced [gap]: +0.56 [-4.49, +6.79]
+- near_bias r0.80: CNN balanced - diffusion balanced [twin]: -0.02 [-0.08, +0.05]
+- near_bias r0.80: CNN balanced - diffusion balanced [acc]: -0.82 [-2.61, +1.00]
+- near_bias r0.95: CNN balanced - diffusion balanced [gap]: +53.64 [+39.82, +67.14]
+- near_bias r0.95: CNN balanced - diffusion balanced [twin]: +1.31 [+1.06, +1.55]
+- near_bias r0.95: CNN balanced - diffusion balanced [acc]: -1.05 [-5.39, +3.16]
+- no_bias full: CNN balanced - diffusion balanced [gap]: +1.33 [-2.39, +5.48]
+- no_bias full: CNN balanced - diffusion balanced [acc]: +0.60 [-1.90, +2.71]
+- no_bias n740: CNN balanced - diffusion balanced [gap]: +0.34 [-3.72, +4.82]
+- no_bias n740: CNN balanced - diffusion balanced [acc]: -0.30 [-2.15, +1.60]
+- far_bias full: CNN plain - diffusion plain_all [gap]: -8.44 [-15.55, -1.24]
+- far_bias full: CNN plain - diffusion plain_all [twin]: -0.22 [-0.39, -0.02]
+- far_bias full: CNN plain - diffusion plain_all [acc]: -0.87 [-2.51, +0.73]
+- near_bias full: CNN plain - diffusion plain_all [gap]: +4.50 [-2.37, +11.25]
+- near_bias full: CNN plain - diffusion plain_all [twin]: +0.16 [+0.03, +0.28]
+- near_bias full: CNN plain - diffusion plain_all [acc]: -0.03 [-1.60, +1.67]
+- near_bias r0.80: CNN plain - diffusion plain_all [gap]: +32.70 [+24.66, +41.27]
+- near_bias r0.80: CNN plain - diffusion plain_all [twin]: +1.17 [+1.02, +1.37]
+- near_bias r0.80: CNN plain - diffusion plain_all [acc]: -2.99 [-5.98, -0.18]
+- near_bias r0.95: CNN plain - diffusion plain_all [gap]: +64.56 [+54.20, +75.06]
+- near_bias r0.95: CNN plain - diffusion plain_all [acc]: -11.86 [-15.83, -7.80]
+- no_bias full: CNN plain - diffusion plain_all [gap]: +1.19 [-1.09, +3.71]
+- no_bias full: CNN plain - diffusion plain_all [acc]: +0.13 [-1.00, +1.20]
+- no_bias n740: CNN plain - diffusion plain_all [gap]: +1.26 [-1.54, +4.36]
+- no_bias n740: CNN plain - diffusion plain_all [acc]: +0.18 [-1.15, +1.49]
+- far_bias full: CNN balanced_last - diffusion balanced [gap]: +1.22 [-3.74, +6.52]
+- far_bias full: CNN balanced_last - diffusion balanced [twin]: +0.02 [-0.00, +0.04]
+- far_bias full: CNN balanced_last - diffusion balanced [acc]: +0.70 [-1.60, +2.81]
+- near_bias full: CNN balanced_last - diffusion balanced [gap]: -2.07 [-6.58, +2.90]
+- near_bias full: CNN balanced_last - diffusion balanced [twin]: -0.08 [-0.10, -0.05]
+- near_bias full: CNN balanced_last - diffusion balanced [acc]: +0.15 [-1.90, +2.15]
+- near_bias r0.80: CNN balanced_last - diffusion balanced [gap]: +1.15 [-3.84, +6.76]
+- near_bias r0.80: CNN balanced_last - diffusion balanced [twin]: -0.00 [-0.06, +0.07]
+- near_bias r0.80: CNN balanced_last - diffusion balanced [acc]: -1.55 [-4.08, +1.00]
+- near_bias r0.95: CNN balanced_last - diffusion balanced [gap]: +53.64 [+39.46, +67.18]
+- near_bias r0.95: CNN balanced_last - diffusion balanced [twin]: +1.31 [+1.07, +1.55]
+- near_bias r0.95: CNN balanced_last - diffusion balanced [acc]: -1.05 [-5.29, +3.07]
+- no_bias full: CNN balanced_last - diffusion balanced [gap]: +1.19 [-3.37, +5.97]
+- no_bias full: CNN balanced_last - diffusion balanced [acc]: +0.50 [-1.60, +2.81]
+- no_bias n740: CNN balanced_last - diffusion balanced [gap]: +0.32 [-4.08, +4.81]
+- no_bias n740: CNN balanced_last - diffusion balanced [acc]: +0.05 [-2.10, +2.15]
+- far_bias full: CNN balanced_valloss - diffusion balanced [gap]: +0.69 [-4.13, +6.08]
+- far_bias full: CNN balanced_valloss - diffusion balanced [twin]: +0.02 [-0.01, +0.05]
+- far_bias full: CNN balanced_valloss - diffusion balanced [acc]: +0.50 [-1.70, +2.45]
+- near_bias full: CNN balanced_valloss - diffusion balanced [gap]: -2.67 [-7.09, +1.69]
+- near_bias full: CNN balanced_valloss - diffusion balanced [twin]: -0.08 [-0.10, -0.06]
+- near_bias full: CNN balanced_valloss - diffusion balanced [acc]: +0.45 [-1.40, +2.40]
+- near_bias r0.80: CNN balanced_valloss - diffusion balanced [gap]: -1.80 [-6.79, +2.77]
+- near_bias r0.80: CNN balanced_valloss - diffusion balanced [twin]: -0.06 [-0.08, -0.04]
+- near_bias r0.80: CNN balanced_valloss - diffusion balanced [acc]: -0.82 [-2.94, +1.32]
+- near_bias r0.95: CNN balanced_valloss - diffusion balanced [gap]: +12.56 [+4.60, +21.62]
+- near_bias r0.95: CNN balanced_valloss - diffusion balanced [twin]: +0.39 [+0.21, +0.54]
+- near_bias r0.95: CNN balanced_valloss - diffusion balanced [acc]: +1.60 [-0.90, +4.12]
+- no_bias full: CNN balanced_valloss - diffusion balanced [gap]: +1.24 [-3.07, +5.86]
+- no_bias full: CNN balanced_valloss - diffusion balanced [acc]: -0.20 [-2.20, +1.80]
+- no_bias n740: CNN balanced_valloss - diffusion balanced [gap]: +0.57 [-3.83, +5.13]
+- no_bias n740: CNN balanced_valloss - diffusion balanced [acc]: +0.05 [-1.85, +2.00]
+- near_bias r0.95: CNN balancedaug - diffusion balanced [gap]: +1.72 [-6.12, +10.61]
+- near_bias r0.95: CNN balancedaug - diffusion balanced [twin]: -0.01 [-0.09, +0.08]
+- near_bias r0.95: CNN balancedaug - diffusion balanced [acc]: -10.20 [-26.09, +1.90]
+- no_bias n740: CNN balancedaug - diffusion balanced [gap]: +1.76 [-3.86, +8.53]
+- no_bias n740: CNN balancedaug - diffusion balanced [acc]: -12.32 [-27.00, +0.40]
+- near_bias r0.95: CNN balancedaug_last - diffusion balanced [gap]: -1.23 [-8.78, +6.38]
+- near_bias r0.95: CNN balancedaug_last - diffusion balanced [twin]: -0.00 [-0.08, +0.07]
+- near_bias r0.95: CNN balancedaug_last - diffusion balanced [acc]: -15.66 [-33.63, +1.80]
+- no_bias n740: CNN balancedaug_last - diffusion balanced [gap]: +0.87 [-6.18, +8.56]
+- no_bias n740: CNN balancedaug_last - diffusion balanced [acc]: -16.83 [-34.82, +0.50]
+- near_bias r0.95: CNN balancedaug_valloss - diffusion balanced [gap]: +2.02 [-6.64, +11.23]
+- near_bias r0.95: CNN balancedaug_valloss - diffusion balanced [twin]: -0.03 [-0.11, +0.07]
+- near_bias r0.95: CNN balancedaug_valloss - diffusion balanced [acc]: -10.35 [-26.32, +1.87]
+- no_bias n740: CNN balancedaug_valloss - diffusion balanced [gap]: +1.76 [-4.10, +8.52]
+- no_bias n740: CNN balancedaug_valloss - diffusion balanced [acc]: -12.32 [-27.41, +0.35]
+- near_bias r0.95: CNN balancedaugfull - diffusion balanced [gap]: -2.58 [-13.26, +7.78]
+- near_bias r0.95: CNN balancedaugfull - diffusion balanced [twin]: -0.17 [-0.24, -0.11]
+- near_bias r0.95: CNN balancedaugfull - diffusion balanced [acc]: -25.28 [-32.33, -18.25]
+- no_bias n740: CNN balancedaugfull - diffusion balanced [gap]: -0.61 [-8.48, +8.52]
+- no_bias n740: CNN balancedaugfull - diffusion balanced [acc]: -15.33 [-32.87, +0.60]
+- near_bias r0.95: CNN balancedaugfull_last - diffusion balanced [gap]: -2.67 [-12.72, +7.62]
+- near_bias r0.95: CNN balancedaugfull_last - diffusion balanced [twin]: -0.18 [-0.24, -0.11]
+- near_bias r0.95: CNN balancedaugfull_last - diffusion balanced [acc]: -24.98 [-31.56, -18.70]
+- no_bias n740: CNN balancedaugfull_last - diffusion balanced [gap]: +0.96 [-7.69, +10.10]
+- no_bias n740: CNN balancedaugfull_last - diffusion balanced [acc]: -17.13 [-37.98, +1.45]
+- near_bias r0.95: CNN balancedaugfull_valloss - diffusion balanced [gap]: -2.58 [-13.21, +7.96]
+- near_bias r0.95: CNN balancedaugfull_valloss - diffusion balanced [twin]: -0.17 [-0.23, -0.11]
+- near_bias r0.95: CNN balancedaugfull_valloss - diffusion balanced [acc]: -25.28 [-32.38, -18.54]
+- no_bias n740: CNN balancedaugfull_valloss - diffusion balanced [gap]: -0.10 [-7.66, +8.37]
+- no_bias n740: CNN balancedaugfull_valloss - diffusion balanced [acc]: -14.23 [-32.82, +2.36]
+
+## minus_plain
+- cnn balanced far_bias full [gap]: -16.78 [-24.66, -10.02]
+- cnn balanced far_bias full [twin]: -0.65 [-0.85, -0.47]
+- cnn balanced far_bias full [acc]: -1.42 [-3.49, +0.65]
+- cnn balanced near_bias full [gap]: -13.83 [-21.27, -6.58]
+- cnn balanced near_bias full [twin]: -0.41 [-0.54, -0.28]
+- cnn balanced near_bias full [acc]: -1.42 [-3.67, +0.57]
+- cnn balanced near_bias r0.80 [gap]: -50.55 [-59.92, -41.00]
+- cnn balanced near_bias r0.80 [twin]: -1.62 [-1.83, -1.45]
+- cnn balanced near_bias r0.80 [acc]: +0.85 [-2.67, +4.59]
+- cnn balanced near_bias r0.95 [gap]: -34.05 [-48.95, -20.38]
+- cnn balanced near_bias r0.95 [twin]: -1.64 [-2.16, -1.10]
+- cnn balanced near_bias r0.95 [acc]: +6.66 [+3.56, +10.25]
+- cnn balanced no_bias full [gap]: +0.34 [-2.31, +3.25]
+- cnn balanced no_bias full [acc]: -0.37 [-2.24, +1.27]
+- cnn balanced no_bias n740 [gap]: +0.58 [-3.23, +4.64]
+- cnn balanced no_bias n740 [acc]: -1.05 [-2.71, +0.60]
+- cnn balanced_last far_bias full [gap]: -21.02 [-27.17, -15.30]
+- cnn balanced_last far_bias full [twin]: -0.69 [-0.74, -0.65]
+- cnn balanced_last far_bias full [acc]: -1.87 [-4.49, +0.65]
+- cnn balanced_last near_bias full [gap]: -20.61 [-26.91, -14.47]
+- cnn balanced_last near_bias full [twin]: -0.62 [-0.67, -0.57]
+- cnn balanced_last near_bias full [acc]: -1.82 [-4.44, +0.89]
+- cnn balanced_last near_bias r0.80 [gap]: -39.75 [-49.02, -30.18]
+- cnn balanced_last near_bias r0.80 [twin]: -1.35 [-1.53, -1.11]
+- cnn balanced_last near_bias r0.80 [acc]: -1.77 [-5.01, +1.72]
+- cnn balanced_last near_bias r0.95 [gap]: -27.10 [-40.69, -15.49]
+- cnn balanced_last near_bias r0.95 [twin]: -1.08 [-1.37, -0.79]
+- cnn balanced_last near_bias r0.95 [acc]: +5.04 [+2.51, +8.08]
+- cnn balanced_last no_bias full [gap]: +0.18 [-3.53, +4.03]
+- cnn balanced_last no_bias full [acc]: +0.50 [-1.14, +2.40]
+- cnn balanced_last no_bias n740 [gap]: +1.08 [-2.11, +4.29]
+- cnn balanced_last no_bias n740 [acc]: -0.50 [-2.40, +1.25]
+- cnn balanced_valloss far_bias full [gap]: -20.60 [-27.47, -14.28]
+- cnn balanced_valloss far_bias full [twin]: -0.70 [-0.78, -0.61]
+- cnn balanced_valloss far_bias full [acc]: -2.61 [-5.14, -0.03]
+- cnn balanced_valloss near_bias full [gap]: -18.93 [-27.76, -10.25]
+- cnn balanced_valloss near_bias full [twin]: -0.57 [-0.73, -0.37]
+- cnn balanced_valloss near_bias full [acc]: -1.82 [-4.29, +0.47]
+- cnn balanced_valloss near_bias r0.80 [gap]: -43.20 [-55.52, -32.76]
+- cnn balanced_valloss near_bias r0.80 [twin]: -1.41 [-1.63, -1.15]
+- cnn balanced_valloss near_bias r0.80 [acc]: -0.85 [-4.23, +2.76]
+- cnn balanced_valloss near_bias r0.95 [gap]: -57.57 [-74.48, -38.35]
+- cnn balanced_valloss near_bias r0.95 [twin]: -1.69 [-2.17, -1.14]
+- cnn balanced_valloss near_bias r0.95 [acc]: +7.01 [+3.07, +11.12]
+- cnn balanced_valloss no_bias full [gap]: +0.32 [-2.49, +3.48]
+- cnn balanced_valloss no_bias full [acc]: -1.24 [-2.54, -0.03]
+- cnn balanced_valloss no_bias n740 [gap]: +1.33 [-2.85, +5.63]
+- cnn balanced_valloss no_bias n740 [acc]: -0.50 [-2.30, +1.40]
+- cnn balancedaug near_bias r0.95 [gap]: -85.97 [-96.60, -74.48]
+- cnn balancedaug near_bias r0.95 [twin]: -2.96 [-3.46, -2.47]
+- cnn balancedaug near_bias r0.95 [acc]: -2.49 [-18.86, +10.24]
+- cnn balancedaug no_bias n740 [gap]: +1.99 [-3.60, +8.66]
+- cnn balancedaug no_bias n740 [acc]: -13.08 [-27.91, -0.40]
+- cnn balancedaug_last near_bias r0.95 [gap]: -81.97 [-91.26, -72.14]
+- cnn balancedaug_last near_bias r0.95 [twin]: -2.40 [-2.59, -2.19]
+- cnn balancedaug_last near_bias r0.95 [acc]: -9.57 [-27.69, +8.35]
+- cnn balancedaug_last no_bias n740 [gap]: +1.62 [-4.89, +9.02]
+- cnn balancedaug_last no_bias n740 [acc]: -17.38 [-35.37, -0.15]
+- cnn balancedaug_valloss near_bias r0.95 [gap]: -68.12 [-84.48, -48.89]
+- cnn balancedaug_valloss near_bias r0.95 [twin]: -2.12 [-2.58, -1.57]
+- cnn balancedaug_valloss near_bias r0.95 [acc]: -4.94 [-20.74, +8.07]
+- cnn balancedaug_valloss no_bias n740 [gap]: +2.52 [-3.06, +9.09]
+- cnn balancedaug_valloss no_bias n740 [acc]: -12.88 [-27.76, -0.20]
+- cnn balancedaugfull near_bias r0.95 [gap]: -90.27 [-101.47, -79.45]
+- cnn balancedaugfull near_bias r0.95 [twin]: -3.12 [-3.62, -2.63]
+- cnn balancedaugfull near_bias r0.95 [acc]: -17.57 [-25.02, -10.10]
+- cnn balancedaugfull no_bias n740 [gap]: -0.38 [-8.49, +8.86]
+- cnn balancedaugfull no_bias n740 [acc]: -16.08 [-33.72, -0.15]
+- cnn balancedaugfull_last near_bias r0.95 [gap]: -83.41 [-94.25, -72.59]
+- cnn balancedaugfull_last near_bias r0.95 [twin]: -2.57 [-2.76, -2.36]
+- cnn balancedaugfull_last near_bias r0.95 [acc]: -18.89 [-25.92, -12.16]
+- cnn balancedaugfull_last no_bias n740 [gap]: +1.72 [-7.07, +10.74]
+- cnn balancedaugfull_last no_bias n740 [acc]: -17.69 [-38.33, +0.90]
+- cnn balancedaugfull_valloss near_bias r0.95 [gap]: -72.72 [-88.77, -53.11]
+- cnn balancedaugfull_valloss near_bias r0.95 [twin]: -2.26 [-2.72, -1.71]
+- cnn balancedaugfull_valloss near_bias r0.95 [acc]: -19.87 [-27.19, -12.59]
+- cnn balancedaugfull_valloss no_bias n740 [gap]: +0.66 [-6.69, +9.05]
+- cnn balancedaugfull_valloss no_bias n740 [acc]: -14.78 [-33.57, +1.65]
+- cnn refit far_bias full [gap]: -17.46 [-25.84, -10.42] (n=6)
+- cnn refit far_bias full [twin]: -0.71 [-0.92, -0.54] (n=6)
+- cnn refit far_bias full [acc]: -1.67 [-3.74, +0.30] (n=6)
+- cnn refit near_bias full [gap]: -11.47 [-18.35, -5.22] (n=6)
+- cnn refit near_bias full [twin]: -0.27 [-0.39, -0.15] (n=6)
+- cnn refit near_bias full [acc]: -0.87 [-2.74, +0.80] (n=6)
+- cnn refit near_bias r0.80 [gap]: -47.51 [-56.79, -38.16] (n=8)
+- cnn refit near_bias r0.80 [twin]: -1.58 [-1.75, -1.42] (n=8)
+- cnn refit near_bias r0.80 [acc]: +2.76 [-0.67, +6.35] (n=8)
+- cnn refit near_bias r0.95 [gap]: -82.04 [-92.54, -70.90] (n=8)
+- cnn refit near_bias r0.95 [twin]: -3.02 [-3.59, -2.50] (n=8)
+- cnn refit near_bias r0.95 [acc]: +9.80 [+5.48, +14.40] (n=8)
+- cnn refit no_bias full [gap]: -0.43 [-2.70, +2.11] (n=6)
+- cnn refit no_bias full [acc]: -0.07 [-1.10, +1.00] (n=6)
+- cnn refit no_bias n740 [gap]: +0.23 [-2.57, +2.78] (n=4)
+- cnn refit no_bias n740 [acc]: +0.35 [-0.80, +1.60] (n=4)
+- cnn refit_unbalanced far_bias full [gap]: +2.37 [-2.88, +6.73] (n=6)
+- cnn refit_unbalanced far_bias full [twin]: +0.06 [-0.12, +0.21] (n=6)
+- cnn refit_unbalanced far_bias full [acc]: +0.87 [-0.27, +2.20] (n=6)
+- cnn refit_unbalanced near_bias full [gap]: +1.87 [-0.15, +4.01] (n=6)
+- cnn refit_unbalanced near_bias full [twin]: +0.04 [+0.01, +0.07] (n=6)
+- cnn refit_unbalanced near_bias full [acc]: +0.13 [-0.84, +1.14] (n=6)
+- cnn refit_unbalanced near_bias r0.80 [gap]: -28.50 [-37.13, -20.05] (n=8)
+- cnn refit_unbalanced near_bias r0.80 [twin]: -0.93 [-1.08, -0.78] (n=8)
+- cnn refit_unbalanced near_bias r0.80 [acc]: +3.47 [+1.04, +6.10] (n=8)
+- cnn refit_unbalanced near_bias r0.95 [gap]: -60.50 [-72.33, -48.97] (n=8)
+- cnn refit_unbalanced near_bias r0.95 [twin]: -2.34 [-2.92, -1.83] (n=8)
+- cnn refit_unbalanced near_bias r0.95 [acc]: +10.77 [+6.98, +14.96] (n=8)
+- cnn refit_unbalanced no_bias full [gap]: -0.51 [-3.10, +2.05] (n=6)
+- cnn refit_unbalanced no_bias full [acc]: +0.00 [-1.04, +1.07] (n=6)
+- cnn refit_unbalanced no_bias n740 [gap]: -0.69 [-3.40, +1.79] (n=4)
+- cnn refit_unbalanced no_bias n740 [acc]: +0.05 [-1.10, +1.30] (n=4)
+- diffusion balanced far_bias full [gap]: -25.74 [-32.70, -19.37]
+- diffusion balanced far_bias full [twin]: -0.91 [-0.95, -0.87]
+- diffusion balanced far_bias full [acc]: -3.04 [-5.98, -0.10]
+- diffusion balanced near_bias full [gap]: -6.15 [-9.97, -2.84]
+- diffusion balanced near_bias full [twin]: -0.17 [-0.19, -0.15]
+- diffusion balanced near_bias full [acc]: -1.90 [-3.54, -0.50]
+- diffusion balanced near_bias r0.80 [gap]: -18.41 [-24.69, -12.41]
+- diffusion balanced near_bias r0.80 [twin]: -0.42 [-0.47, -0.39]
+- diffusion balanced near_bias r0.80 [acc]: -1.32 [-3.79, +1.14]
+- diffusion balanced near_bias r0.95 [gap]: -23.13 [-30.51, -16.60]
+- diffusion balanced near_bias r0.95 [acc]: -4.14 [-7.30, -1.12]
+- diffusion balanced no_bias full [gap]: +0.20 [-2.04, +2.60]
+- diffusion balanced no_bias full [twin]: +0.00 [-0.00, +0.00]
+- diffusion balanced no_bias full [acc]: -0.84 [-2.11, +0.30]
+- diffusion balanced no_bias n740 [gap]: +1.49 [-2.36, +5.58]
+- diffusion balanced no_bias n740 [twin]: +0.00 [+0.00, +0.00]
+- diffusion balanced no_bias n740 [acc]: -0.57 [-2.22, +1.00]
+- diffusion refit1a far_bias full [gap]: -16.60 [-22.42, -11.35] (n=6)
+- diffusion refit1a far_bias full [twin]: -0.53 [-0.57, -0.48] (n=6)
+- diffusion refit1a far_bias full [acc]: -0.43 [-2.61, +1.84] (n=6)
+- diffusion refit1a near_bias full [gap]: -0.15 [-2.84, +2.83] (n=6)
+- diffusion refit1a near_bias full [twin]: -0.05 [-0.09, -0.01] (n=6)
+- diffusion refit1a near_bias full [acc]: -0.60 [-1.60, +0.43] (n=6)
+- diffusion refit1a near_bias r0.80 [gap]: -16.91 [-22.88, -11.63] (n=4)
+- diffusion refit1a near_bias r0.80 [twin]: -0.45 [-0.49, -0.42] (n=4)
+- diffusion refit1a near_bias r0.80 [acc]: -1.64 [-3.87, +0.67] (n=4)
+- diffusion refit1a near_bias r0.95 [gap]: -24.59 [-31.63, -18.00] (n=3)
+- diffusion refit1a near_bias r0.95 [twin]: -0.74 [-0.78, -0.70] (n=3)
+- diffusion refit1a near_bias r0.95 [acc]: -2.94 [-5.81, +0.00] (n=3)
+- diffusion refit1a no_bias full [gap]: +0.28 [-1.23, +1.91] (n=6)
+- diffusion refit1a no_bias full [acc]: -0.17 [-0.94, +0.60] (n=6)
+- diffusion refit1a no_bias n740 [gap]: +1.26 [-1.03, +3.96] (n=3)
+- diffusion refit1a no_bias n740 [acc]: -0.07 [-1.14, +1.14] (n=3)
+- diffusion refit1a no_bias n800 [gap]: -1.29 [-3.14, +0.00] (n=1)
+- diffusion refit1a no_bias n800 [acc]: -0.20 [-1.00, +0.40] (n=1)
+- diffusion refit1a_unbalanced far_bias full [gap]: -4.23 [-7.05, -1.75] (n=6)
+- diffusion refit1a_unbalanced far_bias full [twin]: -0.17 [-0.19, -0.15] (n=6)
+- diffusion refit1a_unbalanced far_bias full [acc]: -0.13 [-1.27, +0.97] (n=6)
+- diffusion refit1a_unbalanced near_bias full [gap]: +1.23 [-0.43, +3.45] (n=6)
+- diffusion refit1a_unbalanced near_bias full [twin]: +0.01 [+0.00, +0.01] (n=6)
+- diffusion refit1a_unbalanced near_bias full [acc]: +0.03 [-0.73, +0.90] (n=6)
+- diffusion refit1a_unbalanced near_bias r0.80 [gap]: -3.11 [-6.48, -0.54] (n=4)
+- diffusion refit1a_unbalanced near_bias r0.80 [twin]: -0.08 [-0.12, -0.05] (n=4)
+- diffusion refit1a_unbalanced near_bias r0.80 [acc]: +0.07 [-0.84, +1.00] (n=4)
+- diffusion refit1a_unbalanced near_bias r0.95 [gap]: -4.69 [-7.92, -2.08] (n=3)
+- diffusion refit1a_unbalanced near_bias r0.95 [twin]: -0.22 [-0.25, -0.19] (n=3)
+- diffusion refit1a_unbalanced near_bias r0.95 [acc]: -1.20 [-2.61, +0.13] (n=3)
+- diffusion refit1a_unbalanced no_bias full [gap]: -0.89 [-2.86, +1.07] (n=6)
+- diffusion refit1a_unbalanced no_bias full [acc]: -0.03 [-0.94, +0.94] (n=6)
+- diffusion refit1a_unbalanced no_bias n740 [gap]: +0.18 [-1.84, +2.90] (n=3)
+- diffusion refit1a_unbalanced no_bias n740 [acc]: +0.13 [-0.80, +1.20] (n=3)
+- diffusion refit1a_unbalanced no_bias n800 [gap]: +0.28 [-1.91, +2.67] (n=1)
+- diffusion refit1a_unbalanced no_bias n800 [acc]: +0.20 [-0.60, +1.00] (n=1)
+- diffusion refit1b far_bias full [gap]: -26.20 [-33.18, -19.98] (n=6)
+- diffusion refit1b far_bias full [twin]: -0.91 [-0.97, -0.85] (n=6)
+- diffusion refit1b far_bias full [acc]: -2.27 [-5.11, +0.47] (n=6)
+- diffusion refit1b near_bias full [gap]: -11.04 [-15.80, -6.95] (n=6)
+- diffusion refit1b near_bias full [twin]: -0.30 [-0.34, -0.27] (n=6)
+- diffusion refit1b near_bias full [acc]: -1.54 [-3.47, +0.30] (n=6)
+- diffusion refit1b near_bias r0.80 [gap]: -24.18 [-31.04, -17.63] (n=4)
+- diffusion refit1b near_bias r0.80 [twin]: -0.57 [-0.63, -0.52] (n=4)
+- diffusion refit1b near_bias r0.80 [acc]: -1.90 [-4.71, +0.80] (n=4)
+- diffusion refit1b near_bias r0.95 [gap]: -29.13 [-36.63, -22.19] (n=3)
+- diffusion refit1b near_bias r0.95 [twin]: -0.82 [-0.88, -0.77] (n=3)
+- diffusion refit1b near_bias r0.95 [acc]: -2.81 [-6.01, +0.40] (n=3)
+- diffusion refit1b no_bias full [gap]: +0.96 [-1.34, +3.64] (n=5)
+- diffusion refit1b no_bias full [acc]: -0.04 [-1.16, +1.12] (n=5)
+- diffusion refit1b no_bias n740 [gap]: +1.26 [-2.41, +5.34] (n=3)
+- diffusion refit1b no_bias n740 [acc]: +0.67 [-0.80, +2.14] (n=3)
+- diffusion refit1b no_bias n800 [gap]: +0.28 [-2.07, +2.71] (n=1)
+- diffusion refit1b no_bias n800 [acc]: +0.20 [-0.80, +1.20] (n=1)
+- diffusion refit1b_unbalanced far_bias full [gap]: -25.34 [-32.35, -18.90] (n=6)
+- diffusion refit1b_unbalanced far_bias full [twin]: -0.86 [-0.92, -0.81] (n=6)
+- diffusion refit1b_unbalanced far_bias full [acc]: -1.77 [-4.61, +1.00] (n=6)
+- diffusion refit1b_unbalanced near_bias full [gap]: +7.78 [+3.84, +12.26] (n=6)
+- diffusion refit1b_unbalanced near_bias full [twin]: +0.17 [+0.13, +0.22] (n=6)
+- diffusion refit1b_unbalanced near_bias full [acc]: -0.10 [-1.64, +1.54] (n=6)
+- diffusion refit1b_unbalanced near_bias r0.80 [gap]: -3.08 [-7.42, +1.63] (n=4)
+- diffusion refit1b_unbalanced near_bias r0.80 [twin]: -0.08 [-0.10, -0.05] (n=4)
+- diffusion refit1b_unbalanced near_bias r0.80 [acc]: -0.40 [-2.07, +1.27] (n=4)
+- diffusion refit1b_unbalanced near_bias r0.95 [gap]: -5.76 [-11.48, -0.05] (n=3)
+- diffusion refit1b_unbalanced near_bias r0.95 [twin]: -0.25 [-0.30, -0.19] (n=3)
+- diffusion refit1b_unbalanced near_bias r0.95 [acc]: -1.00 [-2.94, +0.73] (n=3)
+- diffusion refit1b_unbalanced no_bias full [gap]: +0.50 [-2.20, +3.11] (n=5)
+- diffusion refit1b_unbalanced no_bias full [acc]: -0.52 [-1.92, +0.92] (n=5)
+- diffusion refit1b_unbalanced no_bias n740 [gap]: +0.31 [-2.25, +3.40] (n=3)
+- diffusion refit1b_unbalanced no_bias n740 [acc]: +0.47 [-0.94, +2.07] (n=3)
+- diffusion refit1b_unbalanced no_bias n800 [gap]: -1.29 [-4.03, +1.44] (n=1)
+- diffusion refit1b_unbalanced no_bias n800 [acc]: -0.20 [-1.20, +0.80] (n=1)
+
+## did
+- cnn balanced far_bias full [gap]: -0.44 [-4.28, +3.46]
+- cnn balanced far_bias full [acc]: +0.05 [-1.90, +2.10]
+- cnn balanced near_bias full [gap]: -0.96 [-4.37, +2.15]
+- cnn balanced near_bias full [acc]: -0.15 [-2.10, +1.90]
+- cnn balanced near_bias r0.80 [gap]: +3.18 [-2.32, +9.61]
+- cnn balanced near_bias r0.80 [acc]: +0.53 [-1.27, +2.35]
+- cnn balanced near_bias r0.95 [gap]: +56.20 [+42.65, +69.18]
+- cnn balanced near_bias r0.95 [acc]: -1.52 [-5.64, +2.56]
+- cnn balanced_last far_bias full [gap]: +0.39 [-2.87, +3.91]
+- cnn balanced_last far_bias full [acc]: +0.10 [-1.85, +1.70]
+- cnn balanced_last near_bias full [gap]: +0.28 [-3.15, +3.67]
+- cnn balanced_last near_bias full [acc]: -0.35 [-2.20, +1.35]
+- cnn balanced_last near_bias r0.80 [gap]: +3.79 [-1.24, +9.27]
+- cnn balanced_last near_bias r0.80 [acc]: -0.55 [-3.06, +2.14]
+- cnn balanced_last near_bias r0.95 [gap]: +56.22 [+42.64, +69.21]
+- cnn balanced_last near_bias r0.95 [acc]: -1.87 [-6.15, +2.24]
+- cnn balanced_valloss far_bias full [gap]: -0.18 [-3.99, +3.63]
+- cnn balanced_valloss far_bias full [acc]: +0.60 [-1.15, +2.20]
+- cnn balanced_valloss near_bias full [gap]: -0.37 [-3.61, +2.68]
+- cnn balanced_valloss near_bias full [acc]: +0.65 [-0.80, +2.20]
+- cnn balanced_valloss near_bias r0.80 [gap]: +0.59 [-3.95, +4.66]
+- cnn balanced_valloss near_bias r0.80 [acc]: +0.18 [-1.64, +2.07]
+- cnn balanced_valloss near_bias r0.95 [gap]: +14.89 [+6.54, +23.24]
+- cnn balanced_valloss near_bias r0.95 [acc]: +0.78 [-1.59, +3.12]
+- cnn balancedaug near_bias r0.95 [gap]: +2.87 [-4.92, +11.70]
+- cnn balancedaug near_bias r0.95 [acc]: +1.35 [-18.74, +20.49]
+- cnn balancedaug_last near_bias r0.95 [gap]: +0.80 [-4.51, +6.01]
+- cnn balancedaug_last near_bias r0.95 [acc]: +0.40 [-23.95, +25.15]
+- cnn balancedaug_valloss near_bias r0.95 [gap]: +3.17 [-6.88, +13.42]
+- cnn balancedaug_valloss near_bias r0.95 [acc]: +1.20 [-19.19, +21.24]
+- cnn balancedaugfull near_bias r0.95 [gap]: +0.93 [-12.38, +13.02]
+- cnn balancedaugfull near_bias r0.95 [acc]: -10.72 [-29.26, +8.42]
+- cnn balancedaugfull_last near_bias r0.95 [gap]: -0.73 [-14.32, +12.50]
+- cnn balancedaugfull_last near_bias r0.95 [acc]: -8.62 [-29.86, +13.63]
+- cnn balancedaugfull_valloss near_bias r0.95 [gap]: +0.42 [-12.66, +12.41]
+- cnn balancedaugfull_valloss near_bias r0.95 [acc]: -11.82 [-31.37, +8.62]
+- cnn plain far_bias full [gap]: +16.68 [+10.00, +24.68]
+- cnn plain far_bias full [acc]: +1.10 [-0.97, +3.11]
+- cnn plain near_bias full [gap]: +13.20 [+6.02, +20.56]
+- cnn plain near_bias full [acc]: +0.90 [-1.04, +3.11]
+- cnn plain near_bias r0.80 [gap]: +54.30 [+45.08, +63.43]
+- cnn plain near_bias r0.80 [acc]: -1.37 [-5.39, +2.44]
+- cnn plain near_bias r0.95 [gap]: +90.83 [+80.68, +100.30]
+- cnn plain near_bias r0.95 [acc]: -9.24 [-14.23, -4.24]
+- cnn plain_last far_bias full [gap]: +21.59 [+16.75, +26.59]
+- cnn plain_last far_bias full [acc]: +2.47 [+0.07, +4.94]
+- cnn plain_last near_bias full [gap]: +21.07 [+15.89, +26.52]
+- cnn plain_last near_bias full [acc]: +1.97 [-0.47, +4.38]
+- cnn plain_last near_bias r0.80 [gap]: +44.62 [+34.90, +54.47]
+- cnn plain_last near_bias r0.80 [acc]: +0.72 [-2.82, +4.21]
+- cnn plain_last near_bias r0.95 [gap]: +84.40 [+76.09, +92.43]
+- cnn plain_last near_bias r0.95 [acc]: -7.41 [-11.99, -2.81]
+- cnn plain_valloss far_bias full [gap]: +20.73 [+14.65, +27.32]
+- cnn plain_valloss far_bias full [acc]: +1.97 [-0.50, +4.41]
+- cnn plain_valloss near_bias full [gap]: +18.88 [+10.17, +27.61]
+- cnn plain_valloss near_bias full [acc]: +1.24 [-1.00, +3.57]
+- cnn plain_valloss near_bias r0.80 [gap]: +45.12 [+34.22, +57.28]
+- cnn plain_valloss near_bias r0.80 [acc]: +0.53 [-3.16, +4.14]
+- cnn plain_valloss near_bias r0.95 [gap]: +73.80 [+54.49, +89.50]
+- cnn plain_valloss near_bias r0.95 [acc]: -6.73 [-11.59, -2.04]
+- cnn refit far_bias full [gap]: -0.35 [-3.35, +2.49]
+- cnn refit far_bias full [acc]: -0.50 [-1.64, +0.47]
+- cnn refit near_bias full [gap]: +2.16 [-0.52, +5.01]
+- cnn refit near_bias full [acc]: +0.10 [-0.87, +1.10]
+- cnn refit near_bias r0.80 [gap]: +6.56 [+2.74, +10.55]
+- cnn refit near_bias r0.80 [acc]: +1.04 [-0.55, +2.61]
+- cnn refit near_bias r0.95 [gap]: +8.55 [+3.54, +14.04]
+- cnn refit near_bias r0.95 [acc]: +0.22 [-1.57, +2.00]
+- cnn refit_unbalanced far_bias full [gap]: +19.56 [+13.78, +26.11]
+- cnn refit_unbalanced far_bias full [acc]: +1.97 [-0.33, +4.34]
+- cnn refit_unbalanced near_bias full [gap]: +15.57 [+8.65, +23.00]
+- cnn refit_unbalanced near_bias full [acc]: +1.04 [-0.90, +3.07]
+- cnn refit_unbalanced near_bias r0.80 [gap]: +26.49 [+20.24, +33.39]
+- cnn refit_unbalanced near_bias r0.80 [acc]: +2.05 [-0.72, +4.84]
+- cnn refit_unbalanced near_bias r0.95 [gap]: +31.02 [+23.77, +38.85]
+- cnn refit_unbalanced near_bias r0.95 [acc]: +1.49 [-1.47, +4.34]
+- diffusion balanced far_bias full [gap]: +0.37 [-2.19, +2.87]
+- diffusion balanced far_bias full [acc]: -0.10 [-1.20, +1.00]
+- diffusion balanced near_bias full [gap]: +3.54 [+0.81, +7.03]
+- diffusion balanced near_bias full [acc]: +0.00 [-1.10, +1.20]
+- diffusion balanced near_bias r0.80 [gap]: +2.96 [-1.58, +7.60]
+- diffusion balanced near_bias r0.80 [acc]: +1.05 [-0.80, +3.06]
+- diffusion balanced near_bias r0.95 [gap]: +2.90 [-1.85, +7.39]
+- diffusion balanced near_bias r0.95 [acc]: -0.77 [-2.96, +1.02]
+- diffusion plain far_bias full [gap]: +26.31 [+19.91, +33.13]
+- diffusion plain far_bias full [acc]: +2.10 [-0.73, +4.98]
+- diffusion plain near_bias full [gap]: +9.89 [+6.17, +14.14]
+- diffusion plain near_bias full [acc]: +1.07 [-0.53, +2.77]
+- diffusion plain near_bias r0.80 [gap]: +22.86 [+16.54, +29.48]
+- diffusion plain near_bias r0.80 [acc]: +1.80 [-0.87, +4.41]
+- diffusion plain near_bias r0.95 [gap]: +27.69 [+20.92, +34.71]
+- diffusion plain near_bias r0.95 [acc]: +2.74 [-0.33, +5.74]
+- diffusion plain_all far_bias full [gap]: +26.31 [+19.96, +33.30]
+- diffusion plain_all far_bias full [acc]: +2.10 [-0.73, +4.91]
+- diffusion plain_all near_bias full [gap]: +9.89 [+6.19, +14.11]
+- diffusion plain_all near_bias full [acc]: +1.07 [-0.53, +2.74]
+- diffusion plain_all near_bias r0.80 [gap]: +22.86 [+16.64, +29.60]
+- diffusion plain_all near_bias r0.80 [acc]: +1.80 [-0.84, +4.41]
+- diffusion plain_all near_bias r0.95 [gap]: +27.53 [+20.98, +34.41]
+- diffusion plain_all near_bias r0.95 [acc]: +2.81 [-0.27, +5.74]
+- diffusion refit1a far_bias full [gap]: +9.43 [+5.82, +13.53]
+- diffusion refit1a far_bias full [acc]: +1.84 [+0.17, +3.57]
+- diffusion refit1a near_bias full [gap]: +9.46 [+5.82, +13.68]
+- diffusion refit1a near_bias full [acc]: +0.63 [-0.94, +2.20]
+- diffusion refit1a near_bias r0.80 [gap]: +4.70 [+1.33, +9.11]
+- diffusion refit1a near_bias r0.80 [acc]: +0.23 [-1.14, +1.60]
+- diffusion refit1a near_bias r0.95 [gap]: +1.84 [-0.71, +4.64]
+- diffusion refit1a near_bias r0.95 [acc]: -0.13 [-1.27, +1.00]
+- diffusion refit1a_unbalanced far_bias full [gap]: +22.97 [+17.03, +29.52]
+- diffusion refit1a_unbalanced far_bias full [acc]: +2.00 [-0.63, +4.64]
+- diffusion refit1a_unbalanced near_bias full [gap]: +12.01 [+7.81, +16.84]
+- diffusion refit1a_unbalanced near_bias full [acc]: +1.14 [-0.70, +3.07]
+- diffusion refit1a_unbalanced near_bias r0.80 [gap]: +19.57 [+13.24, +26.39]
+- diffusion refit1a_unbalanced near_bias r0.80 [acc]: +1.74 [-0.73, +4.21]
+- diffusion refit1a_unbalanced near_bias r0.95 [gap]: +22.82 [+16.55, +29.45]
+- diffusion refit1a_unbalanced near_bias r0.95 [acc]: +1.40 [-1.34, +4.01]
+- diffusion refit1b far_bias full [gap]: -0.74 [-2.85, +1.54]
+- diffusion refit1b far_bias full [acc]: -0.17 [-1.28, +0.90]
+- diffusion refit1b near_bias full [gap]: -2.00 [-4.18, -0.03]
+- diffusion refit1b near_bias full [acc]: -0.47 [-1.52, +0.53]
+- diffusion refit1b near_bias r0.80 [gap]: -2.57 [-6.30, +1.01]
+- diffusion refit1b near_bias r0.80 [acc]: -0.77 [-2.40, +0.80]
+- diffusion refit1b near_bias r0.95 [gap]: -2.83 [-6.62, +0.76]
+- diffusion refit1b near_bias r0.95 [acc]: -0.84 [-2.40, +0.60]
+- diffusion refit1b_unbalanced far_bias full [gap]: +0.57 [-1.73, +3.03]
+- diffusion refit1b_unbalanced far_bias full [acc]: +0.81 [-0.60, +2.30]
+- diffusion refit1b_unbalanced near_bias full [gap]: +17.28 [+12.33, +22.94]
+- diffusion refit1b_unbalanced near_bias full [acc]: +1.44 [-0.77, +3.65]
+- diffusion refit1b_unbalanced near_bias r0.80 [gap]: +19.48 [+13.63, +25.88]
+- diffusion refit1b_unbalanced near_bias r0.80 [acc]: +0.94 [-1.54, +3.41]
+- diffusion refit1b_unbalanced near_bias r0.95 [gap]: +22.40 [+15.94, +29.31]
+- diffusion refit1b_unbalanced near_bias r0.95 [acc]: +1.10 [-1.47, +3.67]
+
+## worst_group
+- cnn balanced far_bias full [worst_group]: +81.10 [+73.36, +84.49]
+- cnn balanced near_bias full [worst_group]: +81.41 [+74.05, +84.21]
+- cnn balanced near_bias r0.80 [worst_group]: +78.77 [+70.17, +82.41]
+- cnn balanced near_bias r0.95 [worst_group]: +31.00 [+17.76, +45.66]
+- cnn balanced no_bias full [worst_group]: +83.06 [+73.85, +85.71]
+- cnn balanced no_bias n740 [worst_group]: +78.82 [+70.24, +82.18]
+- cnn balanced_last far_bias full [worst_group]: +79.78 [+68.75, +84.10]
+- cnn balanced_last near_bias full [worst_group]: +78.38 [+69.86, +82.84]
+- cnn balanced_last near_bias r0.80 [worst_group]: +74.94 [+64.96, +80.71]
+- cnn balanced_last near_bias r0.95 [worst_group]: +31.00 [+17.45, +45.66]
+- cnn balanced_last no_bias full [worst_group]: +81.62 [+71.92, +85.07]
+- cnn balanced_last no_bias n740 [worst_group]: +79.18 [+71.36, +83.18]
+- cnn balanced_valloss far_bias full [worst_group]: +80.11 [+69.86, +84.09]
+- cnn balanced_valloss near_bias full [worst_group]: +81.02 [+73.02, +84.06]
+- cnn balanced_valloss near_bias r0.80 [worst_group]: +78.63 [+69.72, +82.19]
+- cnn balanced_valloss near_bias r0.95 [worst_group]: +67.77 [+55.84, +76.42]
+- cnn balanced_valloss no_bias full [worst_group]: +82.01 [+72.86, +84.43]
+- cnn balanced_valloss no_bias n740 [worst_group]: +80.32 [+70.90, +83.88]
+- cnn balancedaug near_bias r0.95 [worst_group]: +52.57 [+18.29, +78.75]
+- cnn balancedaug no_bias n740 [worst_group]: +56.98 [+19.16, +80.00]
+- cnn balancedaug_last near_bias r0.95 [worst_group]: +39.65 [+0.00, +79.19]
+- cnn balancedaug_last no_bias n740 [worst_group]: +39.75 [+0.00, +78.28]
+- cnn balancedaug_valloss near_bias r0.95 [worst_group]: +53.31 [+18.78, +79.63]
+- cnn balancedaug_valloss no_bias n740 [worst_group]: +56.98 [+18.67, +79.96]
+- cnn balancedaugfull near_bias r0.95 [worst_group]: +36.03 [+8.06, +60.33]
+- cnn balancedaugfull no_bias n740 [worst_group]: +43.61 [+6.11, +79.22]
+- cnn balancedaugfull_last near_bias r0.95 [worst_group]: +33.86 [+5.94, +60.34]
+- cnn balancedaugfull_last no_bias n740 [worst_group]: +39.07 [+0.00, +80.50]
+- cnn balancedaugfull_valloss near_bias r0.95 [worst_group]: +36.03 [+8.06, +60.54]
+- cnn balancedaugfull_valloss no_bias n740 [worst_group]: +46.80 [+6.18, +84.92]
+- cnn plain far_bias full [worst_group]: +69.12 [+56.93, +78.57]
+- cnn plain near_bias full [worst_group]: +73.68 [+63.25, +79.69]
+- cnn plain near_bias r0.80 [worst_group]: +39.22 [+27.00, +48.94]
+- cnn plain near_bias r0.95 [worst_group]: +5.02 [+0.51, +10.73]
+- cnn plain no_bias full [worst_group]: +83.84 [+75.33, +85.75]
+- cnn plain no_bias n740 [worst_group]: +82.58 [+75.03, +85.06]
+- cnn plain_last far_bias full [worst_group]: +65.44 [+54.46, +74.17]
+- cnn plain_last near_bias full [worst_group]: +62.50 [+49.81, +72.08]
+- cnn plain_last near_bias r0.80 [worst_group]: +47.43 [+36.30, +57.35]
+- cnn plain_last near_bias r0.95 [worst_group]: +4.90 [+0.70, +10.31]
+- cnn plain_last no_bias full [worst_group]: +79.23 [+70.33, +82.63]
+- cnn plain_last no_bias n740 [worst_group]: +80.49 [+72.79, +83.83]
+- cnn plain_valloss far_bias full [worst_group]: +71.32 [+59.89, +77.90]
+- cnn plain_valloss near_bias full [worst_group]: +70.25 [+58.66, +77.08]
+- cnn plain_valloss near_bias r0.80 [worst_group]: +48.90 [+36.46, +59.12]
+- cnn plain_valloss near_bias r0.95 [worst_group]: +11.64 [+2.63, +25.11]
+- cnn plain_valloss no_bias full [worst_group]: +83.72 [+75.33, +85.54]
+- cnn plain_valloss no_bias n740 [worst_group]: +80.49 [+72.89, +83.81]
+- cnn refit far_bias full [worst_group]: +83.05 [+75.37, +85.19]
+- cnn refit near_bias full [worst_group]: +82.41 [+73.86, +85.00]
+- cnn refit near_bias r0.80 [worst_group]: +78.80 [+68.68, +84.75]
+- cnn refit near_bias r0.95 [worst_group]: +78.06 [+68.67, +82.73]
+- cnn refit no_bias full [worst_group]: +83.36 [+75.36, +85.33]
+- cnn refit no_bias n740 [worst_group]: +83.87 [+75.96, +85.89]
+- cnn refit_unbalanced far_bias full [worst_group]: +72.06 [+60.69, +78.55]
+- cnn refit_unbalanced near_bias full [worst_group]: +74.38 [+62.71, +80.41]
+- cnn refit_unbalanced near_bias r0.80 [worst_group]: +67.28 [+55.27, +73.77]
+- cnn refit_unbalanced near_bias r0.95 [worst_group]: +60.91 [+48.68, +69.58]
+- cnn refit_unbalanced no_bias full [worst_group]: +83.61 [+75.76, +85.58]
+- cnn refit_unbalanced no_bias n740 [worst_group]: +82.38 [+75.29, +85.39]
+- diffusion balanced far_bias full [worst_group]: +81.11 [+72.60, +84.48]
+- diffusion balanced near_bias full [worst_group]: +81.45 [+71.43, +84.27]
+- diffusion balanced near_bias r0.80 [worst_group]: +81.51 [+72.27, +85.20]
+- diffusion balanced near_bias r0.95 [worst_group]: +77.67 [+68.38, +81.86]
+- diffusion balanced no_bias full [worst_group]: +80.28 [+73.02, +84.50]
+- diffusion balanced no_bias n740 [worst_group]: +82.08 [+73.36, +84.76]
+- diffusion plain far_bias full [worst_group]: +68.14 [+55.63, +74.60]
+- diffusion plain near_bias full [worst_group]: +78.43 [+68.59, +83.98]
+- diffusion plain near_bias r0.80 [worst_group]: +69.36 [+57.38, +77.05]
+- diffusion plain near_bias r0.95 [worst_group]: +67.65 [+55.07, +74.65]
+- diffusion plain no_bias full [worst_group]: +83.10 [+76.07, +85.58]
+- diffusion plain no_bias n740 [worst_group]: +82.32 [+74.89, +85.18]
+- diffusion plain no_bias n800 [worst_group]: +84.44 [+75.71, +86.10]
+- diffusion plain_all far_bias full [worst_group]: +68.14 [+55.69, +74.71]
+- diffusion plain_all near_bias full [worst_group]: +78.43 [+68.60, +84.07]
+- diffusion plain_all near_bias r0.80 [worst_group]: +69.36 [+57.18, +77.25]
+- diffusion plain_all near_bias r0.95 [worst_group]: +67.16 [+54.84, +74.68]
+- diffusion plain_all no_bias full [worst_group]: +83.10 [+75.96, +85.43]
+- diffusion plain_all no_bias n740 [worst_group]: +82.32 [+75.12, +85.12]
+- diffusion refit1a far_bias full [worst_group]: +79.66 [+69.23, +85.50]
+- diffusion refit1a near_bias full [worst_group]: +78.43 [+68.16, +83.74]
+- diffusion refit1a near_bias r0.80 [worst_group]: +81.13 [+70.89, +84.93]
+- diffusion refit1a near_bias r0.95 [worst_group]: +82.35 [+72.84, +85.29]
+- diffusion refit1a no_bias full [worst_group]: +83.69 [+75.97, +85.55]
+- diffusion refit1a no_bias n740 [worst_group]: +83.59 [+75.00, +85.53]
+- diffusion refit1a no_bias n800 [worst_group]: +83.61 [+76.34, +85.88]
+- diffusion refit1a_unbalanced far_bias full [worst_group]: +71.57 [+59.36, +77.67]
+- diffusion refit1a_unbalanced near_bias full [worst_group]: +77.94 [+67.11, +83.82]
+- diffusion refit1a_unbalanced near_bias r0.80 [worst_group]: +73.04 [+60.61, +79.63]
+- diffusion refit1a_unbalanced near_bias r0.95 [worst_group]: +68.63 [+56.67, +76.88]
+- diffusion refit1a_unbalanced no_bias full [worst_group]: +83.52 [+76.58, +85.72]
+- diffusion refit1a_unbalanced no_bias n740 [worst_group]: +83.42 [+76.19, +85.71]
+- diffusion refit1a_unbalanced no_bias n800 [worst_group]: +84.15 [+75.36, +86.17]
+- diffusion refit1b far_bias full [worst_group]: +83.61 [+76.03, +85.45]
+- diffusion refit1b near_bias full [worst_group]: +83.11 [+76.25, +85.26]
+- diffusion refit1b near_bias r0.80 [worst_group]: +82.83 [+76.30, +85.33]
+- diffusion refit1b near_bias r0.95 [worst_group]: +82.56 [+75.97, +85.17]
+- diffusion refit1b no_bias full [worst_group]: +84.04 [+75.68, +85.77]
+- diffusion refit1b no_bias n740 [worst_group]: +84.35 [+76.08, +86.13]
+- diffusion refit1b no_bias n800 [worst_group]: +84.70 [+75.36, +86.23]
+- diffusion refit1b_unbalanced far_bias full [worst_group]: +84.06 [+76.06, +86.24]
+- diffusion refit1b_unbalanced near_bias full [worst_group]: +72.79 [+61.96, +79.31]
+- diffusion refit1b_unbalanced near_bias r0.80 [worst_group]: +71.81 [+60.00, +78.69]
+- diffusion refit1b_unbalanced near_bias r0.95 [worst_group]: +68.87 [+56.99, +76.85]
+- diffusion refit1b_unbalanced no_bias full [worst_group]: +83.33 [+75.17, +85.27]
+- diffusion refit1b_unbalanced no_bias n740 [worst_group]: +84.15 [+76.81, +86.03]
+- diffusion refit1b_unbalanced no_bias n800 [worst_group]: +83.61 [+76.19, +85.87]
+
+## worst_group_cnn_minus_diffusion
+- far_bias full: CNN balanced - diffusion balanced [worst_group]: -0.01 [-5.22, +5.74]
+- near_bias full: CNN balanced - diffusion balanced [worst_group]: -0.05 [-4.64, +6.93]
+- near_bias r0.80: CNN balanced - diffusion balanced [worst_group]: -2.74 [-8.89, +4.04]
+- near_bias r0.95: CNN balanced - diffusion balanced [worst_group]: -46.66 [-59.50, -28.60]
+- no_bias full: CNN balanced - diffusion balanced [worst_group]: +2.78 [-4.00, +6.35]
+- no_bias n740: CNN balanced - diffusion balanced [worst_group]: -3.26 [-9.07, +3.94]
+- far_bias full: CNN balanced_last - diffusion balanced [worst_group]: -1.33 [-10.79, +6.77]
+- near_bias full: CNN balanced_last - diffusion balanced [worst_group]: -3.08 [-8.18, +5.79]
+- near_bias r0.80: CNN balanced_last - diffusion balanced [worst_group]: -6.58 [-13.60, +1.76]
+- near_bias r0.95: CNN balanced_last - diffusion balanced [worst_group]: -46.66 [-59.70, -29.23]
+- no_bias full: CNN balanced_last - diffusion balanced [worst_group]: +1.34 [-7.38, +7.23]
+- no_bias n740: CNN balanced_last - diffusion balanced [worst_group]: -2.91 [-7.95, +4.31]
+- far_bias full: CNN balanced_valloss - diffusion balanced [worst_group]: -1.00 [-9.75, +6.89]
+- near_bias full: CNN balanced_valloss - diffusion balanced [worst_group]: -0.43 [-4.90, +6.98]
+- near_bias r0.80: CNN balanced_valloss - diffusion balanced [worst_group]: -2.88 [-9.74, +3.99]
+- near_bias r0.95: CNN balanced_valloss - diffusion balanced [worst_group]: -9.90 [-20.15, +0.78]
+- no_bias full: CNN balanced_valloss - diffusion balanced [worst_group]: +1.73 [-6.06, +6.05]
+- no_bias n740: CNN balanced_valloss - diffusion balanced [worst_group]: -1.76 [-8.49, +5.74]
+- near_bias r0.95: CNN balancedaug - diffusion balanced [worst_group]: -25.10 [-59.11, +4.03]
+- no_bias n740: CNN balancedaug - diffusion balanced [worst_group]: -25.10 [-61.42, -0.10]
+- near_bias r0.95: CNN balancedaug_last - diffusion balanced [worst_group]: -38.02 [-76.61, +2.97]
+- no_bias n740: CNN balancedaug_last - diffusion balanced [worst_group]: -42.33 [-81.01, -0.96]
+- near_bias r0.95: CNN balancedaug_valloss - diffusion balanced [worst_group]: -24.36 [-58.27, +3.97]
+- no_bias n740: CNN balancedaug_valloss - diffusion balanced [worst_group]: -25.10 [-62.05, +0.08]
+- near_bias r0.95: CNN balancedaugfull - diffusion balanced [worst_group]: -41.64 [-69.78, -14.13]
+- no_bias n740: CNN balancedaugfull - diffusion balanced [worst_group]: -38.47 [-75.14, -1.24]
+- near_bias r0.95: CNN balancedaugfull_last - diffusion balanced [worst_group]: -43.81 [-72.10, -14.03]
+- no_bias n740: CNN balancedaugfull_last - diffusion balanced [worst_group]: -43.01 [-83.28, +1.77]
+- near_bias r0.95: CNN balancedaugfull_valloss - diffusion balanced [worst_group]: -41.64 [-69.59, -13.83]
+- no_bias n740: CNN balancedaugfull_valloss - diffusion balanced [worst_group]: -35.28 [-75.13, +5.48]
+- far_bias full: CNN plain - diffusion plain_all [worst_group]: +0.98 [-6.38, +11.11]
+- near_bias full: CNN plain - diffusion plain_all [worst_group]: -4.75 [-10.15, +0.46]
+- near_bias r0.80: CNN plain - diffusion plain_all [worst_group]: -30.15 [-42.51, -18.33]
+- near_bias r0.95: CNN plain - diffusion plain_all [worst_group]: -62.13 [-70.89, -49.36]
+- no_bias full: CNN plain - diffusion plain_all [worst_group]: +0.74 [-3.20, +2.52]
+- no_bias n740: CNN plain - diffusion plain_all [worst_group]: +0.26 [-3.84, +3.97]

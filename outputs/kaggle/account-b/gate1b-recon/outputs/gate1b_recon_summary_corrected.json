@@ -1,0 +1,34 @@
+{
+ "n_total": 36,
+ "n_bias_subjects": 25,
+ "note": "11 of 36 sampled subjects have no bias (empty M_B); kernel summary was NaN, recomputed here on the bias subjects",
+ "median_err_md_paired": 84.18144226074219,
+ "ci95_err_md_paired": [
+  81.8022232055664,
+  86.32350158691406
+ ],
+ "median_err_mb_own": 87.03606414794922,
+ "ci95_err_mb_own": [
+  84.41971588134766,
+  92.71776580810547
+ ],
+ "median_eff_abs_mb": 70.5693359375,
+ "ci95_eff_abs_mb": [
+  67.89608001708984,
+  95.07941436767578
+ ],
+ "median_eff_retained": 0.6632609963417053,
+ "ci95_eff_retained": [
+  0.6481187343597412,
+  0.7589349150657654
+ ],
+ "median_eff_corr_mb": 0.35419014695896156,
+ "ci95_eff_corr_mb": [
+  0.32567608424579514,
+  0.3712168831205848
+ ],
+ "disease_effect_md": 43.807762145996094,
+ "rule_md": false,
+ "rule_mb": false,
+ "criterion1_pass": false
+}

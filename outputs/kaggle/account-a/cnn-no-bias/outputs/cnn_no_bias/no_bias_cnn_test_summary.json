@@ -1,0 +1,14 @@
+{
+  "scenario": "no_bias",
+  "model": "resnet18_3d",
+  "epochs": 12,
+  "seed": 0,
+  "ckpt": "/kaggle/working/outputs/cnn_no_bias/train/no_bias_cnn_best.pt",
+  "n": 499,
+  "acc_all": 0.845691382765531,
+  "acc_aligned": 0.837465564738292,
+  "acc_conflicting": 0.8676470588235294,
+  "n_aligned": 363,
+  "n_conflicting": 136,
+  "gap_aligned_minus_conflicting": -0.030181494085237404
+}

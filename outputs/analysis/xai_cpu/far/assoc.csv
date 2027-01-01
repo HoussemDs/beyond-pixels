@@ -1,0 +1,17 @@
+group,run,covariates,n,partial_rho,lo,hi
+near_biased,diff_full_s0,E,248,0.621,0.3427,0.7557
+near_biased,diff_full_s0,E+label+S+D,248,0.337,0.172,0.4732
+near_biased,diff_full_s1,E,248,0.5068,0.1854,0.6821
+near_biased,diff_full_s1,E+label+S+D,248,0.1704,0.0159,0.331
+near_ctrl,ctrl_full_s0,E,248,0.6989,0.4384,0.8132
+near_ctrl,ctrl_full_s0,E+label+S+D,248,0.3528,0.1793,0.4976
+near_ctrl,ctrl_full_s1,E,248,0.6466,0.4007,0.7745
+near_ctrl,ctrl_full_s1,E+label+S+D,248,0.3173,0.0962,0.5012
+far_biased,far_full_s0,E,248,0.2749,0.1033,0.4206
+far_biased,far_full_s0,E+label+S+D,248,0.2339,0.0875,0.3696
+far_biased,far_full_s1,E,248,0.4177,0.2686,0.5399
+far_biased,far_full_s1,E+label+S+D,248,0.4019,0.2619,0.5177
+far_ctrl,farctrl_full_s0,E,248,-0.1293,-0.2653,-0.0056
+far_ctrl,farctrl_full_s0,E+label+S+D,248,-0.1925,-0.3215,-0.0708
+far_ctrl,farctrl_full_s1,E,248,-0.0718,-0.1682,0.0374
+far_ctrl,farctrl_full_s1,E+label+S+D,248,-0.0185,-0.1145,0.091

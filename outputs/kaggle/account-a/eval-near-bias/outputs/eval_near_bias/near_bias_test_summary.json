@@ -1,0 +1,22 @@
+{
+  "scenario": "near_bias",
+  "ckpt": "/kaggle/input/notebooks/account-a/beyond-pixels-train-near-bias/outputs/diffusion_near_bias/tracking/mlartifacts/7269a609ee624787afdbf2e4f528b40b/artifacts/checkpoints/near_bias_ckpt_20000.pt",
+  "n": 499,
+  "n_pairs": 64,
+  "acc_all": 0.8617234468937875,
+  "acc_aligned": 0.8842975206611571,
+  "acc_conflicting": 0.8014705882352942,
+  "gap_aligned_minus_conflicting": 0.08282693242586292,
+  "n_aligned": 363,
+  "n_conflicting": 136,
+  "crosstab_class_by_bias": {
+    "0": {
+      "0": 183,
+      "1": 68
+    },
+    "1": {
+      "0": 68,
+      "1": 180
+    }
+  }
+}

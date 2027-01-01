@@ -1,0 +1,193 @@
+statistic,scope,contrast,estimate,lo_subjects,hi_subjects,lo_subjects_seeds,hi_subjects_seeds
+partial rho (E_total),pooled,C1 far biased - far control,0.132,-0.035,0.275,-0.195,0.469
+partial rho (E_total),pooled,C2 near biased - near control,-0.091,-0.138,-0.052,-0.173,-0.011
+partial rho (E_total),pooled,C3 DiD (C1 - C2),0.223,0.058,0.374,-0.119,0.575
+partial rho (E_total),pooled,C4 control far - control near,-0.486,-0.63,-0.226,-0.816,-0.086
+partial rho (E_total),pooled,near_biased,0.533,0.218,0.695,0.219,0.7
+partial rho (E_total),pooled,near_ctrl,0.624,0.347,0.76,0.332,0.766
+partial rho (E_total),pooled,far_biased,0.271,0.113,0.403,0.101,0.425
+partial rho (E_total),pooled,far_ctrl,0.138,0.061,0.216,-0.169,0.417
+partial rho (E_total),seed0,C1 far biased - far control,0.404,0.203,0.586,,
+partial rho (E_total),seed0,C2 near biased - near control,-0.078,-0.143,-0.03,,
+partial rho (E_total),seed0,C3 DiD (C1 - C2),0.482,0.276,0.676,,
+partial rho (E_total),seed0,C4 control far - control near,-0.828,-0.978,-0.609,,
+partial rho (E_total),seed1,C1 far biased - far control,0.49,0.283,0.65,,
+partial rho (E_total),seed1,C2 near biased - near control,-0.14,-0.22,-0.079,,
+partial rho (E_total),seed1,C3 DiD (C1 - C2),0.629,0.417,0.811,,
+partial rho (E_total),seed1,C4 control far - control near,-0.718,-0.872,-0.446,,
+partial rho (E_total),seed2,C1 far biased - far control,-0.36,-0.555,-0.175,,
+partial rho (E_total),seed2,C2 near biased - near control,-0.098,-0.155,-0.047,,
+partial rho (E_total),seed2,C3 DiD (C1 - C2),-0.262,-0.453,-0.085,,
+partial rho (E_total),seed2,C4 control far - control near,-0.084,-0.254,0.206,,
+partial rho (E_total),seed3,C1 far biased - far control,-0.42,-0.597,-0.247,,
+partial rho (E_total),seed3,C2 near biased - near control,-0.087,-0.139,-0.038,,
+partial rho (E_total),seed3,C3 DiD (C1 - C2),-0.332,-0.507,-0.158,,
+partial rho (E_total),seed3,C4 control far - control near,-0.055,-0.246,0.229,,
+partial rho (E_total),seed4,C1 far biased - far control,-0.056,-0.242,0.119,,
+partial rho (E_total),seed4,C2 near biased - near control,0.008,-0.042,0.064,,
+partial rho (E_total),seed4,C3 DiD (C1 - C2),-0.063,-0.245,0.109,,
+partial rho (E_total),seed4,C4 control far - control near,-0.184,-0.393,0.14,,
+partial rho (E_total),seed5,C1 far biased - far control,0.735,0.551,0.896,,
+partial rho (E_total),seed5,C2 near biased - near control,-0.151,-0.208,-0.095,,
+partial rho (E_total),seed5,C3 DiD (C1 - C2),0.886,0.69,1.064,,
+partial rho (E_total),seed5,C4 control far - control near,-1.045,-1.211,-0.769,,
+partial rho (E_in),pooled,C1 far biased - far control,-0.172,-0.3,-0.026,-0.436,0.098
+partial rho (E_in),pooled,C2 near biased - near control,-0.122,-0.185,-0.07,-0.225,-0.029
+partial rho (E_in),pooled,C3 DiD (C1 - C2),-0.049,-0.193,0.121,-0.326,0.255
+partial rho (E_in),pooled,C4 control far - control near,-0.406,-0.581,-0.133,-0.699,-0.025
+partial rho (E_in),pooled,near_biased,0.45,0.124,0.643,0.12,0.647
+partial rho (E_in),pooled,near_ctrl,0.572,0.296,0.722,0.283,0.732
+partial rho (E_in),pooled,far_biased,-0.006,-0.127,0.126,-0.172,0.159
+partial rho (E_in),pooled,far_ctrl,0.166,0.084,0.248,-0.08,0.394
+partial rho (E_in),seed0,C1 far biased - far control,0.061,-0.111,0.253,,
+partial rho (E_in),seed0,C2 near biased - near control,-0.137,-0.26,-0.065,,
+partial rho (E_in),seed0,C3 DiD (C1 - C2),0.198,-0.006,0.45,,
+partial rho (E_in),seed0,C4 control far - control near,-0.734,-0.881,-0.522,,
+partial rho (E_in),seed1,C1 far biased - far control,0.215,0.027,0.386,,
+partial rho (E_in),seed1,C2 near biased - near control,-0.129,-0.19,-0.073,,
+partial rho (E_in),seed1,C3 DiD (C1 - C2),0.344,0.156,0.518,,
+partial rho (E_in),seed1,C4 control far - control near,-0.606,-0.822,-0.258,,
+partial rho (E_in),seed2,C1 far biased - far control,-0.441,-0.644,-0.207,,
+partial rho (E_in),seed2,C2 near biased - near control,-0.159,-0.242,-0.094,,
+partial rho (E_in),seed2,C3 DiD (C1 - C2),-0.282,-0.5,-0.03,,
+partial rho (E_in),seed2,C4 control far - control near,-0.172,-0.392,0.138,,
+partial rho (E_in),seed3,C1 far biased - far control,-0.782,-0.944,-0.564,,
+partial rho (E_in),seed3,C2 near biased - near control,-0.117,-0.172,-0.069,,
+partial rho (E_in),seed3,C3 DiD (C1 - C2),-0.666,-0.851,-0.434,,
+partial rho (E_in),seed3,C4 control far - control near,-0.086,-0.29,0.193,,
+partial rho (E_in),seed4,C1 far biased - far control,-0.337,-0.469,-0.183,,
+partial rho (E_in),seed4,C2 near biased - near control,-0.006,-0.062,0.048,,
+partial rho (E_in),seed4,C3 DiD (C1 - C2),-0.33,-0.477,-0.165,,
+partial rho (E_in),seed4,C4 control far - control near,-0.043,-0.289,0.295,,
+partial rho (E_in),seed5,C1 far biased - far control,0.254,0.073,0.432,,
+partial rho (E_in),seed5,C2 near biased - near control,-0.186,-0.261,-0.117,,
+partial rho (E_in),seed5,C3 DiD (C1 - C2),0.44,0.241,0.63,,
+partial rho (E_in),seed5,C4 control far - control near,-0.798,-1.017,-0.48,,
+partial rho (E_in+E_out),pooled,C1 far biased - far control,0.05,-0.09,0.178,-0.286,0.392
+partial rho (E_in+E_out),pooled,C2 near biased - near control,-0.099,-0.161,-0.056,-0.189,-0.014
+partial rho (E_in+E_out),pooled,C3 DiD (C1 - C2),0.148,0.01,0.28,-0.185,0.506
+partial rho (E_in+E_out),pooled,C4 control far - control near,-0.422,-0.572,-0.174,-0.77,-0.014
+partial rho (E_in+E_out),pooled,near_biased,0.543,0.249,0.703,0.251,0.706
+partial rho (E_in+E_out),pooled,near_ctrl,0.642,0.399,0.767,0.378,0.779
+partial rho (E_in+E_out),pooled,far_biased,0.27,0.135,0.39,0.095,0.432
+partial rho (E_in+E_out),pooled,far_ctrl,0.22,0.137,0.295,-0.095,0.516
+partial rho (E_in+E_out),seed0,C1 far biased - far control,0.313,0.146,0.478,,
+partial rho (E_in+E_out),seed0,C2 near biased - near control,-0.097,-0.192,-0.043,,
+partial rho (E_in+E_out),seed0,C3 DiD (C1 - C2),0.411,0.225,0.608,,
+partial rho (E_in+E_out),seed0,C4 control far - control near,-0.763,-0.909,-0.551,,
+partial rho (E_in+E_out),seed1,C1 far biased - far control,0.567,0.385,0.714,,
+partial rho (E_in+E_out),seed1,C2 near biased - near control,-0.142,-0.223,-0.081,,
+partial rho (E_in+E_out),seed1,C3 DiD (C1 - C2),0.709,0.53,0.87,,
+partial rho (E_in+E_out),seed1,C4 control far - control near,-0.733,-0.897,-0.472,,
+partial rho (E_in+E_out),seed2,C1 far biased - far control,-0.482,-0.651,-0.324,,
+partial rho (E_in+E_out),seed2,C2 near biased - near control,-0.129,-0.212,-0.067,,
+partial rho (E_in+E_out),seed2,C3 DiD (C1 - C2),-0.353,-0.51,-0.198,,
+partial rho (E_in+E_out),seed2,C4 control far - control near,0.036,-0.136,0.306,,
+partial rho (E_in+E_out),seed3,C1 far biased - far control,-0.625,-0.76,-0.449,,
+partial rho (E_in+E_out),seed3,C2 near biased - near control,-0.082,-0.135,-0.039,,
+partial rho (E_in+E_out),seed3,C3 DiD (C1 - C2),-0.544,-0.689,-0.356,,
+partial rho (E_in+E_out),seed3,C4 control far - control near,0.008,-0.171,0.268,,
+partial rho (E_in+E_out),seed4,C1 far biased - far control,-0.066,-0.233,0.097,,
+partial rho (E_in+E_out),seed4,C2 near biased - near control,0.019,-0.037,0.072,,
+partial rho (E_in+E_out),seed4,C3 DiD (C1 - C2),-0.085,-0.251,0.087,,
+partial rho (E_in+E_out),seed4,C4 control far - control near,-0.119,-0.345,0.206,,
+partial rho (E_in+E_out),seed5,C1 far biased - far control,0.591,0.391,0.786,,
+partial rho (E_in+E_out),seed5,C2 near biased - near control,-0.16,-0.236,-0.096,,
+partial rho (E_in+E_out),seed5,C3 DiD (C1 - C2),0.751,0.532,0.959,,
+partial rho (E_in+E_out),seed5,C4 control far - control near,-0.958,-1.15,-0.683,,
+partial rho (E+label+S+D),pooled,C1 far biased - far control,0.1,-0.035,0.23,-0.217,0.433
+partial rho (E+label+S+D),pooled,C2 near biased - near control,-0.111,-0.199,-0.003,-0.231,0.035
+partial rho (E+label+S+D),pooled,C3 DiD (C1 - C2),0.211,0.057,0.347,-0.141,0.55
+partial rho (E+label+S+D),pooled,C4 control far - control near,-0.145,-0.325,0.035,-0.491,0.193
+partial rho (E+label+S+D),pooled,near_biased,0.166,0.01,0.321,-0.002,0.337
+partial rho (E+label+S+D),pooled,near_ctrl,0.277,0.111,0.422,0.101,0.435
+partial rho (E+label+S+D),pooled,far_biased,0.232,0.094,0.356,0.059,0.391
+partial rho (E+label+S+D),pooled,far_ctrl,0.131,0.049,0.209,-0.178,0.416
+partial rho (E+label+S+D),seed0,C1 far biased - far control,0.426,0.257,0.591,,
+partial rho (E+label+S+D),seed0,C2 near biased - near control,-0.016,-0.125,0.11,,
+partial rho (E+label+S+D),seed0,C3 DiD (C1 - C2),0.442,0.25,0.626,,
+partial rho (E+label+S+D),seed0,C4 control far - control near,-0.545,-0.729,-0.355,,
+partial rho (E+label+S+D),seed1,C1 far biased - far control,0.42,0.224,0.585,,
+partial rho (E+label+S+D),seed1,C2 near biased - near control,-0.147,-0.269,0.01,,
+partial rho (E+label+S+D),seed1,C3 DiD (C1 - C2),0.567,0.328,0.75,,
+partial rho (E+label+S+D),seed1,C4 control far - control near,-0.336,-0.535,-0.091,,
+partial rho (E+label+S+D),seed2,C1 far biased - far control,-0.365,-0.536,-0.203,,
+partial rho (E+label+S+D),seed2,C2 near biased - near control,-0.181,-0.315,-0.035,,
+partial rho (E+label+S+D),seed2,C3 DiD (C1 - C2),-0.184,-0.386,0.001,,
+partial rho (E+label+S+D),seed2,C4 control far - control near,0.206,0.006,0.413,,
+partial rho (E+label+S+D),seed3,C1 far biased - far control,-0.514,-0.662,-0.346,,
+partial rho (E+label+S+D),seed3,C2 near biased - near control,-0.157,-0.289,0.006,,
+partial rho (E+label+S+D),seed3,C3 DiD (C1 - C2),-0.357,-0.586,-0.153,,
+partial rho (E+label+S+D),seed3,C4 control far - control near,0.245,0.029,0.452,,
+partial rho (E+label+S+D),seed4,C1 far biased - far control,-0.088,-0.248,0.074,,
+partial rho (E+label+S+D),seed4,C2 near biased - near control,-0.026,-0.154,0.105,,
+partial rho (E+label+S+D),seed4,C3 DiD (C1 - C2),-0.063,-0.265,0.129,,
+partial rho (E+label+S+D),seed4,C4 control far - control near,0.15,-0.092,0.381,,
+partial rho (E+label+S+D),seed5,C1 far biased - far control,0.721,0.557,0.879,,
+partial rho (E+label+S+D),seed5,C2 near biased - near control,-0.137,-0.245,-0.019,,
+partial rho (E+label+S+D),seed5,C3 DiD (C1 - C2),0.858,0.66,1.048,,
+partial rho (E+label+S+D),seed5,C4 control far - control near,-0.591,-0.823,-0.349,,
+partial rho (E_in+E_out+label+S+D),pooled,C1 far biased - far control,0.003,-0.114,0.127,-0.337,0.36
+partial rho (E_in+E_out+label+S+D),pooled,C2 near biased - near control,-0.1,-0.192,0.009,-0.232,0.044
+partial rho (E_in+E_out+label+S+D),pooled,C3 DiD (C1 - C2),0.103,-0.035,0.245,-0.261,0.467
+partial rho (E_in+E_out+label+S+D),pooled,C4 control far - control near,-0.074,-0.269,0.099,-0.432,0.269
+partial rho (E_in+E_out+label+S+D),pooled,near_biased,0.189,0.039,0.363,0.022,0.372
+partial rho (E_in+E_out+label+S+D),pooled,near_ctrl,0.288,0.144,0.444,0.124,0.448
+partial rho (E_in+E_out+label+S+D),pooled,far_biased,0.218,0.093,0.337,0.017,0.403
+partial rho (E_in+E_out+label+S+D),pooled,far_ctrl,0.214,0.123,0.291,-0.102,0.504
+partial rho (E_in+E_out+label+S+D),seed0,C1 far biased - far control,0.318,0.156,0.492,,
+partial rho (E_in+E_out+label+S+D),seed0,C2 near biased - near control,-0.006,-0.121,0.113,,
+partial rho (E_in+E_out+label+S+D),seed0,C3 DiD (C1 - C2),0.324,0.138,0.519,,
+partial rho (E_in+E_out+label+S+D),seed0,C4 control far - control near,-0.466,-0.662,-0.28,,
+partial rho (E_in+E_out+label+S+D),seed1,C1 far biased - far control,0.499,0.319,0.656,,
+partial rho (E_in+E_out+label+S+D),seed1,C2 near biased - near control,-0.115,-0.25,0.031,,
+partial rho (E_in+E_out+label+S+D),seed1,C3 DiD (C1 - C2),0.614,0.403,0.801,,
+partial rho (E_in+E_out+label+S+D),seed1,C4 control far - control near,-0.339,-0.552,-0.138,,
+partial rho (E_in+E_out+label+S+D),seed2,C1 far biased - far control,-0.501,-0.643,-0.34,,
+partial rho (E_in+E_out+label+S+D),seed2,C2 near biased - near control,-0.195,-0.329,-0.047,,
+partial rho (E_in+E_out+label+S+D),seed2,C3 DiD (C1 - C2),-0.306,-0.497,-0.124,,
+partial rho (E_in+E_out+label+S+D),seed2,C4 control far - control near,0.383,0.158,0.584,,
+partial rho (E_in+E_out+label+S+D),seed3,C1 far biased - far control,-0.772,-0.9,-0.602,,
+partial rho (E_in+E_out+label+S+D),seed3,C2 near biased - near control,-0.08,-0.203,0.061,,
+partial rho (E_in+E_out+label+S+D),seed3,C3 DiD (C1 - C2),-0.691,-0.888,-0.474,,
+partial rho (E_in+E_out+label+S+D),seed3,C4 control far - control near,0.317,0.104,0.51,,
+partial rho (E_in+E_out+label+S+D),seed4,C1 far biased - far control,-0.109,-0.261,0.054,,
+partial rho (E_in+E_out+label+S+D),seed4,C2 near biased - near control,-0.055,-0.185,0.083,,
+partial rho (E_in+E_out+label+S+D),seed4,C3 DiD (C1 - C2),-0.054,-0.251,0.134,,
+partial rho (E_in+E_out+label+S+D),seed4,C4 control far - control near,0.187,-0.059,0.407,,
+partial rho (E_in+E_out+label+S+D),seed5,C1 far biased - far control,0.586,0.392,0.781,,
+partial rho (E_in+E_out+label+S+D),seed5,C2 near biased - near control,-0.147,-0.278,-0.015,,
+partial rho (E_in+E_out+label+S+D),seed5,C3 DiD (C1 - C2),0.733,0.5,0.956,,
+partial rho (E_in+E_out+label+S+D),seed5,C4 control far - control near,-0.528,-0.79,-0.275,,
+mean native|auroc_0.25,pooled,C1 far biased - far control,0.06,0.056,0.063,0.048,0.07
+mean native|auroc_0.25,pooled,C2 near biased - near control,-0.004,-0.008,-0.0,-0.01,0.002
+mean native|auroc_0.25,pooled,C3 DiD (C1 - C2),0.064,0.058,0.069,0.05,0.076
+mean native|auroc_0.25,pooled,C4 control far - control near,-0.056,-0.06,-0.052,-0.067,-0.044
+mean native|auroc_0.25,pooled,near_biased,0.959,0.955,0.963,0.953,0.964
+mean native|auroc_0.25,pooled,near_ctrl,0.963,0.961,0.965,0.959,0.967
+mean native|auroc_0.25,pooled,far_biased,0.967,0.964,0.971,0.962,0.972
+mean native|auroc_0.25,pooled,far_ctrl,0.907,0.903,0.912,0.897,0.919
+mean native|auroc_0.25,seed0,C1 far biased - far control,0.05,0.042,0.058,,
+mean native|auroc_0.25,seed0,C2 near biased - near control,-0.002,-0.008,0.004,,
+mean native|auroc_0.25,seed0,C3 DiD (C1 - C2),0.052,0.041,0.063,,
+mean native|auroc_0.25,seed0,C4 control far - control near,-0.05,-0.059,-0.043,,
+mean native|auroc_0.25,seed1,C1 far biased - far control,0.078,0.072,0.084,,
+mean native|auroc_0.25,seed1,C2 near biased - near control,-0.002,-0.006,0.003,,
+mean native|auroc_0.25,seed1,C3 DiD (C1 - C2),0.08,0.072,0.087,,
+mean native|auroc_0.25,seed1,C4 control far - control near,-0.075,-0.083,-0.068,,
+mean native|auroc_0.25,seed2,C1 far biased - far control,0.04,0.033,0.047,,
+mean native|auroc_0.25,seed2,C2 near biased - near control,-0.017,-0.024,-0.011,,
+mean native|auroc_0.25,seed2,C3 DiD (C1 - C2),0.057,0.047,0.068,,
+mean native|auroc_0.25,seed2,C4 control far - control near,-0.037,-0.045,-0.03,,
+mean native|auroc_0.25,seed3,C1 far biased - far control,0.058,0.051,0.064,,
+mean native|auroc_0.25,seed3,C2 near biased - near control,0.0,-0.007,0.007,,
+mean native|auroc_0.25,seed3,C3 DiD (C1 - C2),0.058,0.048,0.068,,
+mean native|auroc_0.25,seed3,C4 control far - control near,-0.047,-0.054,-0.039,,
+mean native|auroc_0.25,seed4,C1 far biased - far control,0.072,0.066,0.08,,
+mean native|auroc_0.25,seed4,C2 near biased - near control,-0.002,-0.008,0.005,,
+mean native|auroc_0.25,seed4,C3 DiD (C1 - C2),0.074,0.065,0.083,,
+mean native|auroc_0.25,seed4,C4 control far - control near,-0.067,-0.075,-0.06,,
+mean native|auroc_0.25,seed5,C1 far biased - far control,0.061,0.055,0.067,,
+mean native|auroc_0.25,seed5,C2 near biased - near control,-0.001,-0.007,0.004,,
+mean native|auroc_0.25,seed5,C3 DiD (C1 - C2),0.062,0.054,0.071,,
+mean native|auroc_0.25,seed5,C4 control far - control near,-0.058,-0.065,-0.051,,

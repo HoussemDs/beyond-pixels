@@ -1,0 +1,42 @@
+{
+  "doi": "10.5683/SP3/0A1IA0",
+  "api": "https://borealisdata.ca/api/access/datafile/",
+  "zips": {
+    "far_bias_test.zip": {
+      "id": 875368,
+      "bytes": 1139865250
+    },
+    "far_bias_train.zip": {
+      "id": 875371,
+      "bytes": 2295768181
+    },
+    "far_bias_val.zip": {
+      "id": 875375,
+      "bytes": 1137589379
+    },
+    "near_bias_test.zip": {
+      "id": 875366,
+      "bytes": 1139264544
+    },
+    "near_bias_train.zip": {
+      "id": 875365,
+      "bytes": 2294525132
+    },
+    "near_bias_val.zip": {
+      "id": 875370,
+      "bytes": 1136998318
+    },
+    "no_bias_test.zip": {
+      "id": 875369,
+      "bytes": 1139035122
+    },
+    "no_bias_train.zip": {
+      "id": 875376,
+      "bytes": 2294064810
+    },
+    "no_bias_val.zip": {
+      "id": 875372,
+      "bytes": 1136758717
+    }
+  }
+}

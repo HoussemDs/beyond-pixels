@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "beyond-pixels/prediction_table.json",
+  "title": "Per-subject prediction table row",
+  "description": "One row per (filename, split, image_set, noise_seed) of one trained model (scenario, subset, train_seed). Key: filename + split (subject_id repeats across splits). CSV written by src/eval_real.py (diffusion); no column is ever NaN, unused columns are omitted. Primary prediction: noise_seed 0, image_set own.",
+  "type": "object",
+  "required": ["scenario", "subset", "train_seed", "noise_seed", "split", "image_set", "filename", "score_c0", "score_c1", "class_label", "bias_label", "pred", "correct", "aligned"],
+  "additionalProperties": false,
+  "properties": {
+    "scenario": {"type": "string", "description": "Training scenario / checkpoint prefix, e.g. near_bias, no_bias."},
+    "subset": {"type": "string", "description": "Training subset tag: full, r0.80, r0.95, n740."},
+    "train_seed": {"type": "integer", "minimum": 0},
+    "noise_seed": {"type": "integer", "minimum": 0, "description": "Scorer (t, eps) seed; 0 for deterministic families."},
+    "split": {"type": "string", "enum": ["val", "test"]},
+    "image_set": {"type": "string", "enum": ["own", "paired"], "description": "own = the split's image; paired = the no_bias image of the same subject, scored with the same (t, eps)."},
+    "filename": {"type": "string", "minLength": 1, "description": "Join key with split; identical order in own and paired latents."},
+    "score_c0": {"type": "number", "description": "Diffusion: mean squared v-error over the pairs for class 0 (lower is better). Discriminative families: logit."},
+    "score_c1": {"type": "number", "description": "Class 1, same convention."},
+    "class_label": {"type": "integer", "enum": [0, 1]},
+    "bias_label": {"type": "integer", "enum": [0, 1], "description": "Subject's bias label (also for image_set paired)."},
+    "pred": {"type": "integer", "enum": [0, 1], "description": "Diffusion: argmin of the scores. Discriminative: argmax."},
+    "correct": {"type": "integer", "enum": [0, 1]},
+    "aligned": {"type": "integer", "enum": [0, 1], "description": "bias_label == class_label for the subject."}
+  }
+}

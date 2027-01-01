@@ -1,0 +1,13 @@
+statistic,contrast,estimate,lo,hi
+partial rho (E),C1 far biased - far control,0.447,0.256,0.607
+partial rho (E),C2 near biased - near control,-0.109,-0.176,-0.063
+partial rho (E),C3 DiD (C1 - C2),0.556,0.371,0.723
+partial rho (E),C4 control far - control near,-0.773,-0.898,-0.541
+partial rho (E+label+S+D),C1 far biased - far control,0.423,0.26,0.562
+partial rho (E+label+S+D),C2 near biased - near control,-0.081,-0.184,0.042
+partial rho (E+label+S+D),C3 DiD (C1 - C2),0.505,0.321,0.661
+partial rho (E+label+S+D),C4 control far - control near,-0.441,-0.613,-0.257
+mean native|auroc_0.25,C1 far biased - far control,0.064,0.059,0.069
+mean native|auroc_0.25,C2 near biased - near control,-0.002,-0.006,0.002
+mean native|auroc_0.25,C3 DiD (C1 - C2),0.066,0.059,0.072
+mean native|auroc_0.25,C4 control far - control near,-0.063,-0.068,-0.057

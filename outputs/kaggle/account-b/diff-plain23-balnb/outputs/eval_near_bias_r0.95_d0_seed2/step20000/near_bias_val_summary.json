@@ -1,0 +1,153 @@
+{
+  "scenario": "near_bias",
+  "subset": "r0.95",
+  "draw": 0,
+  "split": "val",
+  "train_seed": 2,
+  "n": 498,
+  "n_pairs": 64,
+  "noise_seeds": [
+    0,
+    1,
+    2
+  ],
+  "amp_fp16": true,
+  "fp32": false,
+  "n_aligned": 356,
+  "n_conflicting": 142,
+  "ckpt": "/kaggle/working/outputs/diffusion_near_bias_r0.95_d0_seed2/curve_ckpts/near_bias_ckpt_20000.pt",
+  "ckpt_step": 20000,
+  "ckpt_seed": 2,
+  "ckpt_cell_id": "near_bias",
+  "ckpt_md5": "624e53c59f8978c8c71a95421d3a3fc8",
+  "latents": "/kaggle/input/beyond-pixels-latents-all/near_bias_val.pt",
+  "latents_md5": "7c9c2f0991dfc6aa94fa8cad88cfe879",
+  "filenames_md5": "1fa557de434d2dbeadb08a5e7c85a5a2",
+  "paired_latents": "/kaggle/input/beyond-pixels-latents-all/no_bias_val.pt",
+  "paired_filenames_md5": "1fa557de434d2dbeadb08a5e7c85a5a2",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "cuda": "13.0",
+    "scipy": "1.16.3"
+  },
+  "header": {
+    "script": "eval_real",
+    "utc_time": "2026-12-03T17:46:42+00:00",
+    "git_commit": "no-git",
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "monai": "not-importable"
+  },
+  "matched_val": {
+    "train_agreement": 0.975609756097561,
+    "n": 365,
+    "names_md5": "bd4193bb57fc41586ac0d160d8a43674"
+  },
+  "train_latents": "/kaggle/input/beyond-pixels-latents-all/near_bias_r0.95_train.pt",
+  "n_train": 738,
+  "train_filenames_md5": "1e404d945855789f6126d455b1f9e643",
+  "train_latents_md5": "0e82e8169f2ae2a7ed0b2959cd58260d",
+  "null_check": {
+    "0": {
+      "mode": "biased_only",
+      "n_scored": 250,
+      "n_copied": 248,
+      "n_bias0": 248,
+      "latents_identical_bias0": true,
+      "spot_check_n": 16,
+      "max_abs_diff": 0.0,
+      "ok": true
+    },
+    "1": {
+      "mode": "biased_only",
+      "n_scored": 250,
+      "n_copied": 248,
+      "n_bias0": 248,
+      "latents_identical_bias0": true,
+      "spot_check_n": 16,
+      "max_abs_diff": 0.0,
+      "ok": true
+    },
+    "2": {
+      "mode": "biased_only",
+      "n_scored": 250,
+      "n_copied": 248,
+      "n_bias0": 248,
+      "latents_identical_bias0": true,
+      "spot_check_n": 16,
+      "max_abs_diff": 0.0,
+      "ok": true
+    }
+  },
+  "own": {
+    "per_noise_seed": {
+      "0": {
+        "acc_all": 0.8453815261044176,
+        "acc_aligned": 0.9269662921348315,
+        "acc_conflicting": 0.6408450704225352,
+        "gap_aligned_minus_conflicting": 0.28612122171229626
+      },
+      "1": {
+        "acc_all": 0.8333333333333334,
+        "acc_aligned": 0.9101123595505618,
+        "acc_conflicting": 0.6408450704225352,
+        "gap_aligned_minus_conflicting": 0.26926728912802655
+      },
+      "2": {
+        "acc_all": 0.8493975903614458,
+        "acc_aligned": 0.9269662921348315,
+        "acc_conflicting": 0.6549295774647887,
+        "gap_aligned_minus_conflicting": 0.27203671467004276
+      }
+    },
+    "mean": {
+      "acc_all": 0.8427041499330655,
+      "acc_aligned": 0.9213483146067416,
+      "acc_conflicting": 0.6455399061032864,
+      "gap_aligned_minus_conflicting": 0.27580840850345517
+    }
+  },
+  "paired": {
+    "per_noise_seed": {
+      "0": {
+        "acc_all": 0.8192771084337349,
+        "acc_aligned": 0.8230337078651685,
+        "acc_conflicting": 0.8098591549295775,
+        "gap_aligned_minus_conflicting": 0.013174552935591
+      },
+      "1": {
+        "acc_all": 0.8433734939759037,
+        "acc_aligned": 0.8426966292134831,
+        "acc_conflicting": 0.8450704225352113,
+        "gap_aligned_minus_conflicting": -0.002373793321728157
+      },
+      "2": {
+        "acc_all": 0.8112449799196787,
+        "acc_aligned": 0.8146067415730337,
+        "acc_conflicting": 0.8028169014084507,
+        "gap_aligned_minus_conflicting": 0.011789840164582954
+      }
+    },
+    "mean": {
+      "acc_all": 0.8246318607764391,
+      "acc_aligned": 0.8267790262172284,
+      "acc_conflicting": 0.8192488262910799,
+      "gap_aligned_minus_conflicting": 0.007530199926148599
+    }
+  },
+  "acc_all": 0.8453815261044176,
+  "acc_aligned": 0.9269662921348315,
+  "acc_conflicting": 0.6408450704225352,
+  "gap_aligned_minus_conflicting": 0.28612122171229626,
+  "primary": {
+    "noise_seed": 0,
+    "image_set": "own",
+    "acc_all": 0.8453815261044176,
+    "acc_aligned": 0.9269662921348315,
+    "acc_conflicting": 0.6408450704225352,
+    "gap_aligned_minus_conflicting": 0.28612122171229626
+  }
+}

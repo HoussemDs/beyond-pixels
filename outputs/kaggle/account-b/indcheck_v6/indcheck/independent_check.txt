@@ -1,0 +1,78 @@
+runs read 93; distinct trainings 93; largest gap difference between repeated evaluations 0.00
+
+PLAIN AND BALANCED-TRAINING GAPS (draw means, then mean over draws)
+                                          gap    acc  n_runs
+family    protocol    scenario  subset                      
+cnn       v2          far_bias  full    15.62  86.24       6
+                      near_bias full    12.14  86.04       6
+                                r0.80   52.64  83.45       8
+                                r0.95   89.16  75.58       8
+                      no_bias   full    -1.06  85.14       6
+                                n740    -1.66  84.82       4
+          v2-balanced near_bias r0.80   -1.92  84.27       2
+                                r0.95   58.57  81.21       4
+                      no_bias   n740    -1.50  83.47       2
+diffusion v1          far_bias  full    24.06  87.11       6
+                      near_bias full     7.64  86.07       6
+                                r0.80   19.94  86.44       4
+                                r0.95   24.55  87.46       5
+                      no_bias   full    -2.25  85.00       6
+                                n740    -2.93  84.64       3
+                                n800    -1.46  84.97       1
+          v1-balanced far_bias  full    -1.69  84.07       2
+                      near_bias full     1.48  84.17       2
+                                r0.80    2.27  84.37       2
+                                r0.95    1.47  83.30       8
+                      no_bias   n740    -1.55  84.17       2
+
+training-subset lists checked: 12; filenames also present in val or test: 0
+
+REFIT GAPS
+                                                  gap    acc  n_runs
+family       head             scenario  subset                      
+cnn          dfr              far_bias  full    -1.84  84.57       6
+                              near_bias full     0.67  85.17       6
+                                        r0.80    4.93  86.12       6
+                                        r0.95    7.12  85.39       8
+             refit_unbalanced far_bias  full    17.99  87.11       6
+                              near_bias full    14.01  86.17       6
+                                        r0.80   24.65  87.05       6
+                                        r0.95   28.67  86.36       8
+diffusion512 refit            far_bias  full    -2.15  84.84       6
+                              near_bias full    -3.40  84.54       6
+                                        r0.80   -4.24  84.54       4
+                                        r0.95   -4.50  84.47       4
+                              no_bias   full    -1.40  85.01       5
+                                        n740    -1.67  85.30       3
+                                        n800    -1.18  85.17       1
+             refit_unbalanced far_bias  full    -1.29  85.34       6
+                              near_bias full    15.42  85.97       6
+                                        r0.80   16.86  86.04       4
+                                        r0.95   19.78  86.21       4
+                              no_bias   full    -1.86  84.53       5
+                                        n740    -2.62  85.10       3
+                                        n800    -2.74  84.77       1
+diffusion64  refit            far_bias  full     7.46  86.67       6
+                              near_bias full     7.49  85.47       6
+                                        r0.80    3.03  84.80       4
+                                        r0.95    0.17  84.44       3
+                              no_bias   full    -1.98  84.84       6
+                                        n740    -1.67  84.57       3
+                                        n800    -2.74  84.77       1
+             refit_unbalanced far_bias  full    19.83  86.97       6
+                              near_bias full     8.86  86.11       6
+                                        r0.80   16.83  86.51       4
+                                        r0.95   20.08  86.17       3
+                              no_bias   full    -3.14  84.97       6
+                                        n740    -2.74  84.77       3
+                                        n800    -1.18  85.17       1
+
+PROBLEMS: 0
+
+skipped (old format without filenames): 6
+EDU/eval-near-bias
+EDU/eval-near-bias-s1
+EDU/eval-near-r095
+EDU/eval-near-r095-s1
+PRO/eval-no-bias
+PRO/eval-no-bias-s1

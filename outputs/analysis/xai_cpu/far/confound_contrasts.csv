@@ -1,0 +1,17 @@
+covariates,contrast,estimate,lo,hi
+E_total,C1 far biased - far control,0.447,0.281,0.597
+E_total,C2 near biased - near control,-0.109,-0.169,-0.062
+E_total,C3 DiD,0.556,0.373,0.717
+E_total,C4 control far - near,-0.773,-0.895,-0.565
+E_in,C1 far biased - far control,0.138,-0.0,0.278
+E_in,C2 near biased - near control,-0.133,-0.206,-0.076
+E_in,C3 DiD,0.271,0.12,0.44
+E_in,C4 control far - near,-0.67,-0.816,-0.418
+E_in+E_out,C1 far biased - far control,0.44,0.288,0.588
+E_in+E_out,C2 near biased - near control,-0.12,-0.191,-0.067
+E_in+E_out,C3 DiD,0.56,0.411,0.713
+E_in+E_out,C4 control far - near,-0.748,-0.87,-0.521
+E_in+E_out+label+S+D,C1 far biased - far control,0.409,0.249,0.566
+E_in+E_out+label+S+D,C2 near biased - near control,-0.06,-0.165,0.051
+E_in+E_out+label+S+D,C3 DiD,0.469,0.299,0.632
+E_in+E_out+label+S+D,C4 control far - near,-0.402,-0.561,-0.239

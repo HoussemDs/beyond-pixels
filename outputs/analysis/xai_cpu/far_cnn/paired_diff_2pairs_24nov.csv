@@ -1,0 +1,7 @@
+biased,control,map,n_common,mass_biased,mass_control,mass_diff,mass_lo,mass_hi,auroc_biased,auroc_control,auroc_diff,auroc_lo,auroc_hi,mass_mirror_biased,mass_mirror_control,mass_mirror_diff,mass_mirror_lo,mass_mirror_hi,mass_over_mirror_biased,mass_over_mirror_control
+cnn_cnn_far_s0,cnn_cnn_farctrl_s0,model:ig,80,0.0362,0.0215,0.0147,0.0133,0.0161,0.6854,0.4837,0.2017,0.1918,0.2115,0.0199,0.0185,0.0014,0.0011,0.0018,1.7275,1.1581
+cnn_cnn_far_s0,cnn_cnn_farctrl_s0,model:gradcam,80,0.0208,0.0112,0.0095,0.0076,0.0115,0.6135,0.4376,0.1759,0.1535,0.1963,0.014,0.0142,-0.0002,-0.0021,0.0017,1.4565,0.7975
+cnn_cnn_far_s1,cnn_cnn_farctrl_s1,model:ig,80,0.0343,0.0189,0.0154,0.0139,0.0169,0.7045,0.464,0.2405,0.2301,0.2513,0.019,0.0156,0.0034,0.0031,0.0038,1.7105,1.2369
+cnn_cnn_far_s1,cnn_cnn_farctrl_s1,model:gradcam,80,0.0321,0.0049,0.0272,0.025,0.0294,0.7138,0.2771,0.4367,0.4164,0.4568,0.0217,0.0114,0.0103,0.0088,0.0117,1.4192,0.375
+POOLED_2seeds_far,POOLED_2seeds_farctrl,model:ig,80,0.0353,0.0202,0.0151,0.0137,0.0164,0.6949,0.4739,0.2211,0.2136,0.2287,0.0195,0.0171,0.0024,0.0022,0.0027,1.698,1.1756
+POOLED_2seeds_far,POOLED_2seeds_farctrl,model:gradcam,80,0.0264,0.0081,0.0184,0.0167,0.02,0.6636,0.3573,0.3063,0.2917,0.3205,0.0178,0.0128,0.005,0.0039,0.0062,1.4563,0.6199

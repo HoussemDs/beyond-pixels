@@ -1,0 +1,13 @@
+{
+  "scenario": "near_bias",
+  "balance": true,
+  "world_size": 2,
+  "gpus": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "steps": 20000,
+  "wall_s": 923.3,
+  "final_checkpoint": "/kaggle/working/outputs/diffusion_near_bias_r0.80_d0_seed2_bal/checkpoints/near_bias_ckpt_20000.pt",
+  "samples_per_s_overall": 346.59
+}

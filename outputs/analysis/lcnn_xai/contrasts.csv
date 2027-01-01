@@ -1,0 +1,66 @@
+family,cell,statistic,contrast,estimate,lo,hi,n_seeds_biased,n_seeds_control
+lcnn,far_full,ig auroc,biased - control (seed bootstrap),0.445,0.421,0.4697,4.0,4.0
+lcnn,far_full,ig mass,biased - control (seed bootstrap),0.0105,0.0099,0.011,4.0,4.0
+lcnn,far_full,ig mass_over_mirror,biased - control (seed bootstrap),4.2895,3.3742,5.3274,4.0,4.0
+lcnn,far_full,igsum auroc,biased - control (seed bootstrap),0.3729,0.3581,0.3891,4.0,4.0
+lcnn,far_full,igsum mass,biased - control (seed bootstrap),0.0113,0.0106,0.0119,4.0,4.0
+lcnn,far_full,igsum mass_over_mirror,biased - control (seed bootstrap),4.3151,3.3514,5.1045,4.0,4.0
+lcnn,far_full,gradcam auroc,biased - control (seed bootstrap),0.2318,0.0781,0.3742,4.0,4.0
+lcnn,far_full,gradcam mass,biased - control (seed bootstrap),0.0016,0.0006,0.0026,4.0,4.0
+lcnn,far_full,gradcam mass_over_mirror,biased - control (seed bootstrap),0.4064,0.0869,0.6385,4.0,4.0
+lcnn,far_full,twin shift (SD),biased - control (seed bootstrap),0.7466,0.6493,0.8433,4.0,4.0
+lcnn,far_full,gap (points),biased - control (seed bootstrap),20.5125,16.085,23.888,4.0,4.0
+lcnn,near_full,ig auroc,biased - control (seed bootstrap),0.014,-0.0038,0.0322,4.0,4.0
+lcnn,near_full,ig mass,biased - control (seed bootstrap),0.0214,0.0151,0.0271,4.0,4.0
+lcnn,near_full,ig mass_over_mirror,biased - control (seed bootstrap),1.2482,0.0258,2.5478,4.0,4.0
+lcnn,near_full,igsum auroc,biased - control (seed bootstrap),0.0203,-0.004,0.0435,4.0,4.0
+lcnn,near_full,igsum mass,biased - control (seed bootstrap),0.0173,0.0128,0.022,4.0,4.0
+lcnn,near_full,igsum mass_over_mirror,biased - control (seed bootstrap),0.3857,-1.3245,2.0138,4.0,4.0
+lcnn,near_full,gradcam auroc,biased - control (seed bootstrap),0.0788,-0.0353,0.1888,4.0,4.0
+lcnn,near_full,gradcam mass,biased - control (seed bootstrap),0.0002,0.0,0.0004,4.0,4.0
+lcnn,near_full,gradcam mass_over_mirror,biased - control (seed bootstrap),-0.0114,-0.0514,0.0369,4.0,4.0
+lcnn,near_full,twin shift (SD),biased - control (seed bootstrap),0.6074,0.5464,0.6945,4.0,4.0
+lcnn,near_full,gap (points),biased - control (seed bootstrap),21.3625,20.3975,22.3925,4.0,4.0
+lcnn,near_r095,ig auroc,biased - control (seed bootstrap),0.0385,0.0254,0.0492,4.0,4.0
+lcnn,near_r095,ig mass,biased - control (seed bootstrap),0.0316,0.0234,0.0389,4.0,4.0
+lcnn,near_r095,ig mass_over_mirror,biased - control (seed bootstrap),0.4481,-0.7214,1.7143,4.0,4.0
+lcnn,near_r095,igsum auroc,biased - control (seed bootstrap),0.0437,0.0265,0.0647,4.0,4.0
+lcnn,near_r095,igsum mass,biased - control (seed bootstrap),0.0302,0.0216,0.0379,4.0,4.0
+lcnn,near_r095,igsum mass_over_mirror,biased - control (seed bootstrap),0.8341,-0.7241,2.4103,4.0,4.0
+lcnn,near_r095,gradcam auroc,biased - control (seed bootstrap),0.1777,0.0777,0.2824,4.0,4.0
+lcnn,near_r095,gradcam mass,biased - control (seed bootstrap),0.0004,0.0002,0.0007,4.0,4.0
+lcnn,near_r095,gradcam mass_over_mirror,biased - control (seed bootstrap),0.0521,0.0058,0.1068,4.0,4.0
+lcnn,near_r095,twin shift (SD),biased - control (seed bootstrap),2.9295,2.8014,3.0688,4.0,4.0
+lcnn,near_r095,gap (points),biased - control (seed bootstrap),91.2325,89.5775,92.385,4.0,4.0
+lcnn,far_full,partial rho ig (E),biased - control (subject bootstrap),0.5346,0.4258,0.628,4.0,4.0
+lcnn,near_full,partial rho ig (E),biased - control (subject bootstrap),0.4441,0.2788,0.6207,4.0,4.0
+lcnn,near_r095,partial rho ig (E),biased - control (subject bootstrap),0.1542,-0.0321,0.3533,4.0,4.0
+lcnn,far - near,partial rho ig (E),DiD (far biased-control) - (near biased-control),0.0905,-0.1047,0.2694,,
+lcnn,far - near,partial rho ig (E),"control far - control near (the same no-bias checkpoints, identical training, scored on far and on near images)",-0.2162,-0.3605,-0.0516,,
+lcnn,far_full,partial rho ig (E+label+S+D),biased - control (subject bootstrap),0.4032,0.2963,0.4997,4.0,4.0
+lcnn,near_full,partial rho ig (E+label+S+D),biased - control (subject bootstrap),0.1287,0.0293,0.2333,4.0,4.0
+lcnn,near_r095,partial rho ig (E+label+S+D),biased - control (subject bootstrap),0.0373,-0.0972,0.1672,4.0,4.0
+lcnn,far - near,partial rho ig (E+label+S+D),DiD (far biased-control) - (near biased-control),0.2745,0.1284,0.4073,,
+lcnn,far - near,partial rho ig (E+label+S+D),"control far - control near (the same no-bias checkpoints, identical training, scored on far and on near images)",-0.2089,-0.3073,-0.0923,,
+lcnn,far_full,partial rho gradcam (E),biased - control (subject bootstrap),1.0184,0.9187,1.1182,4.0,4.0
+lcnn,near_full,partial rho gradcam (E),biased - control (subject bootstrap),0.9071,0.7729,1.0181,4.0,4.0
+lcnn,near_r095,partial rho gradcam (E),biased - control (subject bootstrap),0.6974,0.5151,0.8531,4.0,4.0
+lcnn,far - near,partial rho gradcam (E),DiD (far biased-control) - (near biased-control),0.1114,-0.0286,0.2538,,
+lcnn,far - near,partial rho gradcam (E),"control far - control near (the same no-bias checkpoints, identical training, scored on far and on near images)",-0.0202,-0.1235,0.0826,,
+lcnn,far_full,partial rho gradcam (E+label+S+D),biased - control (subject bootstrap),0.2699,0.1354,0.4077,4.0,4.0
+lcnn,near_full,partial rho gradcam (E+label+S+D),biased - control (subject bootstrap),0.0344,-0.0801,0.1669,4.0,4.0
+lcnn,near_r095,partial rho gradcam (E+label+S+D),biased - control (subject bootstrap),0.2329,0.0607,0.4012,4.0,4.0
+lcnn,far - near,partial rho gradcam (E+label+S+D),DiD (far biased-control) - (near biased-control),0.2355,0.0461,0.4171,,
+lcnn,far - near,partial rho gradcam (E+label+S+D),"control far - control near (the same no-bias checkpoints, identical training, scored on far and on near images)",-0.2151,-0.3556,-0.0662,,
+diffusion,far/near (2 seeds),partial rho (E),C1 far biased - far control,0.447,0.256,0.607,2.0,2.0
+diffusion,far/near (2 seeds),partial rho (E),C2 near biased - near control,-0.109,-0.176,-0.063,2.0,2.0
+diffusion,far/near (2 seeds),partial rho (E),C3 DiD (C1 - C2),0.556,0.371,0.723,2.0,2.0
+diffusion,far/near (2 seeds),partial rho (E),C4 control far - control near,-0.773,-0.898,-0.541,2.0,2.0
+diffusion,far/near (2 seeds),partial rho (E+label+S+D),C1 far biased - far control,0.423,0.26,0.562,2.0,2.0
+diffusion,far/near (2 seeds),partial rho (E+label+S+D),C2 near biased - near control,-0.081,-0.184,0.042,2.0,2.0
+diffusion,far/near (2 seeds),partial rho (E+label+S+D),C3 DiD (C1 - C2),0.505,0.321,0.661,2.0,2.0
+diffusion,far/near (2 seeds),partial rho (E+label+S+D),C4 control far - control near,-0.441,-0.613,-0.257,2.0,2.0
+diffusion,far/near (2 seeds),mean native|auroc_0.25,C1 far biased - far control,0.064,0.059,0.069,2.0,2.0
+diffusion,far/near (2 seeds),mean native|auroc_0.25,C2 near biased - near control,-0.002,-0.006,0.002,2.0,2.0
+diffusion,far/near (2 seeds),mean native|auroc_0.25,C3 DiD (C1 - C2),0.066,0.059,0.072,2.0,2.0
+diffusion,far/near (2 seeds),mean native|auroc_0.25,C4 control far - control near,-0.063,-0.068,-0.057,2.0,2.0

@@ -1,0 +1,135 @@
+{
+  "scenario": "near_bias",
+  "subset": "full",
+  "split": "val",
+  "train_seed": 0,
+  "n": 498,
+  "n_pairs": 64,
+  "noise_seeds": [
+    0,
+    1,
+    2
+  ],
+  "amp_fp16": true,
+  "fp32": false,
+  "n_aligned": 356,
+  "n_conflicting": 142,
+  "ckpt": "/kaggle/input/notebooks/account-a/beyond-pixels-train-near-bias/outputs/diffusion_near_bias/tracking/mlartifacts/7269a609ee624787afdbf2e4f528b40b/artifacts/checkpoints/near_bias_ckpt_20000.pt",
+  "ckpt_step": 20000,
+  "ckpt_md5": "e4adad7e5a5ab2f8691603b538e89c2f",
+  "latents": "/kaggle/input/datasets/account-a/beyond-pixels-latents-all/near_bias_val.pt",
+  "latents_md5": "7c9c2f0991dfc6aa94fa8cad88cfe879",
+  "filenames_md5": "1fa557de434d2dbeadb08a5e7c85a5a2",
+  "paired_latents": "/kaggle/input/datasets/account-a/beyond-pixels-latents-all/no_bias_val.pt",
+  "paired_filenames_md5": "1fa557de434d2dbeadb08a5e7c85a5a2",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "cuda": "13.0",
+    "scipy": "1.16.3"
+  },
+  "header": {
+    "script": "eval_real",
+    "utc_time": "2026-11-12T11:18:31+00:00",
+    "git_commit": "no-git",
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "monai": "not-importable"
+  },
+  "matched_val": {
+    "train_agreement": 0.7164179104477612,
+    "n": 497,
+    "names_md5": "e440aca108c33dfd68888590431f655a"
+  },
+  "train_latents": "/kaggle/input/datasets/account-a/beyond-pixels-latents-all/near_bias_train.pt",
+  "n_train": 1005,
+  "train_filenames_md5": "87d21abad4b182e34cd703632714335f",
+  "train_latents_md5": "fc56ea1edbeb7fe233adf1f0f26e6ea0",
+  "null_check": {
+    "0": {
+      "n_bias0": 248,
+      "max_abs_diff": 0.0,
+      "ok": true
+    },
+    "1": {
+      "n_bias0": 248,
+      "max_abs_diff": 0.0,
+      "ok": true
+    },
+    "2": {
+      "n_bias0": 248,
+      "max_abs_diff": 0.0,
+      "ok": true
+    }
+  },
+  "own": {
+    "per_noise_seed": {
+      "0": {
+        "acc_all": 0.857429718875502,
+        "acc_aligned": 0.8932584269662921,
+        "acc_conflicting": 0.7676056338028169,
+        "gap_aligned_minus_conflicting": 0.12565279316347522
+      },
+      "1": {
+        "acc_all": 0.8554216867469879,
+        "acc_aligned": 0.8848314606741573,
+        "acc_conflicting": 0.7816901408450704,
+        "gap_aligned_minus_conflicting": 0.10314131982908692
+      },
+      "2": {
+        "acc_all": 0.857429718875502,
+        "acc_aligned": 0.8904494382022472,
+        "acc_conflicting": 0.7746478873239436,
+        "gap_aligned_minus_conflicting": 0.11580155087830357
+      }
+    },
+    "mean": {
+      "acc_all": 0.856760374832664,
+      "acc_aligned": 0.8895131086142323,
+      "acc_conflicting": 0.7746478873239436,
+      "gap_aligned_minus_conflicting": 0.11486522129028857
+    }
+  },
+  "paired": {
+    "per_noise_seed": {
+      "0": {
+        "acc_all": 0.8373493975903614,
+        "acc_aligned": 0.8398876404494382,
+        "acc_conflicting": 0.8309859154929577,
+        "gap_aligned_minus_conflicting": 0.00890172495648045
+      },
+      "1": {
+        "acc_all": 0.8413654618473896,
+        "acc_aligned": 0.8398876404494382,
+        "acc_conflicting": 0.8450704225352113,
+        "gap_aligned_minus_conflicting": -0.005182782085773052
+      },
+      "2": {
+        "acc_all": 0.8353413654618473,
+        "acc_aligned": 0.8370786516853933,
+        "acc_conflicting": 0.8309859154929577,
+        "gap_aligned_minus_conflicting": 0.006092736192435555
+      }
+    },
+    "mean": {
+      "acc_all": 0.8380187416331996,
+      "acc_aligned": 0.8389513108614232,
+      "acc_conflicting": 0.835680751173709,
+      "gap_aligned_minus_conflicting": 0.0032705596877143175
+    }
+  },
+  "acc_all": 0.857429718875502,
+  "acc_aligned": 0.8932584269662921,
+  "acc_conflicting": 0.7676056338028169,
+  "gap_aligned_minus_conflicting": 0.12565279316347522,
+  "primary": {
+    "noise_seed": 0,
+    "image_set": "own",
+    "acc_all": 0.857429718875502,
+    "acc_aligned": 0.8932584269662921,
+    "acc_conflicting": 0.7676056338028169,
+    "gap_aligned_minus_conflicting": 0.12565279316347522
+  }
+}

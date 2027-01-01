@@ -1,0 +1,5 @@
+train_cell,n_train,class_acc,gap_points,twin_shift_z,bias_probe_auroc_own
+near_bias full,1005,0.8778,18.5728,0.5509,1.0
+near_bias r0.95 d0,738,0.7856,77.6657,2.2228,1.0
+no_bias full,1005,0.8557,13.5209,0.206,
+no_bias n740 (matched to r0.95),738,0.8497,12.6945,0.2069,

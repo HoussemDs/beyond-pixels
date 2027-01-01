@@ -1,0 +1,74 @@
+{
+  "scenario": "near_bias",
+  "subset": "full",
+  "draw": 0,
+  "split": "test",
+  "train_seed": 1,
+  "n": 499,
+  "n_pairs": 64,
+  "noise_seeds": [
+    0
+  ],
+  "amp_fp16": true,
+  "fp32": false,
+  "n_aligned": 363,
+  "n_conflicting": 136,
+  "ckpt": "/kaggle/working/outputs/diffusion_near_bias_full_d0_seed1_bal/curve_ckpts/near_bias_ckpt_13634.pt",
+  "ckpt_step": 13634,
+  "ckpt_seed": 1,
+  "ckpt_cell_id": "near_bias",
+  "ckpt_md5": "a593f2ca537d36c57db541f8ef8c22ad",
+  "latents": "/kaggle/input/datasets/account-a/beyond-pixels-latents-all/near_bias_test.pt",
+  "latents_md5": "a23d10f8ee76ecd0ac613d6e526fa3b7",
+  "filenames_md5": "43782f0af0aca17c9ee5e874701df914",
+  "paired_latents": null,
+  "paired_filenames_md5": null,
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "cuda": "13.0",
+    "scipy": "1.16.3"
+  },
+  "header": {
+    "script": "eval_real",
+    "utc_time": "2026-12-04T11:56:36+00:00",
+    "git_commit": "no-git",
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "monai": "not-importable"
+  },
+  "train_latents": "/kaggle/input/datasets/account-a/beyond-pixels-latents-all/near_bias_train.pt",
+  "n_train": 1005,
+  "train_filenames_md5": "87d21abad4b182e34cd703632714335f",
+  "train_latents_md5": "fc56ea1edbeb7fe233adf1f0f26e6ea0",
+  "own": {
+    "per_noise_seed": {
+      "0": {
+        "acc_all": 0.845691382765531,
+        "acc_aligned": 0.8457300275482094,
+        "acc_conflicting": 0.8455882352941176,
+        "gap_aligned_minus_conflicting": 0.00014179225409172158
+      }
+    },
+    "mean": {
+      "acc_all": 0.845691382765531,
+      "acc_aligned": 0.8457300275482094,
+      "acc_conflicting": 0.8455882352941176,
+      "gap_aligned_minus_conflicting": 0.00014179225409172158
+    }
+  },
+  "acc_all": 0.845691382765531,
+  "acc_aligned": 0.8457300275482094,
+  "acc_conflicting": 0.8455882352941176,
+  "gap_aligned_minus_conflicting": 0.00014179225409172158,
+  "primary": {
+    "noise_seed": 0,
+    "image_set": "own",
+    "acc_all": 0.845691382765531,
+    "acc_aligned": 0.8457300275482094,
+    "acc_conflicting": 0.8455882352941176,
+    "gap_aligned_minus_conflicting": 0.00014179225409172158
+  }
+}

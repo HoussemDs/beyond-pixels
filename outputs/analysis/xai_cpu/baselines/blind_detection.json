@@ -1,0 +1,518 @@
+{
+ "cnn_cnn_full_s0": {
+  "ig": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.016922094508301403,
+   "p_perm": 1.0,
+   "n_conflicting": 68,
+   "n_placements": 261,
+   "E_cohort_blocks": 27
+  },
+  "gradcam": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.004789272030651341,
+   "p_perm": 1.0,
+   "n_conflicting": 68,
+   "n_placements": 261,
+   "E_cohort_blocks": 27
+  }
+ },
+ "cnn_cnn_r095_d0_s0": {
+  "ig": {
+   "top12_overlap_with_E": 0.3333333333333333,
+   "null_mean": 0.013090676883780331,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 261,
+   "E_cohort_blocks": 27
+  },
+  "gradcam": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.03384418901660281,
+   "p_perm": 1.0,
+   "n_conflicting": 68,
+   "n_placements": 261,
+   "E_cohort_blocks": 27
+  }
+ },
+ "diffusion_diff_full_s0": {
+  "native": {
+   "top12_overlap_with_E": 0.08333333333333333,
+   "null_mean": 0.00788158400615148,
+   "p_perm": 0.040369088811995385,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_low": {
+   "top12_overlap_with_E": 0.25,
+   "null_mean": 0.004517493271818531,
+   "p_perm": 0.002306805074971165,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_high": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.00865051903114187,
+   "p_perm": 1.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_causaldiff": {
+   "top12_overlap_with_E": 0.5833333333333334,
+   "null_mean": 0.0037485582468281425,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  }
+ },
+ "diffusion_diff_r095_d0_s0": {
+  "native": {
+   "top12_overlap_with_E": 0.4166666666666667,
+   "null_mean": 0.0057670126874279125,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_low": {
+   "top12_overlap_with_E": 0.5,
+   "null_mean": 0.005574778931180315,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_high": {
+   "top12_overlap_with_E": 0.16666666666666666,
+   "null_mean": 0.007400999615532487,
+   "p_perm": 0.0196078431372549,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_causaldiff": {
+   "top12_overlap_with_E": 0.75,
+   "null_mean": 0.0044213763936947325,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  }
+ },
+ "cnn_cnn_full_s1": {
+  "ig": {
+   "top12_overlap_with_E": 0.08333333333333333,
+   "null_mean": 0.003192848020434227,
+   "p_perm": 0.038314176245210725,
+   "n_conflicting": 68,
+   "n_placements": 261,
+   "E_cohort_blocks": 27
+  },
+  "gradcam": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.006704980842911877,
+   "p_perm": 1.0,
+   "n_conflicting": 68,
+   "n_placements": 261,
+   "E_cohort_blocks": 27
+  }
+ },
+ "cnn_cnn_r095_d0_s1": {
+  "ig": {
+   "top12_overlap_with_E": 0.25,
+   "null_mean": 0.01181353767560664,
+   "p_perm": 0.0038314176245210726,
+   "n_conflicting": 68,
+   "n_placements": 261,
+   "E_cohort_blocks": 27
+  },
+  "gradcam": {
+   "top12_overlap_with_E": 0.08333333333333333,
+   "null_mean": 0.035440613026819924,
+   "p_perm": 0.21455938697318008,
+   "n_conflicting": 68,
+   "n_placements": 261,
+   "E_cohort_blocks": 27
+  }
+ },
+ "diffusion_diff_full_s1": {
+  "native": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.00788158400615148,
+   "p_perm": 1.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_low": {
+   "top12_overlap_with_E": 0.25,
+   "null_mean": 0.005478662053056517,
+   "p_perm": 0.002306805074971165,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_high": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.007785467128027681,
+   "p_perm": 1.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_causaldiff": {
+   "top12_overlap_with_E": 0.5,
+   "null_mean": 0.004036908881199538,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  }
+ },
+ "diffusion_diff_r095_d0_s1": {
+  "native": {
+   "top12_overlap_with_E": 0.4166666666666667,
+   "null_mean": 0.0057670126874279125,
+   "p_perm": 0.0011534025374855825,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_low": {
+   "top12_overlap_with_E": 0.5,
+   "null_mean": 0.00461361014994233,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_high": {
+   "top12_overlap_with_E": 0.08333333333333333,
+   "null_mean": 0.007016532103037293,
+   "p_perm": 0.040369088811995385,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_causaldiff": {
+   "top12_overlap_with_E": 0.5833333333333334,
+   "null_mean": 0.004229142637447136,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  }
+ },
+ "diffusion_ctrl_full_s0": {
+  "native": {
+   "top12_overlap_with_E": 0.08333333333333333,
+   "null_mean": 0.007400999615532487,
+   "p_perm": 0.04382929642445214,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_low": {
+   "top12_overlap_with_E": 0.4166666666666667,
+   "null_mean": 0.00528642829680892,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_high": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.008169934640522876,
+   "p_perm": 1.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_causaldiff": {
+   "top12_overlap_with_E": 0.4166666666666667,
+   "null_mean": 0.004036908881199538,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  }
+ },
+ "diffusion_ctrl_full_s1": {
+  "native": {
+   "top12_overlap_with_E": 0.08333333333333333,
+   "null_mean": 0.007016532103037293,
+   "p_perm": 0.040369088811995385,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_low": {
+   "top12_overlap_with_E": 0.5,
+   "null_mean": 0.004805843906189927,
+   "p_perm": 0.0011534025374855825,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_high": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.007785467128027681,
+   "p_perm": 1.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_causaldiff": {
+   "top12_overlap_with_E": 0.3333333333333333,
+   "null_mean": 0.003652441368704344,
+   "p_perm": 0.0011534025374855825,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  }
+ },
+ "diffusion_ctrl_n740_d0_s0": {
+  "native": {
+   "top12_overlap_with_E": 0.08333333333333333,
+   "null_mean": 0.007016532103037294,
+   "p_perm": 0.0392156862745098,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_low": {
+   "top12_overlap_with_E": 0.4166666666666667,
+   "null_mean": 0.004901960784313725,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_high": {
+   "top12_overlap_with_E": 0.08333333333333333,
+   "null_mean": 0.007497116493656286,
+   "p_perm": 0.040369088811995385,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_causaldiff": {
+   "top12_overlap_with_E": 0.3333333333333333,
+   "null_mean": 0.004229142637447136,
+   "p_perm": 0.0011534025374855825,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  }
+ },
+ "diffusion_ctrl_n740_d0_s1": {
+  "native": {
+   "top12_overlap_with_E": 0.08333333333333333,
+   "null_mean": 0.006920415224913495,
+   "p_perm": 0.04152249134948097,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_low": {
+   "top12_overlap_with_E": 0.3333333333333333,
+   "null_mean": 0.0053825451749327175,
+   "p_perm": 0.0034602076124567475,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_high": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.007400999615532487,
+   "p_perm": 1.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_causaldiff": {
+   "top12_overlap_with_E": 0.3333333333333333,
+   "null_mean": 0.004229142637447136,
+   "p_perm": 0.0011534025374855825,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  }
+ },
+ "diffusion_ctrl_n740_d1_s0": {
+  "native": {
+   "top12_overlap_with_E": 0.16666666666666666,
+   "null_mean": 0.0066320645905421,
+   "p_perm": 0.01730103806228374,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_low": {
+   "top12_overlap_with_E": 0.25,
+   "null_mean": 0.005478662053056517,
+   "p_perm": 0.002306805074971165,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_high": {
+   "top12_overlap_with_E": 0.08333333333333333,
+   "null_mean": 0.007497116493656286,
+   "p_perm": 0.040369088811995385,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_causaldiff": {
+   "top12_overlap_with_E": 0.3333333333333333,
+   "null_mean": 0.004325259515570935,
+   "p_perm": 0.002306805074971165,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  }
+ },
+ "diffusion_ctrl_n740_d2_s0": {
+  "native": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.00720876585928489,
+   "p_perm": 1.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_low": {
+   "top12_overlap_with_E": 0.3333333333333333,
+   "null_mean": 0.00528642829680892,
+   "p_perm": 0.0011534025374855825,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_high": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.007785467128027681,
+   "p_perm": 1.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_causaldiff": {
+   "top12_overlap_with_E": 0.4166666666666667,
+   "null_mean": 0.0044213763936947325,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  }
+ },
+ "diffusion_diff_r095_d1_s0": {
+  "native": {
+   "top12_overlap_with_E": 0.4166666666666667,
+   "null_mean": 0.006055363321799308,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_low": {
+   "top12_overlap_with_E": 0.4166666666666667,
+   "null_mean": 0.00586312956555171,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_high": {
+   "top12_overlap_with_E": 0.16666666666666666,
+   "null_mean": 0.007400999615532487,
+   "p_perm": 0.0196078431372549,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_causaldiff": {
+   "top12_overlap_with_E": 0.75,
+   "null_mean": 0.004229142637447135,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  }
+ },
+ "diffusion_diff_r095_d2_s0": {
+  "native": {
+   "top12_overlap_with_E": 0.4166666666666667,
+   "null_mean": 0.005574778931180315,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_low": {
+   "top12_overlap_with_E": 0.4166666666666667,
+   "null_mean": 0.005094194540561322,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_high": {
+   "top12_overlap_with_E": 0.16666666666666666,
+   "null_mean": 0.007304882737408688,
+   "p_perm": 0.01845444059976932,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  },
+  "native_causaldiff": {
+   "top12_overlap_with_E": 0.75,
+   "null_mean": 0.0035563244905805454,
+   "p_perm": 0.0,
+   "n_conflicting": 68,
+   "n_placements": 867,
+   "E_cohort_blocks": 11
+  }
+ },
+ "cnn_cnn_ctrl_full_s0": {
+  "ig": {
+   "top12_overlap_with_E": 0.08333333333333333,
+   "null_mean": 0.003937007874015748,
+   "p_perm": 0.03937007874015748,
+   "n_conflicting": 46,
+   "n_placements": 254,
+   "E_cohort_blocks": 29
+  },
+  "gradcam": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.006889763779527558,
+   "p_perm": 1.0,
+   "n_conflicting": 46,
+   "n_placements": 254,
+   "E_cohort_blocks": 29
+  }
+ },
+ "cnn_cnn_ctrl_n740_s0": {
+  "ig": {
+   "top12_overlap_with_E": 0.08333333333333333,
+   "null_mean": 0.002952755905511811,
+   "p_perm": 0.031496062992125984,
+   "n_conflicting": 46,
+   "n_placements": 254,
+   "E_cohort_blocks": 29
+  },
+  "gradcam": {
+   "top12_overlap_with_E": 0.0,
+   "null_mean": 0.003280839895013123,
+   "p_perm": 1.0,
+   "n_conflicting": 46,
+   "n_placements": 254,
+   "E_cohort_blocks": 29
+  }
+ }
+}

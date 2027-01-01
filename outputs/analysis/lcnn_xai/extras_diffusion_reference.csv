@@ -1,0 +1,13 @@
+cell,run,native:morf_signed,native:lerf_signed,random,rand_native
+near_full,diffusion_diff_full_s0,0.0689,0.091,0.0018,
+near_full,diffusion_diff_full_s1,0.081,0.0326,-0.015,
+near_r095,diffusion_diff_r095_d0_s0,0.1179,0.1093,0.0025,
+near_r095,diffusion_diff_r095_d0_s1,0.2042,-0.1735,0.0027,
+far_biased,far_full_s0,0.011,0.017,0.001,0.07
+far_biased,far_full_s1,0.023,0.03,0.002,0.07
+far_ctrl,farctrl_full_s0,0.106,-0.231,-0.04,0.071
+far_ctrl,farctrl_full_s1,0.379,-0.267,0.129,0.085
+near_biased,diff_full_s0,0.069,0.091,0.002,-0.03
+near_biased,diff_full_s1,0.081,0.033,-0.015,-0.035
+near_ctrl,ctrl_full_s0,-0.039,0.301,0.049,-0.04
+near_ctrl,ctrl_full_s1,0.015,0.286,-0.017,-0.018

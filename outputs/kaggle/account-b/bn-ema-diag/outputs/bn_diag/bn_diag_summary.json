@@ -1,0 +1,30 @@
+{
+ "0": {
+  "seed": 0,
+  "weights": "/kaggle/input/notebooks/account-b/beyond-pixels-cnn2all-near-r095-d0-s01/outputs/cnn_near_bias_v2all_r095_d0/seed0/last_fp16.pt",
+  "epoch": 9,
+  "orig_buffers": {
+   "acc_all": 0.5281124497991968,
+   "acc_matched": 0.5287671232876713,
+   "acc_aligned": 0.5365168539325843,
+   "acc_conflicting": 0.5070422535211268,
+   "frac_pred_class1": 0.9779116465863453,
+   "margin_mean": 9.551709175109863,
+   "margin_std": 5.978254795074463,
+   "n": 498
+  },
+  "bn_layers": 20,
+  "bn_volumes": 738,
+  "recomputed_buffers": {
+   "acc_all": 0.857429718875502,
+   "acc_matched": 0.9095890410958904,
+   "acc_aligned": 0.9129213483146067,
+   "acc_conflicting": 0.7183098591549296,
+   "frac_pred_class1": 0.5080321285140562,
+   "margin_mean": 0.4282786250114441,
+   "margin_std": 2.2311558723449707,
+   "n": 498
+  },
+  "minutes": 537.6
+ }
+}

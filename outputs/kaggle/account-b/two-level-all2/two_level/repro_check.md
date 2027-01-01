@@ -1,0 +1,43 @@
+# Reproduction check against the published numbers
+
+- OK  gap cnn near full all: mine +12.142, published +12.142
+- OK    subject-only 95% lo cnn near full all: mine +5.295, published +5.295
+- OK    subject-only 95% hi cnn near full all: mine +19.315, published +19.315
+- OK  gap cnn near r0.80 all: mine +49.405, published +49.405
+- OK    subject-only 95% lo cnn near r0.80 all: mine +41.782, published +41.782
+- OK    subject-only 95% hi cnn near r0.80 all: mine +57.120, published +57.120
+- MISMATCH  gap cnn near r0.95 all: mine +89.162, published +89.086
+- MISMATCH    subject-only 95% lo cnn near r0.95 all: mine +85.673, published +85.156
+- MISMATCH    subject-only 95% hi cnn near r0.95 all: mine +92.267, published +92.623
+- OK  gap cnn far full all: mine +17.495, published +17.495
+- OK    subject-only 95% lo cnn far full all: mine +10.515, published +10.515
+- OK    subject-only 95% hi cnn far full all: mine +24.720, published +24.720
+- OK  gap diffusion near full d0: mine +8.283, published +8.283
+- OK    subject-only 95% lo diffusion near full d0: mine +0.930, published +0.930
+- OK    subject-only 95% hi diffusion near full d0: mine +15.732, published +15.732
+- OK  gap diffusion near r0.80 d0: mine +18.712, published +18.712
+- OK  gap diffusion near r0.95 d0: mine +25.557, published +25.557
+- OK  gap diffusion far full all: mine +23.949, published +23.949
+- OK    subject-only 95% lo diffusion far full all: mine +16.068, published +16.068
+- OK    subject-only 95% hi diffusion far full all: mine +32.286, published +32.286
+- OK  DiD diffusion near full DiD(full ctrl) (published 'diffusion[final] near_bias[full d0] gap - no_bias[full] gap '): mine +10.520, published +10.520
+- OK  DiD diffusion near r0.95 d0 DiD(full ctrl) (published 'diffusion[final] near_bias[r0.95 d0] gap - no_bias[full] gap'): mine +27.794, published +27.794
+- OK  DiD cnn near full DiD(full ctrl) (published 'cnn[v2] near_bias[full d0] gap - no_bias[full] gap (seed mea'): mine +10.246, published +10.246
+- MISMATCH  DiD cnn near r0.95 DiD(full ctrl) (published 'cnn[v2] near_bias[r0.95 d0] gap - no_bias[full] gap (seed me'): mine +91.132, published +92.450
+- OK  DiD cnn near r0.80 DiD(full ctrl) (published 'cnn[v2] near_bias[r0.80 d0] gap - no_bias[full] gap (seed me'): mine +50.402, published +50.402
+- OK  DiD diffusion far full DiD(full ctrl) (published 'diffusion[final] far_bias[full d0] gap - no_bias[full] gap ('): mine +26.186, published +26.186
+- OK  DiD cnn far full DiD(full ctrl) (published 'cnn[v2] far_bias[full d0] gap - no_bias[full] gap (seed mean'): mine +18.469, published +18.469
+- MISMATCH  equivalence_full full diff: mine +3.859, published +1.792
+- OK  equivalence_full r0.80 diff: mine +30.693, published +30.693
+- MISMATCH  equivalence_full r0.95 diff: mine +63.605, published +63.529
+- MISMATCH  equivalence_full far_bias full diff: mine -6.454, published -6.752
+- MISMATCH  twin shift cnn far full all: mine +0.703, published +0.744
+- MISMATCH  twin shift cnn near full all: mine +0.409, published +0.358
+- OK  twin shift cnn near r0.80 all: mine +1.799, published +1.799
+- MISMATCH  twin shift cnn near r0.95 all: mine +3.055, published +2.938
+- OK  twin shift diffusion far full all: mine +0.869, published +0.869
+- OK  twin shift diffusion near full d0: mine +0.251, published +0.251
+- OK  twin shift diffusion near r0.80 d0: mine +0.514, published +0.514
+- OK  twin shift diffusion near r0.95 d0: mine +0.774, published +0.774
+
+RESULT: 10 MISMATCHES (read above)

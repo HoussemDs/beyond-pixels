@@ -1,0 +1,95 @@
+# XAI map repeatability (seed 0 vs seed 1) and within-family agreement
+
+```
+                                     pair                methods            group   n  spearman_median  spearman_q25  spearman_q75  dice64_median  dice128_median
+        cnn|cnn_cnn_full_s0|ig_vs_gradcam             ig~gradcam              all 272            0.355         0.308         0.433          0.203           0.266
+        cnn|cnn_cnn_full_s0|ig_vs_gradcam             ig~gradcam             bias 135            0.351         0.308         0.459          0.203           0.266
+        cnn|cnn_cnn_full_s0|ig_vs_gradcam             ig~gradcam bias_conflicting  68            0.312         0.303         0.331          0.203           0.270
+        cnn|cnn_cnn_full_s0|ig_vs_gradcam             ig~gradcam     bias_aligned  67            0.459         0.395         0.474          0.203           0.266
+        cnn|cnn_cnn_full_s1|ig_vs_gradcam             ig~gradcam              all 272            0.295         0.260         0.388          0.219           0.289
+        cnn|cnn_cnn_full_s1|ig_vs_gradcam             ig~gradcam             bias 135            0.311         0.276         0.398          0.219           0.297
+        cnn|cnn_cnn_full_s1|ig_vs_gradcam             ig~gradcam bias_conflicting  68            0.280         0.253         0.298          0.203           0.289
+        cnn|cnn_cnn_full_s1|ig_vs_gradcam             ig~gradcam     bias_aligned  67            0.397         0.382         0.413          0.219           0.305
+     cnn|cnn_cnn_r095_d0_s0|ig_vs_gradcam             ig~gradcam              all 272            0.279         0.214         0.332          0.266           0.242
+     cnn|cnn_cnn_r095_d0_s0|ig_vs_gradcam             ig~gradcam             bias 135            0.226         0.177         0.296          0.250           0.219
+     cnn|cnn_cnn_r095_d0_s0|ig_vs_gradcam             ig~gradcam bias_conflicting  68            0.193         0.150         0.229          0.141           0.172
+     cnn|cnn_cnn_r095_d0_s0|ig_vs_gradcam             ig~gradcam     bias_aligned  67            0.274         0.222         0.312          0.281           0.242
+     cnn|cnn_cnn_r095_d0_s1|ig_vs_gradcam             ig~gradcam              all 272            0.438         0.398         0.456          0.266           0.281
+     cnn|cnn_cnn_r095_d0_s1|ig_vs_gradcam             ig~gradcam             bias 135            0.435         0.345         0.460          0.266           0.266
+     cnn|cnn_cnn_r095_d0_s1|ig_vs_gradcam             ig~gradcam bias_conflicting  68            0.355         0.325         0.420          0.188           0.188
+     cnn|cnn_cnn_r095_d0_s1|ig_vs_gradcam             ig~gradcam     bias_aligned  67            0.456         0.441         0.464          0.328           0.297
+                  cnn|full|seed0_vs_seed1        gradcam~gradcam              all 272            0.581         0.417         0.702          0.656           0.727
+                  cnn|full|seed0_vs_seed1        gradcam~gradcam             bias 135            0.558         0.404         0.746          0.641           0.703
+                  cnn|full|seed0_vs_seed1        gradcam~gradcam bias_conflicting  68            0.492         0.375         0.563          0.562           0.641
+                  cnn|full|seed0_vs_seed1        gradcam~gradcam     bias_aligned  67            0.744         0.458         0.873          0.703           0.766
+                  cnn|full|seed0_vs_seed1                  ig~ig              all 272            0.437         0.417         0.456          0.312           0.367
+                  cnn|full|seed0_vs_seed1                  ig~ig             bias 135            0.441         0.423         0.459          0.312           0.367
+                  cnn|full|seed0_vs_seed1                  ig~ig bias_conflicting  68            0.426         0.414         0.459          0.344           0.387
+                  cnn|full|seed0_vs_seed1                  ig~ig     bias_aligned  67            0.446         0.437         0.459          0.281           0.359
+               cnn|r095_d0|seed0_vs_seed1        gradcam~gradcam              all 272            0.877         0.780         0.934          0.781           0.828
+               cnn|r095_d0|seed0_vs_seed1        gradcam~gradcam             bias 135            0.859         0.775         0.928          0.828           0.883
+               cnn|r095_d0|seed0_vs_seed1        gradcam~gradcam bias_conflicting  68            0.781         0.731         0.850          0.797           0.812
+               cnn|r095_d0|seed0_vs_seed1        gradcam~gradcam     bias_aligned  67            0.917         0.878         0.942          0.859           0.922
+               cnn|r095_d0|seed0_vs_seed1                  ig~ig              all 272            0.420         0.402         0.437          0.375           0.391
+               cnn|r095_d0|seed0_vs_seed1                  ig~ig             bias 135            0.408         0.375         0.428          0.375           0.391
+               cnn|r095_d0|seed0_vs_seed1                  ig~ig bias_conflicting  68            0.425         0.418         0.435          0.375           0.398
+               cnn|r095_d0|seed0_vs_seed1                  ig~ig     bias_aligned  67            0.375         0.366         0.396          0.375           0.383
+   diffusion|diffusion_diff_full_s0|bands native_low~native_high              all 499            0.135         0.118         0.162          0.297           0.297
+   diffusion|diffusion_diff_full_s0|bands native_low~native_high             bias 248            0.147         0.124         0.175          0.312           0.320
+   diffusion|diffusion_diff_full_s0|bands native_low~native_high bias_conflicting  68            0.154         0.132         0.184          0.359           0.367
+   diffusion|diffusion_diff_full_s0|bands native_low~native_high     bias_aligned 180            0.141         0.121         0.172          0.312           0.305
+   diffusion|diffusion_diff_full_s0|bands     native~native_high              all 499            0.501         0.475         0.527          0.859           0.852
+   diffusion|diffusion_diff_full_s0|bands     native~native_high             bias 248            0.501         0.475         0.529          0.859           0.844
+   diffusion|diffusion_diff_full_s0|bands     native~native_high bias_conflicting  68            0.491         0.477         0.518          0.844           0.836
+   diffusion|diffusion_diff_full_s0|bands     native~native_high     bias_aligned 180            0.505         0.474         0.532          0.859           0.852
+   diffusion|diffusion_diff_full_s0|bands      native~native_low              all 499            0.471         0.441         0.492          0.344           0.344
+   diffusion|diffusion_diff_full_s0|bands      native~native_low             bias 248            0.476         0.445         0.501          0.375           0.367
+   diffusion|diffusion_diff_full_s0|bands      native~native_low bias_conflicting  68            0.495         0.469         0.511          0.469           0.453
+   diffusion|diffusion_diff_full_s0|bands      native~native_low     bias_aligned 180            0.472         0.443         0.494          0.359           0.359
+   diffusion|diffusion_diff_full_s1|bands native_low~native_high              all 499            0.141         0.122         0.163          0.219           0.242
+   diffusion|diffusion_diff_full_s1|bands native_low~native_high             bias 248            0.147         0.125         0.173          0.234           0.258
+   diffusion|diffusion_diff_full_s1|bands native_low~native_high bias_conflicting  68            0.163         0.146         0.184          0.266           0.281
+   diffusion|diffusion_diff_full_s1|bands native_low~native_high     bias_aligned 180            0.141         0.121         0.163          0.219           0.242
+   diffusion|diffusion_diff_full_s1|bands     native~native_high              all 499            0.539         0.514         0.561          0.875           0.875
+   diffusion|diffusion_diff_full_s1|bands     native~native_high             bias 248            0.539         0.520         0.560          0.859           0.871
+   diffusion|diffusion_diff_full_s1|bands     native~native_high bias_conflicting  68            0.533         0.519         0.544          0.859           0.855
+   diffusion|diffusion_diff_full_s1|bands     native~native_high     bias_aligned 180            0.546         0.521         0.567          0.875           0.875
+   diffusion|diffusion_diff_full_s1|bands      native~native_low              all 499            0.434         0.411         0.454          0.266           0.273
+   diffusion|diffusion_diff_full_s1|bands      native~native_low             bias 248            0.440         0.415         0.460          0.281           0.289
+   diffusion|diffusion_diff_full_s1|bands      native~native_low bias_conflicting  68            0.459         0.434         0.475          0.328           0.328
+   diffusion|diffusion_diff_full_s1|bands      native~native_low     bias_aligned 180            0.435         0.410         0.455          0.266           0.273
+diffusion|diffusion_diff_r095_d0_s0|bands native_low~native_high              all 499            0.259         0.235         0.283          0.359           0.422
+diffusion|diffusion_diff_r095_d0_s0|bands native_low~native_high             bias 248            0.261         0.232         0.296          0.375           0.422
+diffusion|diffusion_diff_r095_d0_s0|bands native_low~native_high bias_conflicting  68            0.300         0.259         0.324          0.359           0.438
+diffusion|diffusion_diff_r095_d0_s0|bands native_low~native_high     bias_aligned 180            0.250         0.227         0.282          0.375           0.414
+diffusion|diffusion_diff_r095_d0_s0|bands     native~native_high              all 499            0.512         0.491         0.536          0.812           0.812
+diffusion|diffusion_diff_r095_d0_s0|bands     native~native_high             bias 248            0.506         0.486         0.525          0.812           0.805
+diffusion|diffusion_diff_r095_d0_s0|bands     native~native_high bias_conflicting  68            0.511         0.493         0.523          0.750           0.770
+diffusion|diffusion_diff_r095_d0_s0|bands     native~native_high     bias_aligned 180            0.504         0.480         0.527          0.828           0.820
+diffusion|diffusion_diff_r095_d0_s0|bands      native~native_low              all 499            0.603         0.581         0.631          0.500           0.539
+diffusion|diffusion_diff_r095_d0_s0|bands      native~native_low             bias 248            0.608         0.579         0.639          0.516           0.562
+diffusion|diffusion_diff_r095_d0_s0|bands      native~native_low bias_conflicting  68            0.650         0.611         0.677          0.562           0.641
+diffusion|diffusion_diff_r095_d0_s0|bands      native~native_low     bias_aligned 180            0.595         0.571         0.622          0.500           0.539
+diffusion|diffusion_diff_r095_d0_s1|bands native_low~native_high              all 499            0.261         0.240         0.294          0.344           0.391
+diffusion|diffusion_diff_r095_d0_s1|bands native_low~native_high             bias 248            0.279         0.253         0.314          0.359           0.422
+diffusion|diffusion_diff_r095_d0_s1|bands native_low~native_high bias_conflicting  68            0.310         0.275         0.327          0.344           0.391
+diffusion|diffusion_diff_r095_d0_s1|bands native_low~native_high     bias_aligned 180            0.269         0.249         0.302          0.367           0.422
+diffusion|diffusion_diff_r095_d0_s1|bands     native~native_high              all 499            0.532         0.509         0.554          0.828           0.812
+diffusion|diffusion_diff_r095_d0_s1|bands     native~native_high             bias 248            0.532         0.512         0.553          0.812           0.812
+diffusion|diffusion_diff_r095_d0_s1|bands     native~native_high bias_conflicting  68            0.531         0.516         0.547          0.773           0.781
+diffusion|diffusion_diff_r095_d0_s1|bands     native~native_high     bias_aligned 180            0.533         0.511         0.554          0.828           0.824
+diffusion|diffusion_diff_r095_d0_s1|bands      native~native_low              all 499            0.604         0.575         0.636          0.469           0.523
+diffusion|diffusion_diff_r095_d0_s1|bands      native~native_low             bias 248            0.616         0.586         0.645          0.516           0.555
+diffusion|diffusion_diff_r095_d0_s1|bands      native~native_low bias_conflicting  68            0.646         0.608         0.673          0.547           0.594
+diffusion|diffusion_diff_r095_d0_s1|bands      native~native_low     bias_aligned 180            0.606         0.578         0.635          0.500           0.539
+            diffusion|full|seed0_vs_seed1          native~native              all 499            0.362         0.334         0.395          0.797           0.789
+            diffusion|full|seed0_vs_seed1          native~native             bias 248            0.364         0.336         0.392          0.797           0.789
+            diffusion|full|seed0_vs_seed1          native~native bias_conflicting  68            0.368         0.344         0.392          0.797           0.805
+            diffusion|full|seed0_vs_seed1          native~native     bias_aligned 180            0.363         0.334         0.392          0.812           0.781
+         diffusion|r095_d0|seed0_vs_seed1          native~native              all 499            0.398         0.371         0.425          0.797           0.781
+         diffusion|r095_d0|seed0_vs_seed1          native~native             bias 248            0.398         0.364         0.424          0.797           0.781
+         diffusion|r095_d0|seed0_vs_seed1          native~native bias_conflicting  68            0.416         0.392         0.446          0.812           0.789
+         diffusion|r095_d0|seed0_vs_seed1          native~native     bias_aligned 180            0.391         0.361         0.418          0.797           0.773
+```
+
+Median fraction of distinct values per map (ties): {'native': 0.107, 'ig': 0.797, 'gradcam': 0.77, 'native_low': 0.036}

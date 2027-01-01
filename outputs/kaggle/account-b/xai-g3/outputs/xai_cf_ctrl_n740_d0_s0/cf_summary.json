@@ -1,0 +1,207 @@
+{
+ "config_hash": "cd06c93c3bb4e83d",
+ "ckpt": "/kaggle/input/datasets/account-b/beyond-pixels-xai-inputs-ctrl/ctrl_n740_d0_s0.pt",
+ "n_subjects": 100,
+ "steps": 10,
+ "summary": [
+  {
+   "gen": "A",
+   "t0": 0.3,
+   "cfg": 1.0,
+   "eff_D": 0.0791,
+   "bias_change": -0.9106,
+   "tea_effectiveness": 0.0065,
+   "tea_amplification": 2.6789,
+   "edit_norm_ratio": 1.2665,
+   "valid": 0.29
+  },
+  {
+   "gen": "A",
+   "t0": 0.3,
+   "cfg": 3.0,
+   "eff_D": 0.1357,
+   "bias_change": -0.9234,
+   "tea_effectiveness": 0.0065,
+   "tea_amplification": 2.5878,
+   "edit_norm_ratio": 1.3129,
+   "valid": 0.34
+  },
+  {
+   "gen": "A",
+   "t0": 0.3,
+   "cfg": 7.5,
+   "eff_D": 0.2631,
+   "bias_change": -0.9523,
+   "tea_effectiveness": 0.0061,
+   "tea_amplification": 2.2165,
+   "edit_norm_ratio": 1.627,
+   "valid": 0.51
+  },
+  {
+   "gen": "A",
+   "t0": 0.5,
+   "cfg": 1.0,
+   "eff_D": 0.1909,
+   "bias_change": -0.9975,
+   "tea_effectiveness": 0.0068,
+   "tea_amplification": 2.3323,
+   "edit_norm_ratio": 1.4889,
+   "valid": 0.43
+  },
+  {
+   "gen": "A",
+   "t0": 0.5,
+   "cfg": 3.0,
+   "eff_D": 0.338,
+   "bias_change": -1.0358,
+   "tea_effectiveness": 0.0074,
+   "tea_amplification": 2.0468,
+   "edit_norm_ratio": 1.5796,
+   "valid": 0.65
+  },
+  {
+   "gen": "A",
+   "t0": 0.5,
+   "cfg": 7.5,
+   "eff_D": 0.669,
+   "bias_change": -1.1221,
+   "tea_effectiveness": 0.0082,
+   "tea_amplification": 1.4212,
+   "edit_norm_ratio": 2.0751,
+   "valid": 0.84
+  },
+  {
+   "gen": "A",
+   "t0": 0.7,
+   "cfg": 1.0,
+   "eff_D": 0.3725,
+   "bias_change": -1.0662,
+   "tea_effectiveness": 0.0078,
+   "tea_amplification": 1.9551,
+   "edit_norm_ratio": 1.6477,
+   "valid": 0.51
+  },
+  {
+   "gen": "A",
+   "t0": 0.7,
+   "cfg": 3.0,
+   "eff_D": 0.6561,
+   "bias_change": -1.1152,
+   "tea_effectiveness": 0.0091,
+   "tea_amplification": 1.5263,
+   "edit_norm_ratio": 1.8581,
+   "valid": 0.5
+  },
+  {
+   "gen": "A",
+   "t0": 0.7,
+   "cfg": 7.5,
+   "eff_D": 1.2942,
+   "bias_change": -1.2254,
+   "tea_effectiveness": 0.0104,
+   "tea_amplification": 0.968,
+   "edit_norm_ratio": 2.8101,
+   "valid": 0.47
+  },
+  {
+   "gen": "B",
+   "t0": 0.3,
+   "cfg": 1.0,
+   "eff_D": 0.0259,
+   "bias_change": -0.2622,
+   "tea_effectiveness": 0.0065,
+   "tea_amplification": 3.6807,
+   "edit_norm_ratio": 0.2652,
+   "valid": 0.18
+  },
+  {
+   "gen": "B",
+   "t0": 0.3,
+   "cfg": 3.0,
+   "eff_D": 0.0485,
+   "bias_change": -0.2671,
+   "tea_effectiveness": 0.0065,
+   "tea_amplification": 3.1537,
+   "edit_norm_ratio": 0.2934,
+   "valid": 0.2
+  },
+  {
+   "gen": "B",
+   "t0": 0.3,
+   "cfg": 7.5,
+   "eff_D": 0.0996,
+   "bias_change": -0.2778,
+   "tea_effectiveness": 0.006,
+   "tea_amplification": 2.1521,
+   "edit_norm_ratio": 0.4391,
+   "valid": 0.27
+  },
+  {
+   "gen": "B",
+   "t0": 0.5,
+   "cfg": 1.0,
+   "eff_D": 0.0837,
+   "bias_change": -0.4091,
+   "tea_effectiveness": 0.0081,
+   "tea_amplification": 3.0165,
+   "edit_norm_ratio": 0.4028,
+   "valid": 0.25
+  },
+  {
+   "gen": "B",
+   "t0": 0.5,
+   "cfg": 3.0,
+   "eff_D": 0.1658,
+   "bias_change": -0.4321,
+   "tea_effectiveness": 0.0102,
+   "tea_amplification": 2.1045,
+   "edit_norm_ratio": 0.4642,
+   "valid": 0.31
+  },
+  {
+   "gen": "B",
+   "t0": 0.5,
+   "cfg": 7.5,
+   "eff_D": 0.3528,
+   "bias_change": -0.4816,
+   "tea_effectiveness": 0.0119,
+   "tea_amplification": 1.2534,
+   "edit_norm_ratio": 0.7129,
+   "valid": 0.58
+  },
+  {
+   "gen": "B",
+   "t0": 0.7,
+   "cfg": 1.0,
+   "eff_D": 0.2035,
+   "bias_change": -0.5543,
+   "tea_effectiveness": 0.0109,
+   "tea_amplification": 2.204,
+   "edit_norm_ratio": 0.5619,
+   "valid": 0.28
+  },
+  {
+   "gen": "B",
+   "t0": 0.7,
+   "cfg": 3.0,
+   "eff_D": 0.407,
+   "bias_change": -0.5943,
+   "tea_effectiveness": 0.0153,
+   "tea_amplification": 1.3545,
+   "edit_norm_ratio": 0.725,
+   "valid": 0.37
+  },
+  {
+   "gen": "B",
+   "t0": 0.7,
+   "cfg": 7.5,
+   "eff_D": 0.8487,
+   "bias_change": -0.6706,
+   "tea_effectiveness": 0.0185,
+   "tea_amplification": 0.8298,
+   "edit_norm_ratio": 1.2257,
+   "valid": 0.7
+  }
+ ],
+ "minutes": 2.4
+}

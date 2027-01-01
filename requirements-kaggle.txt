@@ -1,0 +1,8 @@
+# What actually runs on Kaggle (versions from the 11-12 Nov kernel logs: Python 3.13.16, torch 2.11.0+cu130, numpy 2.1.3,
+# 2x Tesla T4). torch and numpy come with the Kaggle image: do NOT reinstall them. requirements.txt is the originally
+# planned local set and does not install on Python 3.13/3.14.
+monai==1.6.1
+# unpinned on purpose (kernels log their versions in summary.json)
+nibabel
+huggingface_hub
+# mlflow is optional: src/utils/tracking.py falls back to the JSONL mirror when it is not installed

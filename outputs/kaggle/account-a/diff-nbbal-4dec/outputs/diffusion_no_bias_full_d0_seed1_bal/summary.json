@@ -1,0 +1,13 @@
+{
+  "scenario": "no_bias",
+  "balance": true,
+  "world_size": 2,
+  "gpus": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "steps": 20000,
+  "wall_s": 934.0,
+  "final_checkpoint": "/kaggle/working/outputs/diffusion_no_bias_full_d0_seed1_bal/checkpoints/no_bias_ckpt_20000.pt",
+  "samples_per_s_overall": 342.6
+}

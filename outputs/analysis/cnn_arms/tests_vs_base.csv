@@ -1,0 +1,77 @@
+arm,reference,test,n_arm,n_ref,arm_stat,ref_stat,p,p_holm_over_7_arms
+dropout,base d0 (n=4),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",2,4,0/2,0/4,1.0,1.0
+dropout,base d0 (n=4),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",2,4,0/2,0/4,1.0,1.0
+dropout,base d0 (n=4),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",2,4,0/2,0/4,1.0,1.0
+dropout,base d0 (n=4),"exact permutation, difference in mean gap (arm lower)",2,4,+92.7,+89.1,0.7333333333333333,1.0
+dropout,base d0 (n=4),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",2,4,4.2,8.5,0.6666666666666666,1.0
+dropout,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",2,8,0/2,0/8,1.0,1.0
+dropout,base d0-2 (n=8),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",2,8,0/2,0/8,1.0,1.0
+dropout,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",2,8,0/2,0/8,1.0,1.0
+dropout,base d0-2 (n=8),"exact permutation, difference in mean gap (arm lower)",2,8,+92.7,+89.1,0.6888888888888889,1.0
+dropout,base d0-2 (n=8),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",2,8,4.2,8.6,0.6222222222222222,1.0
+aug,base d0 (n=4),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",2,4,0/2,0/4,1.0,1.0
+aug,base d0 (n=4),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",2,4,0/2,0/4,1.0,1.0
+aug,base d0 (n=4),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",2,4,0/2,0/4,1.0,1.0
+aug,base d0 (n=4),"exact permutation, difference in mean gap (arm lower)",2,4,+77.0,+89.1,0.13333333333333333,0.5333333333333333
+aug,base d0 (n=4),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",2,4,1.2,8.5,0.2,1.0
+aug,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",2,8,0/2,0/8,1.0,1.0
+aug,base d0-2 (n=8),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",2,8,0/2,0/8,1.0,1.0
+aug,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",2,8,0/2,0/8,1.0,1.0
+aug,base d0-2 (n=8),"exact permutation, difference in mean gap (arm lower)",2,8,+77.0,+89.1,0.1111111111111111,0.4444444444444444
+aug,base d0-2 (n=8),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",2,8,1.2,8.6,0.17777777777777778,0.888888888888889
+stab,base d0 (n=4),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",4,4,0/4,0/4,1.0,1.0
+stab,base d0 (n=4),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",4,4,0/4,0/4,1.0,1.0
+stab,base d0 (n=4),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",4,4,0/4,0/4,1.0,1.0
+stab,base d0 (n=4),"exact permutation, difference in mean gap (arm lower)",4,4,+89.5,+89.1,0.5285714285714286,1.0
+stab,base d0 (n=4),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",4,4,5.1,8.5,0.37142857142857144,1.0
+stab,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",4,8,0/4,0/8,1.0,1.0
+stab,base d0-2 (n=8),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",4,8,0/4,0/8,1.0,1.0
+stab,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",4,8,0/4,0/8,1.0,1.0
+stab,base d0-2 (n=8),"exact permutation, difference in mean gap (arm lower)",4,8,+89.5,+89.1,0.5272727272727272,1.0
+stab,base d0-2 (n=8),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",4,8,5.1,8.6,0.37777777777777777,1.0
+all,base d0 (n=4),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",4,4,1/4,0/4,0.5,1.0
+all,base d0 (n=4),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",4,4,1/4,0/4,0.5,1.0
+all,base d0 (n=4),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",4,4,2/4,0/4,0.21428571428571427,1.0
+all,base d0 (n=4),"exact permutation, difference in mean gap (arm lower)",4,4,+37.2,+89.1,0.04285714285714286,0.2571428571428571
+all,base d0 (n=4),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",4,4,43.3,8.5,0.11428571428571428,0.7999999999999999
+all,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",4,8,1/4,0/8,0.3333333333333333,1.0
+all,base d0-2 (n=8),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",4,8,1/4,0/8,0.3333333333333333,1.0
+all,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",4,8,2/4,0/8,0.09090909090909091,0.6363636363636364
+all,base d0-2 (n=8),"exact permutation, difference in mean gap (arm lower)",4,8,+37.2,+89.1,0.010101010101010102,0.06060606060606061
+all,base d0-2 (n=8),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",4,8,43.3,8.6,0.09898989898989899,0.6363636363636364
+augdrop,base d0 (n=4),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",4,4,1/4,0/4,0.5,1.0
+augdrop,base d0 (n=4),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",4,4,1/4,0/4,0.5,1.0
+augdrop,base d0 (n=4),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",4,4,2/4,0/4,0.21428571428571427,1.0
+augdrop,base d0 (n=4),"exact permutation, difference in mean gap (arm lower)",4,4,+25.4,+89.1,0.014285714285714285,0.09999999999999999
+augdrop,base d0 (n=4),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",4,4,28.6,8.5,0.2571428571428571,1.0
+augdrop,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",4,8,1/4,0/8,0.3333333333333333,1.0
+augdrop,base d0-2 (n=8),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",4,8,1/4,0/8,0.3333333333333333,1.0
+augdrop,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",4,8,2/4,0/8,0.09090909090909091,0.6363636363636364
+augdrop,base d0-2 (n=8),"exact permutation, difference in mean gap (arm lower)",4,8,+25.4,+89.1,0.00202020202020202,0.014141414141414142
+augdrop,base d0-2 (n=8),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",4,8,28.6,8.6,0.3414141414141414,1.0
+augstab,base d0 (n=4),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",4,4,1/4,0/4,0.5,1.0
+augstab,base d0 (n=4),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",4,4,2/4,0/4,0.21428571428571427,1.0
+augstab,base d0 (n=4),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",4,4,1/4,0/4,0.5,1.0
+augstab,base d0 (n=4),"exact permutation, difference in mean gap (arm lower)",4,4,+49.9,+89.1,0.04285714285714286,0.2571428571428571
+augstab,base d0 (n=4),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",4,4,38.4,8.5,0.42857142857142855,1.0
+augstab,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",4,8,1/4,0/8,0.3333333333333333,1.0
+augstab,base d0-2 (n=8),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",4,8,2/4,0/8,0.09090909090909091,0.6363636363636364
+augstab,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",4,8,1/4,0/8,0.3333333333333333,1.0
+augstab,base d0-2 (n=8),"exact permutation, difference in mean gap (arm lower)",4,8,+49.9,+89.1,0.014141414141414142,0.07070707070707072
+augstab,base d0-2 (n=8),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",4,8,38.4,8.6,0.09090909090909091,0.6363636363636364
+dropstab,base d0 (n=4),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",2,4,0/2,0/4,1.0,1.0
+dropstab,base d0 (n=4),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",2,4,0/2,0/4,1.0,1.0
+dropstab,base d0 (n=4),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",2,4,0/2,0/4,1.0,1.0
+dropstab,base d0 (n=4),"exact permutation, difference in mean gap (arm lower)",2,4,+91.5,+89.1,0.6,1.0
+dropstab,base d0 (n=4),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",2,4,3.6,8.5,0.5333333333333333,1.0
+dropstab,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",2,8,0/2,0/8,1.0,1.0
+dropstab,base d0-2 (n=8),"Fisher exact, escape fraction (gap<30 and acc>=80), arm greater",2,8,0/2,0/8,1.0,1.0
+dropstab,base d0-2 (n=8),"Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",2,8,0/2,0/8,1.0,1.0
+dropstab,base d0-2 (n=8),"exact permutation, difference in mean gap (arm lower)",2,8,+91.5,+89.1,0.5555555555555556,1.0
+dropstab,base d0-2 (n=8),"exact permutation, difference in SD of gap (two-sided; large SD = bimodality)",2,8,3.6,8.6,0.5555555555555556,1.0
+POOLED all+augdrop+augstab (post hoc),base d0 (n=4),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",12,4,3/12,0/4,0.39285714285714285,
+POOLED all+augdrop+augstab (post hoc),base d0 (n=4),"exact permutation, difference in mean gap (arm lower)",12,4,+37.5,+89.1,0.004945054945054945,
+POOLED all+augdrop+augstab (post hoc),base d0-2 (n=8),"Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",12,8,3/12,0/8,0.1929824561403509,
+POOLED all+augdrop+augstab (post hoc),base d0-2 (n=8),"exact permutation, difference in mean gap (arm lower)",12,8,+37.5,+89.1,0.0003413511153449234,
+POST HOC: all+augdrop+augstab (aug inside),"no-aug runs: base d0-2, dropout, stab, dropstab","Fisher exact, escape fraction (gap<20, collapsed runs count), arm greater",12,16,5/12,0/16,0.008058608058608061,
+POST HOC: all+augdrop+augstab (aug inside),"no-aug runs: base d0-2, dropout, stab, dropstab","Fisher exact, escape fraction (gap<20 and acc>=80), arm greater",12,16,3/12,0/16,0.06715506715506715,

@@ -1,0 +1,27 @@
+train_cell,k,subspace,acc,gap_points,twin_shift_z
+near_bias full,0,none,0.8778,18.5728,0.5509
+near_bias full,1,bias_subspace,0.8657,14.8983,0.0571
+near_bias full,1,random_subspace,0.8778,18.5728,0.5539
+near_bias full,1,noise_subspace,0.8717,17.7463,0.5343
+near_bias full,2,bias_subspace,0.8697,15.4493,0.0157
+near_bias full,2,random_subspace,0.8758,19.3081,0.5501
+near_bias full,2,noise_subspace,0.8657,17.9306,0.5018
+near_bias full,4,bias_subspace,0.8677,14.163,0.0142
+near_bias full,4,random_subspace,0.8758,19.3081,0.5492
+near_bias full,4,noise_subspace,0.8557,19.5856,0.497
+near_bias full,8,bias_subspace,0.8417,3.5063,0.0146
+near_bias full,8,random_subspace,0.8758,19.3081,0.551
+near_bias full,8,noise_subspace,0.8196,40.9071,0.3746
+near_bias r0.95 d0,0,none,0.7856,77.6657,2.2228
+near_bias r0.95 d0,1,bias_subspace,0.8758,27.3943,0.1107
+near_bias r0.95 d0,1,random_subspace,0.7856,77.6657,2.233
+near_bias r0.95 d0,1,noise_subspace,0.7836,78.401,2.2515
+near_bias r0.95 d0,2,bias_subspace,0.8717,28.8649,0.0297
+near_bias r0.95 d0,2,random_subspace,0.7856,77.6657,2.2357
+near_bias r0.95 d0,2,noise_subspace,0.7816,79.1363,2.2355
+near_bias r0.95 d0,4,bias_subspace,0.8737,27.1188,0.0289
+near_bias r0.95 d0,4,random_subspace,0.7856,77.6657,2.2239
+near_bias r0.95 d0,4,noise_subspace,0.7735,81.0667,2.3714
+near_bias r0.95 d0,8,bias_subspace,0.8577,7.7317,0.0251
+near_bias r0.95 d0,8,random_subspace,0.7856,77.6657,2.2267
+near_bias r0.95 d0,8,noise_subspace,0.7335,96.7833,3.9386

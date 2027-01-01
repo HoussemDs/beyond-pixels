@@ -1,0 +1,139 @@
+{
+  "scenario": "no_bias",
+  "subset": "n740",
+  "draw": 0,
+  "split": "test",
+  "train_seed": 2,
+  "n": 499,
+  "n_pairs": 64,
+  "noise_seeds": [
+    0,
+    1,
+    2
+  ],
+  "amp_fp16": true,
+  "fp32": false,
+  "n_aligned": 363,
+  "n_conflicting": 136,
+  "ckpt": "/kaggle/working/outputs/diffusion_no_bias_n740_d0_seed2_bal/curve_ckpts/no_bias_ckpt_12945.pt",
+  "ckpt_step": 12945,
+  "ckpt_seed": 2,
+  "ckpt_cell_id": "no_bias",
+  "ckpt_md5": "dcae88e6c84d4342bf984f9425296bff",
+  "latents": "/kaggle/input/beyond-pixels-latents-all/no_bias_test.pt",
+  "latents_md5": "6bbb8c2d35fbc626324d75617b7f55b8",
+  "filenames_md5": "43782f0af0aca17c9ee5e874701df914",
+  "paired_latents": "/kaggle/input/beyond-pixels-latents-all/no_bias_test.pt",
+  "paired_filenames_md5": "43782f0af0aca17c9ee5e874701df914",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "cuda": "13.0",
+    "scipy": "1.16.3"
+  },
+  "header": {
+    "script": "eval_real",
+    "utc_time": "2026-12-04T23:47:07+00:00",
+    "git_commit": "no-git",
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "monai": "not-importable"
+  },
+  "train_latents": "/kaggle/input/beyond-pixels-latents-all/no_bias_r0.95_d0_train.pt",
+  "n_train": 738,
+  "train_filenames_md5": "1e404d945855789f6126d455b1f9e643",
+  "train_latents_md5": "ed59bdeaf1ad4ce1e47f60242ed21acd",
+  "null_check": {
+    "0": {
+      "mode": "paired_is_own",
+      "n_scored": 0,
+      "n_copied": 499,
+      "ok": true,
+      "max_abs_diff": 0.0
+    },
+    "1": {
+      "mode": "paired_is_own",
+      "n_scored": 0,
+      "n_copied": 499,
+      "ok": true,
+      "max_abs_diff": 0.0
+    },
+    "2": {
+      "mode": "paired_is_own",
+      "n_scored": 0,
+      "n_copied": 499,
+      "ok": true,
+      "max_abs_diff": 0.0
+    }
+  },
+  "own": {
+    "per_noise_seed": {
+      "0": {
+        "acc_all": 0.8376753507014028,
+        "acc_aligned": 0.8319559228650137,
+        "acc_conflicting": 0.8529411764705882,
+        "gap_aligned_minus_conflicting": -0.02098525360557446
+      },
+      "1": {
+        "acc_all": 0.8336673346693386,
+        "acc_aligned": 0.8292011019283747,
+        "acc_conflicting": 0.8455882352941176,
+        "gap_aligned_minus_conflicting": -0.016387133365742934
+      },
+      "2": {
+        "acc_all": 0.8356713426853707,
+        "acc_aligned": 0.8292011019283747,
+        "acc_conflicting": 0.8529411764705882,
+        "gap_aligned_minus_conflicting": -0.023740074542213496
+      }
+    },
+    "mean": {
+      "acc_all": 0.8356713426853707,
+      "acc_aligned": 0.8301193755739211,
+      "acc_conflicting": 0.8504901960784313,
+      "gap_aligned_minus_conflicting": -0.020370820504510296
+    }
+  },
+  "paired": {
+    "per_noise_seed": {
+      "0": {
+        "acc_all": 0.8376753507014028,
+        "acc_aligned": 0.8319559228650137,
+        "acc_conflicting": 0.8529411764705882,
+        "gap_aligned_minus_conflicting": -0.02098525360557446
+      },
+      "1": {
+        "acc_all": 0.8336673346693386,
+        "acc_aligned": 0.8292011019283747,
+        "acc_conflicting": 0.8455882352941176,
+        "gap_aligned_minus_conflicting": -0.016387133365742934
+      },
+      "2": {
+        "acc_all": 0.8356713426853707,
+        "acc_aligned": 0.8292011019283747,
+        "acc_conflicting": 0.8529411764705882,
+        "gap_aligned_minus_conflicting": -0.023740074542213496
+      }
+    },
+    "mean": {
+      "acc_all": 0.8356713426853707,
+      "acc_aligned": 0.8301193755739211,
+      "acc_conflicting": 0.8504901960784313,
+      "gap_aligned_minus_conflicting": -0.020370820504510296
+    }
+  },
+  "acc_all": 0.8376753507014028,
+  "acc_aligned": 0.8319559228650137,
+  "acc_conflicting": 0.8529411764705882,
+  "gap_aligned_minus_conflicting": -0.02098525360557446,
+  "primary": {
+    "noise_seed": 0,
+    "image_set": "own",
+    "acc_all": 0.8376753507014028,
+    "acc_aligned": 0.8319559228650137,
+    "acc_conflicting": 0.8529411764705882,
+    "gap_aligned_minus_conflicting": -0.02098525360557446
+  }
+}

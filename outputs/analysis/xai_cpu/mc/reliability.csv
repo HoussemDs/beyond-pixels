@@ -1,0 +1,5 @@
+run,split_half_pearson,reliability_pearson_SB,split_half_spearman,reliability_spearman_SB,ceiling_sqrt_rel_spearman
+diff_full_s0,0.9962,0.9981,0.995,0.9975,0.9987
+diff_r095_d0_s0,0.9993,0.9996,0.999,0.9995,0.9997
+diff_full_s1,0.9968,0.9984,0.9955,0.9977,0.9989
+diff_r095_d0_s1,0.9992,0.9996,0.999,0.9995,0.9997

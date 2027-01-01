@@ -1,0 +1,74 @@
+{
+  "scenario": "far_bias",
+  "subset": "full",
+  "draw": 0,
+  "split": "test",
+  "train_seed": 1,
+  "n": 499,
+  "n_pairs": 64,
+  "noise_seeds": [
+    0
+  ],
+  "amp_fp16": true,
+  "fp32": false,
+  "n_aligned": 363,
+  "n_conflicting": 136,
+  "ckpt": "/kaggle/working/outputs/diffusion_far_bias_full_d0_seed1_bal/curve_ckpts/far_bias_ckpt_13589.pt",
+  "ckpt_step": 13589,
+  "ckpt_seed": 1,
+  "ckpt_cell_id": "far_bias",
+  "ckpt_md5": "09d21d7581447202150dc8effb61f892",
+  "latents": "/kaggle/input/datasets/account-a/beyond-pixels-latents-far/far_bias_test.pt",
+  "latents_md5": "53a8ec42485fcd1b7b9632ce778f9e59",
+  "filenames_md5": "43782f0af0aca17c9ee5e874701df914",
+  "paired_latents": null,
+  "paired_filenames_md5": null,
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "cuda": "13.0",
+    "scipy": "1.16.3"
+  },
+  "header": {
+    "script": "eval_real",
+    "utc_time": "2026-12-04T12:52:31+00:00",
+    "git_commit": "no-git",
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "monai": "not-importable"
+  },
+  "train_latents": "/kaggle/input/datasets/account-a/beyond-pixels-latents-far/far_bias_train.pt",
+  "n_train": 1005,
+  "train_filenames_md5": "87d21abad4b182e34cd703632714335f",
+  "train_latents_md5": "8e63555c4cff94622d1173a012d382fa",
+  "own": {
+    "per_noise_seed": {
+      "0": {
+        "acc_all": 0.8356713426853707,
+        "acc_aligned": 0.8292011019283747,
+        "acc_conflicting": 0.8529411764705882,
+        "gap_aligned_minus_conflicting": -0.023740074542213496
+      }
+    },
+    "mean": {
+      "acc_all": 0.8356713426853707,
+      "acc_aligned": 0.8292011019283747,
+      "acc_conflicting": 0.8529411764705882,
+      "gap_aligned_minus_conflicting": -0.023740074542213496
+    }
+  },
+  "acc_all": 0.8356713426853707,
+  "acc_aligned": 0.8292011019283747,
+  "acc_conflicting": 0.8529411764705882,
+  "gap_aligned_minus_conflicting": -0.023740074542213496,
+  "primary": {
+    "noise_seed": 0,
+    "image_set": "own",
+    "acc_all": 0.8356713426853707,
+    "acc_aligned": 0.8292011019283747,
+    "acc_conflicting": 0.8529411764705882,
+    "gap_aligned_minus_conflicting": -0.023740074542213496
+  }
+}

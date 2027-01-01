@@ -1,0 +1,9 @@
+run,n,twin_shift_z,lo,hi,restricted_to_controls
+cnn_far_s0,80,0.3581,0.3272,0.4096,True
+cnn_far_s1,80,1.0352,0.9442,1.1733,True
+cnn_farctrl_s0,80,0.0291,0.0218,0.0375,True
+cnn_farctrl_s1,80,-0.0004,-0.0071,0.0068,True
+cnn_far_s2,80,0.6915,0.6364,0.7781,True
+cnn_far_s3,80,0.5533,0.5085,0.6232,True
+cnn_farctrl_s2,80,0.0189,0.0097,0.0281,True
+cnn_farctrl_s3,80,0.0252,0.0166,0.0341,True

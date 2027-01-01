@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "beyond-pixels/attribution_map.json",
+  "title": "Saved attribution map file",
+  "description": "Metadata contract for one saved .npz attribution map file. The array is stored under the key 'map' as float16, compressed. Axis order is (subject, D, H, W). Row i is the i-th subject_id in the split list named by the stage, see docs/interface.md.",
+  "type": "object",
+  "required": ["file_name", "npz_key", "dtype", "array_axes", "grid", "file_name_parts"],
+  "additionalProperties": false,
+  "properties": {
+    "file_name": {
+      "type": "string",
+      "pattern": "^.+_(diffusion|cnn|brainiac|gaussian|vae_linear)_[0-9]+_[a-z0-9]+\\.npz$",
+      "description": "{cell_id}_{family}_{seed}_{stage}.npz. cell_id itself contains underscores, so parse from the right."
+    },
+    "npz_key": {"const": "map"},
+    "dtype": {"const": "float16"},
+    "array_axes": {"const": ["subject", "D", "H", "W"]},
+    "grid": {
+      "type": "string",
+      "enum": ["latent", "image"],
+      "description": "latent: (N, 20, 28, 20) for 160x224x160 inputs with the 8x VAE. image: (N, 160, 224, 160) after resampling to the image grid."
+    },
+    "file_name_parts": {
+      "type": "object",
+      "required": ["cell_id", "family", "seed", "stage"],
+      "properties": {
+        "cell_id": {"type": "string"},
+        "family": {"type": "string", "enum": ["diffusion", "cnn", "brainiac", "gaussian", "vae_linear"]},
+        "seed": {"type": "integer", "minimum": 0},
+        "stage": {"type": "string", "pattern": "^[a-z0-9]+$", "description": "Explanation or pass name, for example native, ig, gradcam, cf."}
+      }
+    }
+  }
+}

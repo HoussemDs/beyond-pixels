@@ -1,0 +1,33 @@
+adjustment,group,run,partial_rho
+E only,near_biased,diff_full_s0,0.621
+E only,near_biased,diff_full_s1,0.5068
+E only,near_ctrl,ctrl_full_s0,0.6989
+E only,near_ctrl,ctrl_full_s1,0.6466
+E only,far_biased,far_full_s0,0.2749
+E only,far_biased,far_full_s1,0.4177
+E only,far_ctrl,farctrl_full_s0,-0.1293
+E only,far_ctrl,farctrl_full_s1,-0.0718
+E_in only,near_biased,diff_full_s0,0.545
+E_in only,near_biased,diff_full_s1,0.4315
+E_in only,near_ctrl,ctrl_full_s0,0.6823
+E_in only,near_ctrl,ctrl_full_s1,0.5609
+E_in only,far_biased,far_full_s0,0.009
+E_in only,far_biased,far_full_s1,0.1703
+E_in only,far_ctrl,farctrl_full_s0,-0.0518
+E_in only,far_ctrl,farctrl_full_s1,-0.0447
+E_in + E_out,near_biased,diff_full_s0,0.6222
+E_in + E_out,near_biased,diff_full_s1,0.5045
+E_in + E_out,near_ctrl,ctrl_full_s0,0.7197
+E_in + E_out,near_ctrl,ctrl_full_s1,0.6468
+E_in + E_out,far_biased,far_full_s0,0.2701
+E_in + E_out,far_biased,far_full_s1,0.4804
+E_in + E_out,far_ctrl,farctrl_full_s0,-0.0434
+E_in + E_out,far_ctrl,farctrl_full_s1,-0.0867
+E_in + E_out + label + anatomy + disease effect,near_biased,diff_full_s0,0.3623
+E_in + E_out + label + anatomy + disease effect,near_biased,diff_full_s1,0.1845
+E_in + E_out + label + anatomy + disease effect,near_ctrl,ctrl_full_s0,0.3681
+E_in + E_out + label + anatomy + disease effect,near_ctrl,ctrl_full_s1,0.2994
+E_in + E_out + label + anatomy + disease effect,far_biased,far_full_s0,0.2206
+E_in + E_out + label + anatomy + disease effect,far_biased,far_full_s1,0.4599
+E_in + E_out + label + anatomy + disease effect,far_ctrl,farctrl_full_s0,-0.0975
+E_in + E_out + label + anatomy + disease effect,far_ctrl,farctrl_full_s1,-0.0391
